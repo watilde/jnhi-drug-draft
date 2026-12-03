@@ -1,0 +1,22 @@
+# JNHI_Drug (draft)
+
+Working draft of a new OHDSI vocabulary for the Japanese MHLW drug price listing code
+(薬価基準収載医薬品コード), discussed in https://github.com/OHDSI/Vocabulary-v5.0/issues/1320.
+
+- vocabulary_id: `JNHI_Drug`
+- vocabulary_name: `Japanese MHLW Drug Price List`
+
+## Contents
+
+- [`JNHI_Drug/readme.md`](JNHI_Drug/readme.md): source, licence (PDL1.0), code structure, scope
+- [`JNHI_Drug/create_source_tables.sql`](JNHI_Drug/create_source_tables.sql): source table, with a description of every column of the MHLW files
+- [`sample/jnhi_drug_sample.csv`](sample/jnhi_drug_sample.csv): 43 rows taken from the MHLW files as published
+  (no English names yet). Rows were picked to cover all four categories (内用薬 / 注射薬 / 外用薬 / 歯科用薬剤),
+  unified-name and brand listings, brand / generic flags, narcotics, combination products, transitional measures and recent listings.
+
+Source: 厚生労働省「薬価基準収載品目リスト」(tp20261204-01_01–03, tp20260401-01_04),
+https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html, used under the Public Data License 1.0 (PDL1.0).
+The sample is an extract; the column names are added by the contributor.
+
+Not yet included: English names and curated attributes (ingredient, dose form, brand name, strength with units),
+load_stage.sql.
