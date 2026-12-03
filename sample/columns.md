@@ -35,6 +35,20 @@ Columns E–G have no header in the source; their meaning is inferred from the v
 | `remarks` | O | 備考 | Remarks | e.g. `R8.12.4収載` = newly listed on 2026-12-04; `R8.11.1新薬価適用` = new price from 2026-11-01 |
 | `source_file` | – | – | File the row was taken from (added by me) | |
 
+## English version: `jnhi_drug_sample_en.csv`
+
+This file has the same rows and columns as the Japanese CSV, with every value translated to English:
+- `category`: Oral / Injection / Topical / Dental.
+- Flags: `JP`, `Narcotic`, `Asterisk`, `Generic`, `Generic (star)`, `Originator`, `Quasi-originator`, `Yes`.
+- Japanese era dates converted to ISO dates. Remarks read `Listed YYYY-MM-DD` or `New price from YYYY-MM-DD`; transitional expiry reads `Until YYYY-MM-DD`.
+- Ingredients use English JAN names, joined with ` / ` for combination products.
+- Strength is rewritten as `<amount> x 1 <unit>` (管 = ampoule, 瓶 = vial for injections / bottle for others, 筒 = syringe).
+- Product and company names are romanized.
+
+The translation is a first draft made for this sample, not an official MHLW translation.
+In particular, brand-name romanizations need checking against each company's own English name.
+Defining a repeatable rule for this is part of the curation work.
+
 ## Code structure (`drug_code`)
 
 The 12 characters break down as follows (example `6131001M1088`):

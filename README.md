@@ -11,8 +11,9 @@ Working draft of a new OHDSI vocabulary for the Japanese MHLW drug price listing
 - [`JNHI_Drug/readme.md`](JNHI_Drug/readme.md): source, licence (PDL1.0), code structure, scope
 - [`JNHI_Drug/create_source_tables.sql`](JNHI_Drug/create_source_tables.sql): source table, with a description of every column of the MHLW files
 - [`sample/jnhi_drug_sample.csv`](sample/jnhi_drug_sample.csv): 43 rows taken from the MHLW files as published
-  (no English names yet). Rows were picked to cover all four categories (内用薬 / 注射薬 / 外用薬 / 歯科用薬剤),
+  (Japanese, as published). Rows were picked to cover all four categories (内用薬 / 注射薬 / 外用薬 / 歯科用薬剤),
   unified-name and brand listings, brand / generic flags, narcotics, combination products, transitional measures and recent listings.
+- [`sample/jnhi_drug_sample_en.csv`](sample/jnhi_drug_sample_en.csv): the same 43 rows with all values in English (draft translation)
 - [`sample/columns.md`](sample/columns.md): **description of every column and of the code structure**
 
 Source: 厚生労働省「薬価基準収載品目リスト」(tp20261204-01_01–03, tp20260401-01_04),

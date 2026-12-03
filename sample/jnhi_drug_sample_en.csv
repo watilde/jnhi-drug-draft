@@ -1,0 +1,44 @@
+category,drug_code,ingredient_name,strength,jp_flag,narcotic_flag,asterisk_flag,product_name,manufacturer,generic_flag,brand_flag,brand_with_generic_flag,price,transitional_expiry,remarks,source_file
+Dental,2710806U1056,Lidocaine Hydrochloride / Adrenaline,1.8 mL x 1 ampoule,,,,Epirido Combination Injection Dental Cartridge 1.8 mL,Nipro,,,,83.3,,,tp20260401-01_04.xlsx
+Dental,2710818V1020,Ethyl Aminobenzoate / Diethylaminoethyl p-Butylaminobenzoate Hydrochloride,1 g,,,,Neo Zarocaine Pasta,Neo Dental Chemical Products,,,,103.3,,,tp20260401-01_04.xlsx
+Dental,2760804M1059,Minocycline Hydrochloride,10 mg 0.5 g x 1 syringe,,,,"Minocycline Hydrochloride Dental Ointment 2% ""Showa""",GC Showa Yakuhin,Generic,,,491.9,,,tp20260401-01_04.xlsx
+Dental,2790818V1039,Zinc Oxide / Clove Oil,Powder (including liquid) 1 g,,,,Surgical Pack Oral,GC Showa Yakuhin,Generic,,,66.6,,,tp20260401-01_04.xlsx
+Dental,2790821Q1037,Aluminum Chloride / Cetylpyridinium combination,1 mL,,,,Dental TD Zet Liquid,Toyo Seiyaku Kasei,,Originator,,299.2,,,tp20260401-01_04.xlsx
+Dental,2790823U2022,Trafermin (Genetical Recombination),"1,200 µg x 1 kit",,,,Regroth Dental Liquid Kit 1200 µg,Kaken Pharmaceutical,,Originator,,28317.8,,,tp20260401-01_04.xlsx
+Oral,1149034F1026,Pentazocine Hydrochloride,25 mg x 1 tablet,,,,Sosegon Tablets 25 mg,Maruishi Pharmaceutical,,Originator,,23.5,Until 2027-03-31,,tp20261204-01_01.xlsx
+Oral,1179045F2020,Aripiprazole,6 mg x 1 tablet,,,,Abilify Tablets 6 mg,Otsuka Pharmaceutical,,Originator,Yes,32,,,tp20261204-01_01.xlsx
+Oral,1179046F2016,Sertraline Hydrochloride,50 mg x 1 tablet,,,,Sertraline Hydrochloride 50 mg Tablets,,Generic,,,12.2,,,tp20261204-01_01.xlsx
+Oral,1179048F3011,Blonanserin,8 mg x 1 tablet,,,,Blonanserin 8 mg Tablets,,Generic,,,18.8,,,tp20261204-01_01.xlsx
+Oral,2223001F2099,Dextromethorphan Hydrobromide Hydrate,15 mg x 1 tablet,,,,Medicon Tablets 15 mg,Shionogi Pharma,,Quasi-originator,Yes,8.5,,,tp20261204-01_01.xlsx
+Oral,2499007F2028,Danazol,200 mg x 1 tablet,,,,Bonzol Tablets 200 mg,Tanabe Pharma,,Originator,,242.4,Until 2027-03-31,,tp20261204-01_01.xlsx
+Oral,3339002F5025,Edoxaban Tosilate Hydrate,30 mg x 1 tablet,,,,Lixiana OD Tablets 30 mg,Daiichi Sankyo,,Originator,,330.1,,,tp20261204-01_01.xlsx
+Oral,3969010F1069,Sitagliptin Phosphate,25 mg x 1 tablet,,,,"Sitagliptin Tablets 25 mg ""Towa""",Towa Pharmaceutical,Generic,,,27.5,,Listed 2026-12-04,tp20261204-01_01.xlsx
+Oral,4490013M2050,Emedastine Fumarate,2 mg x 1 capsule,JP,,,"Emedastine Fumarate Extended-release Capsules 2 mg ""Towa""",Towa Pharmaceutical,Generic (star),,,20.9,Until 2027-03-31,,tp20261204-01_01.xlsx
+Oral,4490016M1082,Suplatast Tosilate,50 mg x 1 capsule,,,,"Suplatast Tosilate Capsules 50 mg ""JG""",Choseido Pharmaceutical,Generic (star),,,13.8,Until 2027-03-31,,tp20261204-01_01.xlsx
+Oral,4490026F5074,Montelukast Sodium,5 mg x 1 tablet,,,,"Montelukast OD Tablets 5 mg ""Sawai""",Sawai Pharmaceutical,Generic (star),,,54.5,,,tp20261204-01_01.xlsx
+Oral,4490028F1027,Levocetirizine Hydrochloride,5 mg x 1 tablet,,,,Xyzal Tablets 5 mg,GlaxoSmithKline,,Originator,Yes,32,,,tp20261204-01_01.xlsx
+Oral,5200048C1075,Goreisan Extract,1 g,,,,Kracie Goreisan-ryo Extract Fine Granules,Kracie,,,,14.2,,,tp20261204-01_01.xlsx
+Oral,6250121F1026,Doravirine / Islatravir Hydrate,1 tablet,,,,Idvynso Combination Tablets,MSD,,Originator,,6610.5,,Listed 2026-04-15,tp20261204-01_01.xlsx
+Oral,7131001X1240,Purified Water,10 mL,JP,,Asterisk,Purified Water (Tokai Seiyaku),Tokai Seiyaku,,,,2.5,,,tp20261204-01_01.xlsx
+Oral,8115001F1017,Codeine Phosphate Hydrate,20 mg x 1 tablet,JP,Narcotic,,Codeine Phosphate Tablets,,,,,74.4,,,tp20261204-01_01.xlsx
+Injection,1149407A1040,Flurbiprofen Axetil,50 mg 5 mL x 1 ampoule,,,,Ropion Intravenous Injection 50 mg,Kaken Pharmaceutical,,Originator,,278,,,tp20261204-01_02.xlsx
+Injection,1149501A1017,Sodium Chondroitin Sulfate / Sodium Salicylate,10 mL x 1 ampoule,,,,Sodium Chondroitin Sulfate / Sodium Salicylate 10 mL Injection,,Generic,,,63,,,tp20261204-01_02.xlsx
+Injection,1290401G1021,Vutrisiran Sodium,25 mg 0.5 mL x 1 syringe,,,,Amvuttra Subcutaneous Injection 25 mg Syringe,Alnylam Japan,,Originator,,6834558,,New price from 2026-08-01,tp20261204-01_02.xlsx
+Injection,2119402A1019,Dopamine Hydrochloride,100 mg 5 mL x 1 ampoule,,,,Dopamine Hydrochloride 100 mg 5 mL Injection,,Generic,,,146,Until 2027-03-31,,tp20261204-01_02.xlsx
+Injection,2414400A1010,Oxytocin,1 unit x 1 ampoule,JP,,,Oxytocin Injection,,,,,130,,,tp20261204-01_02.xlsx
+Injection,2590402A1288,Ritodrine Hydrochloride,1% 5 mL x 1 ampoule,JP,,,"Ritodrine Hydrochloride Intravenous Infusion 50 mg ""Aska""",ASKA Pharmaceutical,Generic (star),,,463,,,tp20261204-01_02.xlsx
+Injection,3999423A1044,Zoledronic Acid Hydrate,4 mg 5 mL x 1 vial,,,,Zometa Intravenous Infusion 4 mg/5 mL,Novartis Pharma,,Originator,Yes,7096,,,tp20261204-01_02.xlsx
+Injection,3999425S7039,Darbepoetin Alfa (Genetical Recombination),20 µg 0.5 mL x 1 syringe,,,,"Darbepoetin Alfa Injection 20 µg Syringe ""KKF""",Kyowa Kirin Frontier,Generic,,,1260,,,tp20261204-01_02.xlsx
+Injection,6112400A3125,Lincomycin Hydrochloride Hydrate,600 mg 2 mL x 1 ampoule,JP,,,"Lincomycin Hydrochloride Injection 600 mg ""Towa""",Towa Pharmaceutical,,,,224,,,tp20261204-01_02.xlsx
+Injection,6139504G1028,Ampicillin Sodium / Sulbactam Sodium,(1.5 g) x 1 kit (with 100 mL physiological saline),JP,,,Unasyn-S Kit for Intravenous Injection 1.5 g,Pfizer,,Originator,,943,,,tp20261204-01_02.xlsx
+Injection,6343440D1023,Turoctocog Alfa (Genetical Recombination),250 IU x 1 vial (with diluent),,,,NovoEight for Intravenous Injection 250,Novo Nordisk Pharma,,Originator,,12040,,,tp20261204-01_02.xlsx
+Injection,8219501A1031,Pethidine Hydrochloride / Levallorphan Tartrate,1 mL x 1 ampoule,,Narcotic,,Pethilorfan Combination Injection HD,Takeda Pharmaceutical,,,,341,,,tp20261204-01_02.xlsx
+Topical,1147700J2010,Diclofenac Sodium,25 mg x 1 suppository,,,,Diclofenac Sodium 25 mg Suppositories,,Generic (star),,,21.6,,,tp20261204-01_03.xlsx
+Topical,1214701S1086,Lidocaine,(18 mg) 30.5 mm x 50.0 mm x 1 sheet,,,,"Lidocaine Tape 18 mg ""YP""",Yutoku Pharmaceutical,Generic (star),,,31.6,,,tp20261204-01_03.xlsx
+Topical,1319710Q2078,Cyanocobalamin,0.02% 5 mL x 1 bottle,,,,Sancoba Ophthalmic Solution 0.02%,Santen Pharmaceutical,,Quasi-originator,Yes,94.8,,,tp20261204-01_03.xlsx
+Topical,1319752Q1040,Olopatadine Hydrochloride,0.1% 1 mL,,,,"Olopatadine Ophthalmic Solution 0.1% ""Kyorin""",Kyorin Rimedio,Generic,,,31.4,,,tp20261204-01_03.xlsx
+Topical,2259702G2021,Ipratropium Bromide Hydrate,4.20 mg 10 mL x 1 bottle,,,,Atrovent Aerosol 20 µg,Teijin Pharma,,Originator,,531.2,,,tp20261204-01_03.xlsx
+Topical,2615701Q1090,Isopropanol,50% 10 mL,,,Asterisk,50% Isopropyl Alcohol (Maruishi),Maruishi Pharmaceutical,,,,7,,,tp20261204-01_03.xlsx
+Topical,2615703X1116,Ethanol for Disinfection,10 mL,JP,,,"Ethanol for Disinfection ""Kozakai-M""",Kozakai Pharmaceutical,,,,19.2,,,tp20261204-01_03.xlsx
+Topical,2616701X1017,Benzethonium Chloride,10 g,JP,,,Benzethonium Chloride,,,,,9.6,,,tp20261204-01_03.xlsx
+Topical,2649735Q1020,Loxoprofen Sodium Hydrate,1% 1 g,,,,Loxonin Gel 1%,Daiichi Sankyo,,Originator,,2.6,,,tp20261204-01_03.xlsx
