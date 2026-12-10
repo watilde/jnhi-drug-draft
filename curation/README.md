@@ -11,12 +11,24 @@ Vocabulary Team's LLM-supported pilot (OHDSI/Vocabulary-v5.0#1320).
 2. `scripts/parse.py <all.tsv>`: normalizes the text (NFKC) and parses each row into
    dose form (from keywords in the product name), strength amounts, unit of pricing and maker label (「」)
 
+## Naming rules for ingredients
+
+- RxNorm (US) names, lowercase: `acetaminophen`, `albuterol sulfate`, `cyclosporine`, `mesylate`.
+  When the INN/JAN name differs, it is kept in the note (`INN/JAN: ...`).
+- The salt, ester or hydrate stated in the Japanese name is kept; combinations are joined with ` / `.
+- (遺伝子組換え) → `(genetical recombination)`; biosimilars → `[<inn> biosimilar N]`.
+- Kampo extracts: Hepburn romanization + `extract` (`goreisan extract`).
+- Crude drugs: English pharmacopoeia-style names (`ephedra herb`); Latin names only in the note.
+- Radiopharmaceuticals: RxNorm style (`technetium Tc-99m sestamibi`, `fluciclovine F-18`).
+- Drafted by the contributor with an LLM from general knowledge, without copying from
+  KEGG, JAPIC or other databases with restrictive terms. Rows marked `low` are guesses.
+
 ## Dictionaries (`dict/`)
 
 | File | Content | Status |
 |---|---|---|
 | `dose_forms.tsv` | Japanese dose-form keyword → English dose form (RxNorm dose form names where one fits) | draft |
-| `ingredients.tsv` | JAN (Japanese) → English ingredient name | to do |
+| `ingredients.tsv` | 成分名 (as listed, 2,727 strings) → English ingredient name, with confidence and note | draft: needs review of `low` (154) and `medium` (413) |
 | `manufacturers.tsv` | Company name → English company name | to do |
 | `brands.tsv` | Brand name stem → romanized brand name | to do |
 
