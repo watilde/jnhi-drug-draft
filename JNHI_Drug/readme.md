@@ -9,7 +9,10 @@ Source
 - URL: https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html
   (FY2026 page; the URL changes with each fiscal-year price revision, while
   mid-year listings are added to the same page as new tpYYYYMMDD-01_NN.xlsx files)
-- License: Public Data License 1.0 (PDL1.0) — no permission required, attribution to MHLW
+- License: Public Data License 1.0 (PDL1.0) — attribution to MHLW
+  MHLW (Health Insurance Bureau, Medical Economics Division) confirmed in writing in December 2026
+  that the drug price listing codes published on its website have no usage restrictions and
+  need no permission to use. The website is updated frequently, so check it on each update.
 - Update frequency: several times a year (on each NHI price listing / revision)
 
 Code
@@ -31,7 +34,7 @@ File names follow tpYYYYMMDD-01_NN.xlsx (YYYYMMDD = publication date), one sheet
 All files share the same 15 columns (A-O); columns E-G have no header.
 See create_source_tables.sql for the column-by-column description.
 
-Raw files are kept locally under data/<publication date>/ and are not committed (see .gitignore).
+Raw files are kept locally under data/<publication date>/ and are not committed (see JNHI_Drug/.gitignore).
 
 Scope
 Discussed in https://github.com/OHDSI/Vocabulary-v5.0/issues/1320

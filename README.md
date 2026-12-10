@@ -18,7 +18,11 @@ Working draft of a new OHDSI vocabulary for the Japanese MHLW drug price listing
 
 Source: 厚生労働省「薬価基準収載品目リスト」(tp20261204-01_01–03, tp20260401-01_04),
 https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html, used under the Public Data License 1.0 (PDL1.0).
+MHLW confirmed in writing (December 2026) that the drug price listing codes published on its website
+have no usage restrictions and need no permission to use.
 The sample is an extract; the column names are added by the contributor.
 
 Not yet included: English names and curated attributes (ingredient, dose form, brand name, strength with units),
 load_stage.sql.
+
+The source table and readme are proposed upstream in draft PR https://github.com/OHDSI/Vocabulary-v5.0/pull/1323.
