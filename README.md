@@ -10,6 +10,7 @@ Working draft of a new OHDSI vocabulary for the Japanese MHLW drug price listing
 
 - [`JNHI_Drug/readme.md`](JNHI_Drug/readme.md): source, licence (PDL1.0), code structure, scope
 - [`JNHI_Drug/create_source_tables.sql`](JNHI_Drug/create_source_tables.sql): source table, with a description of every column of the MHLW files
+- [`JNHI_Drug/load_stage.sql`](JNHI_Drug/load_stage.sql): Phase 1 load (non-standard concepts, English names from concept_manual, Japanese product name as synonym)
 - [`sample/jnhi_drug_sample.csv`](sample/jnhi_drug_sample.csv): 43 rows taken from the MHLW files as published
   (Japanese, as published). Rows were picked to cover all four categories (内用薬 / 注射薬 / 外用薬 / 歯科用薬剤),
   unified-name and brand listings, brand / generic flags, narcotics, combination products, transitional measures and recent listings.
@@ -22,7 +23,6 @@ MHLW confirmed in writing (December 2026) that the drug price listing codes publ
 have no usage restrictions and need no permission to use.
 The sample is an extract; the column names are added by the contributor.
 
-Not yet included: English names and curated attributes (ingredient, dose form, brand name, strength with units),
-load_stage.sql.
+Not yet included: English names and curated attributes (ingredient, dose form, brand name, strength with units).
 
-The source table and readme are proposed upstream in draft PR https://github.com/OHDSI/Vocabulary-v5.0/pull/1323.
+The source table, readme and load_stage.sql are proposed upstream in draft PR https://github.com/OHDSI/Vocabulary-v5.0/pull/1323.
