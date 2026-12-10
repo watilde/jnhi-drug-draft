@@ -126,3 +126,42 @@ DS	内用薬	Powder for Oral Suspension
 液	外用薬	Topical Solution
 液	内用薬	Oral Solution
 ビスカス	*	Oral Gel	viscous solution
+内用剤	*	Powder for Oral Solution	bowel preparations, 5-ALA
+微粒	*	Oral Granules	
+re:チンキ(\d|$|\()	*	Oral Tincture	
+re:滴(\d|$)	内用薬	Oral Drops	
+re:パック(\d|$)	内用薬	Kit	combination packs
+ゲル経口用	*	Oral Gel	
+サポ	*	Rectal Suppository	
+含嗽用	*	Mouthwash	
+ガーグル	*	Mouthwash	
+ゼリー	外用薬	Topical Gel	
+re:ゾル(\d|$)	*	Topical Gel	
+re:ジェル(\d|$)	*	Topical Gel	
+シャンプー	*	Shampoo	
+ワイプ	*	Medicated Pad	
+耳鼻科用	*	Otic Solution	
+耳科用	*	Otic Solution	
+鼻用パウダー	*	Nasal Powder	
+TTS	*	Transdermal System	
+プラスター	*	Medicated Patch	
+絆創膏	*	Medicated Patch	
+ハップ	*	Medicated Patch	
+エロゾル	*	Metered Dose Inhaler	
+インヘラー	*	Metered Dose Inhaler	
+ディスカス	*	Inhalation Powder	
+浣腸	*	Enema	
+気管注入用	*	Intratracheal Suspension	
+組織接着用	*	Tissue Adhesive	
+脳内留置用	*	Implant	
+挿入剤	*	Implant	dental
+カートリッジ	歯科用薬剤	Injectable Solution	dental cartridge
+歯科用液キット	*	Dental Solution	
+試験紙	*	Test Strip	
+ジェネレータ	*	Radionuclide Generator	
+消アル	*	Topical Solution	
+消毒用	*	Topical Solution	
+スクラブ	*	Topical Solution	
+フィールド	外用薬	Topical Solution	
+シート	外用薬	Medicated Sheet	
+ゼルフィルム	*	Absorbable Gelatin Film	

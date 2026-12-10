@@ -1,0 +1,3385 @@
+brand_stem_ja	brand_en	is_brand	confidence	note
+0.02%グルコジンW水	Glucodin W	Y	low	stem fixed: グルコジンW
+0.02%ヘキザック水W	Hexzac W	Y	medium	stem fixed: ヘキザックW
+0.02w/v%マスキン水	Maskin	Y	medium	stem fixed: マスキン
+0.05%グルコジンR水	Glucodin R	Y	low	stem fixed: グルコジンR
+0.05%グルコジンW水	Glucodin W	Y	low	stem fixed: グルコジンW
+0.05%ヘキザック水R	Hexzac R	Y	medium	stem fixed: ヘキザックR
+0.05%ヘキザック水W	Hexzac W	Y	medium	stem fixed: ヘキザックW
+0.05W/V%マスキン水	Maskin	Y	medium	stem fixed: マスキン
+0.1%グルコジンW水	Glucodin W	Y	low	stem fixed: グルコジンW
+0.1%ヘキザック水W	Hexzac W	Y	medium	stem fixed: ヘキザックW
+0.1w/v%マスキン水	Maskin	Y	medium	stem fixed: マスキン
+0.5%グルコジンR水	Glucodin R	Y	low	stem fixed: グルコジンR
+0.5%グルコジンW水	Glucodin W	Y	low	stem fixed: グルコジンW
+0.5%ヘキザックアルコール	Hexzac Alcohol	Y	medium	stem fixed: ヘキザックアルコール
+0.5%ヘキザック水R	Hexzac R	Y	medium	stem fixed: ヘキザックR
+0.5%ヘキザック水W	Hexzac W	Y	medium	stem fixed: ヘキザックW
+0.5%ラポテックアルコール	Rapotec Alcohol	Y	low	stem fixed: ラポテックアルコール
+0.5w/v%マスキン水	Maskin	Y	medium	stem fixed: マスキン
+1%ディプリバン	Diprivan	Y	high	stem fixed: ディプリバン
+10%EL-3号	EL	Y	medium	stem fixed: EL
+10%サリチル酸ワセリン	Salicylic acid petrolatum	N	high	generic descriptive name (salicylic acid vaseline ointment)
+10mgセルシン	Cercine	Y	high	stem fixed: セルシン
+20W/V%マスキン	Maskin	Y	medium	stem fixed: マスキン
+25mgアリナミンF糖衣	Alinamin F	Y	high	stem fixed: アリナミンF
+2mgセルシン	Cercine	Y	high	stem fixed: セルシン
+5%	5% glucose	N	medium	fragment (concentration only; product 5%糖液キットH)
+5%サリチル酸ワセリン	Salicylic acid petrolatum	N	high	generic descriptive name (salicylic acid vaseline ointment)
+5%ヒビテン	Hibitane	Y	high	stem fixed: ヒビテン
+5%ヘキザック	Hexzac	Y	medium	stem fixed: ヘキザック
+5-FU	5-FU	Y	high	
+50%イソプロピルアルコール	Isopropyl alcohol 50%	N	high	generic name
+50mgアリナミンF糖衣	Alinamin F	Y	high	stem fixed: アリナミンF
+5mgアリナミンF糖衣	Alinamin F	Y	high	stem fixed: アリナミンF
+5mgセルシン	Cercine	Y	high	stem fixed: セルシン
+70%イソプロピルアルコール	Isopropyl alcohol 70%	N	high	generic name
+AK-ソリタ透析剤・DL	AK-Solita DL	Y	medium	stem fixed: AK-ソリタ・DL
+AK-ソリタ透析剤・DP	AK-Solita DP	Y	medium	stem fixed: AK-ソリタ・DP
+AK-ソリタ透析剤・FL	AK-Solita FL	Y	medium	stem fixed: AK-ソリタ・FL
+AK-ソリタ透析剤・FP	AK-Solita FP	Y	medium	stem fixed: AK-ソリタ・FP
+Dドライ透析剤	D-Dry	Y	medium	stem fixed: Dドライ
+EL	EL	Y	medium	
+EOB・プリモビスト	EOB-Primovist	Y	high	
+ESポリタミン	ES Polytamin	Y	medium	
+HM	HM	Y	medium	
+JPS三黄瀉心湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS乙字湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS五苓	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS八味地黄	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS加味逍遙	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS十味敗毒湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS半夏厚朴湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS半夏瀉心湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS大柴胡湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS安中	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS小柴胡湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS小青竜湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS当帰芍薬	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS柴胡加竜骨牡蛎湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS柴胡桂枝湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS桂枝加朮附湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS桂枝湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS桂枝茯苓	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS桃核承気湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS猪苓湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS真武湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS苓桂朮甘湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS葛根湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS葛根湯加川きゅう辛夷エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS補中益気湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS越婢加朮湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS防已黄耆湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS防風通聖	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS麦門冬湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS麻杏よく甘湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+JPS黄連解毒湯エキス	JPS	Y	high	company Kampo line; stem fixed: JPS
+K	K.C.L.	Y	medium	stem fixed: K.C.L.
+KCL補正	KCL correction solution	N	medium	descriptive name (KCl correction solution)
+KM	KM	Y	medium	
+KN	KN	Y	high	
+KNMG	KNMG	Y	medium	
+L-ケフラール	L-Kefral	Y	medium	
+L-ケフレックス	L-Keflex	Y	high	
+L-ケフレックス小児	L-Keflex	Y	high	stem fixed: L-ケフレックス
+MSコンチン	MS Contin	Y	high	
+MSツワイスロン	MS Twicelon	Y	medium	
+M・M	M.M	Y	medium	
+NIM	NIM	Y	medium	
+PA・ヨード点眼・洗眼	PA Iodo	Y	medium	stem fixed: PA・ヨード
+PL	PL	Y	high	
+SG	SG	Y	high	
+S・M	S.M	Y	medium	
+YDソリタ-T	YD Solita-T	Y	medium	
+〔東洋〕よく苡仁湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕七物降下湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕二陳湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕五淋	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕五苓	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕人参湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕六君子湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕六味地黄	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕加味帰脾湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕加味逍遙	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕十全大補湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕十味敗毒湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕半夏厚朴湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕半夏瀉心湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕啓脾湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕四君子湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕大柴胡湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕安中	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕小柴胡湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕当帰芍薬	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂枝加厚朴杏仁湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂枝加芍薬湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂枝加葛根湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂枝加黄耆湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂枝茯苓	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕桂麻各半湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕清心連子飲エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕温清飲エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕猪苓湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕神秘湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕芍薬甘草湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕苓桂朮甘湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕葛根湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕葛根湯加川きゅう辛夷エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕補中益気湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕防風通聖	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕黄耆建中湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕黄連湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕黄連解毒湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+〔東洋〕龍胆瀉肝湯エキス	Toyo	Y	medium	company Kampo line; stem fixed: 〔東洋〕
+つくしA・M	Tsukushi A.M	Y	low	
+アイオピジンUD	Iopidine UD	Y	high	
+アイクルシグ	Iclusig	Y	high	
+アイザベイ硝子体内	Izervay	Y	high	stem fixed: アイザベイ
+アイセントレス	Isentress	Y	high	
+アイソボリン	Isovorin	Y	high	
+アイトロール	Itorol	Y	high	
+アイピーディ	IPD	Y	high	
+アイファガン	Aiphagan	Y	high	
+アイベータ	Aibeta	Y	medium	
+アイマービー	Imaavy	Y	high	
+アイミクス	Aimix	Y	high	
+アイモビーグ	Aimovig	Y	high	
+アイラミド	Ailamide	Y	medium	
+アイリーア	Eylea	Y	high	
+アイリーア硝子体内	Eylea	Y	high	stem fixed: アイリーア
+アウィクリ	Awiqli	Y	high	
+アウドラザイム	Aldurazyme	Y	high	
+アキネトン	Akineton	Y	high	
+アキャルックス	Akalux	Y	high	
+アキュミン	Axumin	Y	high	
+アクアチム	Acuatim	Y	high	
+アクイプタ	Aquipta	Y	high	
+アクセノン	Accenon	Y	medium	
+アクチット	Actit	Y	medium	
+アクチバシン	Activacin	Y	high	
+アクテムラ	Actemra	Y	high	
+アクトシン	Actosin	Y	medium	
+アクトス	Actos	Y	high	
+アクトネル	Actonel	Y	high	
+アクトヒブ	ActHIB	Y	high	
+アクプラ	Aqupla	Y	high	
+アクマルト	Acmalt	Y	low	
+アクメインD	Acmein D	Y	low	
+アクラシノン	Aclacinon	Y	high	
+アクロマイシン	Achromycin	Y	high	
+アクロマイシンV	Achromycin V	Y	high	
+アクーゴ脳内移植	Akuugo	Y	medium	stem fixed: アクーゴ
+アグリリン	Agrylin	Y	high	
+アコアラン	Acoalan	Y	high	
+アコニップ	Aconip	Y	low	
+アコニンサン	Aconinsan	Y	medium	
+アコファイド	Acofide	Y	high	
+アサコール	Asacol	Y	high	
+アザクタム	Azactam	Y	high	
+アザニン	Azanin	Y	high	
+アザルフィジンEN	Azulfidine EN	Y	high	
+アシアロシンチ	Asialoscinti	Y	medium	
+アシテアダニ	Actair	Y	high	stem fixed: アシテア
+アシノン	Acinon	Y	high	
+アジマイシン	Azimycin	Y	high	
+アジャストAコーワ	Adjust A Kowa	Y	low	
+アジョビ	Ajovy	Y	high	
+アジルバ	Azilva	Y	high	
+アジレクト	Azilect	Y	high	
+アジンマ	Adzynma	Y	high	
+アスタット	Astat	Y	high	
+アステマリン	Astemarin	Y	low	
+アストミン	Astomin	Y	high	
+アスパラ-CA	Aspara-CA	Y	high	
+アスパラカリウム	Aspara Potassium	Y	medium	
+アスプール	Aspul	Y	low	
+アスベリン	Asverin	Y	high	
+アスペノン	Aspenon	Y	high	
+アズノール	Azunol	Y	high	
+アズノールST	Azunol ST	Y	high	
+アズノールうがい	Azunol	Y	high	stem fixed: アズノール
+アズレイうがい	Azulei	Y	low	stem fixed: アズレイ
+アズロキサ	Azloxa	Y	medium	
+アセトキープ	Acetokeep	Y	low	
+アセノベル	Acenobel	Y	medium	
+アセリオ	Acelio	Y	high	
+アセレンド	Aselend	Y	medium	
+アゼプチン	Azeptin	Y	high	
+アゾルガ	Azorga	Y	high	
+アタバニン	Atabanin	Y	low	
+アタラックス	Atarax	Y	high	
+アタラックス-P	Atarax-P	Y	high	
+アダプチノール	Adaptinol	Y	high	
+アダラート	Adalat	Y	high	
+アテキュラ	Atectura	Y	high	
+アテディオ	Atedio	Y	high	
+アテレック	Atelec	Y	high	
+アディノベイト	Adynovate	Y	high	
+アデカット	Adecut	Y	high	
+アデスタン	Adestan	Y	high	
+アデノスキャン	Adenoscan	Y	high	
+アデホス-Lコーワ	Adetphos-L Kowa	Y	medium	
+アデホスコーワ	Adetphos Kowa	Y	medium	
+アデムパス	Adempas	Y	high	
+アトガム	Atgam	Y	high	
+アトニン-O	Atonin-O	Y	high	
+アトラント	Atolant	Y	high	
+アトロベントエロゾル	Atrovent	Y	high	stem fixed: アトロベント
+アトワゴリバース	Atwagoreverse	Y	low	
+アトーゼット	Atozet	Y	high	
+アドエア	Adoair	Y	high	
+アドシルカ	Adcirca	Y	high	
+アドステロール-I	Adosterol-I	Y	medium	
+アドセトリス	Adcetris	Y	high	
+アドトラーザ	Adtralza	Y	high	
+アドナ	Adona	Y	high	
+アドフィード	Adofeed	Y	high	
+アドベイト	Advate	Y	high	
+アドリアシン	Adriacin	Y	high	
+アナエブリ	Andembry	Y	high	
+アナフラニール	Anafranil	Y	high	
+アナペイン	Anapeine	Y	high	
+アニスーマ	Anisuma	Y	low	
+アニュイティ	Arnuity	Y	high	
+アネキセート	Anexate	Y	high	
+アネメトロ	Anaemetro	Y	high	
+アネレム	Anerem	Y	high	
+アノーロエリプタ	Anoro Ellipta	Y	high	
+アバスチン	Avastin	Y	high	
+アバプロ	Avapro	Y	high	
+アバレプト懸濁性	Avarept	Y	low	stem fixed: アバレプト
+アビガン	Avigan	Y	high	
+アピドラ	Apidra	Y	high	
+アフィニトール	Afinitor	Y	high	
+アフタゾロン	Aftasolon	Y	medium	
+アフタッチ	Aftach	Y	high	
+アブストラル	Abstral	Y	high	
+アブラキサン	Abraxane	Y	high	
+アプニション	Apnition	Y	medium	
+アベクマ	Abecma	Y	high	
+アベロックス	Avelox	Y	high	
+アボネックス	Avonex	Y	high	
+アボルブ	Avolve	Y	high	
+アポカイン	Apokyn	Y	high	
+アポハイド	Apohide	Y	high	
+アマリール	Amaryl	Y	high	
+アマージ	Amerge	Y	high	
+アミゼットB	Amizet B	Y	medium	
+アミティーザ	Amitiza	Y	high	
+アミニック	Aminic	Y	medium	
+アミノレバン	Aminoleban	Y	high	
+アミノレバンEN	Aminoleban EN	Y	high	
+アミパレン	Amiparen	Y	high	
+アミユー	Amiyu	Y	medium	
+アミヴィッド	Amyvid	Y	high	
+アムシェプリ	Amchepry	Y	medium	
+アムノレイク	Amnolake	Y	high	
+アムビゾーム	AmBisome	Y	high	
+アムベルビスト	Ambervist	Y	low	transliterated; gadoquatrane (Bayer)
+アムヴトラ	Amvuttra	Y	high	
+アメナリーフ	Amenalief	Y	high	
+アメパロモ	Amepalomo	Y	medium	
+アモバン	Amoban	Y	high	
+アラグリオ	Alaglio	Y	high	
+アラグリオ内	Alaglio	Y	high	stem fixed: アラグリオ
+アラセナ-A	Arasena-A	Y	high	
+アラノンジー	Arranon G	Y	medium	
+アラバ	Arava	Y	high	
+アラベル内	Alabel	Y	high	stem fixed: アラベル
+アラミスト	Allermist	Y	high	
+アリクストラ	Arixtra	Y	high	
+アリケイス	Arikayce	Y	high	
+アリセプト	Aricept	Y	high	
+アリセプトD	Aricept D	Y	high	
+アリセプト内服	Aricept	Y	high	stem fixed: アリセプト
+アリッサ	Alyssa	Y	medium	
+アリドネ	Allydone	Y	medium	
+アリナミン	Alinamin	Y	high	
+アリナミンF	Alinamin F	Y	high	
+アリミデックス	Arimidex	Y	high	
+アリムタ	Alimta	Y	high	
+アリメジン	Alimezine	Y	high	
+アルギU	Argi-U	Y	medium	
+アルギメート	Argimate	Y	medium	
+アルケラン	Alkeran	Y	high	
+アルサルミン	Ulcerlmin	Y	high	
+アルスロマチック関節手術	Arthromatic	Y	medium	stem fixed: アルスロマチック
+アルセノール	Arsenol	Y	low	
+アルタット	Altat	Y	high	
+アルダクトンA	Aldactone A	Y	high	
+アルチバ	Ultiva	Y	high	
+アルツディスポ関節	Artz Dispo	Y	high	stem fixed: アルツディスポ
+アルト	Alto	Y	medium	
+アルトフェッド	Altofed	Y	low	
+アルドメット	Aldomet	Y	high	
+アルピニー	Alpiny	Y	high	
+アルブミナー	Albuminar	Y	high	
+アルブミン-ベーリング	Albumin-Behring	Y	high	
+アルボ	Alvo	Y	high	
+アルメタ	Almeta	Y	high	
+アルロイドG	Alloid G	Y	high	
+アルンブリグ	Alunbrig	Y	high	
+アレギサール	Alegysal	Y	high	
+アレグラ	Allegra	Y	high	
+アレサガ	Allesaga	Y	high	
+アレジオン	Alesion	Y	high	
+アレジオンLX	Alesion LX	Y	high	
+アレジオン眼瞼	Alesion	Y	high	stem fixed: アレジオン
+アレセンサ	Alecensa	Y	high	
+アレビアチン	Aleviatin	Y	high	
+アレベール	Alevaire	Y	high	
+アレモ	Alhemo	Y	high	
+アレロック	Allelock	Y	high	
+アロカリス	Arokaris	Y	medium	
+アロキシ	Aloxi	Y	high	
+アロステムシート	Allostem Sheet	Y	low	
+アロフィセル	Alofisel	Y	high	
+アロフト	Arofuto	Y	high	
+アロマシン	Aromasin	Y	high	
+アローゼン	Alosenn	Y	high	
+アンカロン	Ancaron	Y	high	
+アンコチル	Ancotil	Y	high	
+アンサー	Ancer	Y	high	
+アンソッコウチンキ	Benzoin tincture	N	high	generic name (安息香チンキ)
+アンチレクス	Antirex	Y	high	
+アンテベート	Antebate	Y	high	
+アンヒバ	Anhiba	Y	high	
+アンプラーグ	Anplag	Y	high	
+アンペック	Anpec	Y	high	
+アーウィナーゼ	Erwinase	Y	high	
+アーチスト	Artist	Y	high	
+アーテン	Artane	Y	high	
+アートセレブ脳脊髄手術	Artcereb	Y	high	stem fixed: アートセレブ
+アービタックス	Erbitux	Y	high	
+アーリーダ	Erleada	Y	high	
+イエスカルタ	Yescarta	Y	high	
+イオメロン	Iomeron	Y	high	
+イクスタンジ	Xtandi	Y	high	
+イクセロン	Exelon	Y	high	
+イグザレルト	Xarelto	Y	high	
+イコタイド	Icotide	Y	low	
+イジュド	Imjudo	Y	high	
+イスツリサ	Isturisa	Y	high	
+イストダックス	Istodax	Y	high	
+イスパロクト	Esperoct	Y	high	
+イズカーゴ	Izcargo	Y	high	
+イセルティ	Yselty	Y	high	
+イソジン	Isodine	Y	high	
+イソジンガーグル	Isodine Gargle	Y	high	
+イソジンスクラブ	Isodine Scrub	Y	high	
+イソジンフィールド	Isodine Field	Y	high	
+イソゾール	Isozol	Y	high	
+イソバイド	Isobide	Y	high	
+イソビスト	Isovist	Y	high	
+イソプリノシン	Isoprinosine	Y	high	
+イソメニール	Isomenyl	Y	medium	
+イダマイシン	Idamycin	Y	high	
+イデルビオン	Idelvion	Y	high	
+イトリゾール	Itrizole	Y	high	
+イドビンソ	Idvynso	Y	low	
+イドメシン	Idomethine	Y	high	
+イドメシンコーワ	Idomethine Kowa	Y	high	
+イドメシンコーワゾル	Idomethine Kowa Sol	Y	high	
+イナビル	Inavir	Y	high	
+イニシンク	Inisync	Y	high	
+イヌリード	Inulead	Y	high	
+イノソリッド	Inosolid	Y	medium	
+イノバン	Inovan	Y	high	
+イノフィード	Inofeed	Y	medium	
+イノベロン	Inovelon	Y	high	
+イノラス	Enorras	Y	high	
+イノリン	Inolin	Y	high	
+イフェクサー	Effexor	Y	high	
+イブグリース	Ebglyss	Y	high	
+イブトロジー	Ibtrozi	Y	medium	
+イブランス	Ibrance	Y	high	
+イブリーフ	Ibrief	Y	low	
+イベニティ	Evenity	Y	high	
+イミグラン	Imigran	Y	high	
+イミフィンジ	Imfinzi	Y	high	
+イムシブリー	Imcivree	Y	high	
+イムセラ	Imusera	Y	high	
+イムデトラ	Imdelltra	Y	high	
+イムネース	Imunace	Y	high	
+イムノブラダー膀	Immunobladder	Y	high	stem fixed: イムノブラダー
+イムノマックス-γ	Immunomax-gamma	Y	medium	
+イムブルビカ	Imbruvica	Y	high	
+イムルリオ	Inluriyo	Y	medium	
+イラリス	Ilaris	Y	high	
+イリボー	Irribow	Y	high	
+イルトラ	Irtra	Y	high	
+イルベタン	Irbetan	Y	high	
+イルミア	Ilumya	Y	high	
+イレッサ	Iressa	Y	high	
+イロクテイト	Eloctate	Y	high	
+イワコールエタノール	Iwacol	Y	low	stem fixed: イワコール
+インクレミン	Incremin	Y	high	
+インサイド	Inside	Y	high	
+インジウムDTPA	Indium DTPA (111In)	N	high	generic radiopharmaceutical name
+インタール	Intal	Y	high	
+インダシン	Indacin	Y	high	
+インチュニブ	Intuniv	Y	high	
+インテナース	Intenurse	Y	medium	
+インテバン	Inteban	Y	high	
+インデラル	Inderal	Y	high	
+イントラリポス	Intralipos	Y	high	
+インフリー	Infree	Y	high	
+インフリーS	Infree S	Y	high	
+インライタ	Inlyta	Y	high	
+インレビック	Inrebic	Y	high	
+インヴェガ	Invega	Y	high	
+イーケプラ	E Keppra	Y	high	
+イーシー・ドパール	EC-Doparl	Y	high	
+イーフェン	E-fen	Y	medium	
+ウィフガート	Vyvgart	Y	high	
+ウインタミン	Wintermin	Y	high	
+ウェイリズ	Wayrilz	Y	high	
+ウェリレグ	Welireg	Y	high	
+ウェールナラ	Wellnara	Y	high	
+ウゴービ	Wegovy	Y	high	
+ウチダのイレイセンM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのインチンコウM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのオウギM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのオウバクM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのオウヒM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのカンゾウM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのガジュツM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのキジツM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのキッピM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのケイヒM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのコウジン	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのコウジンM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのコウボク	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのサイコM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのサフランM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのサンヤクM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのシュクシャM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのシンイM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのジオウM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのジコッピM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのソウジュツM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのチモM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのトウガシM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのトウキM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのドクカツM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのハンゲM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのビャクジュツM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのブクリョウM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダのヤクチM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの修治ブシM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの八味	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの炮附子	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの烏頭	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの無水ボウショウM	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウチダの附子	Uchida	Y	medium	company crude-drug line; stem fixed: ウチダの
+ウテメリン	Utemerin	Y	high	
+ウトロゲスタン腟	Utrogestan	Y	high	stem fixed: ウトロゲスタン
+ウパシタ	Upasita	Y	high	
+ウブレチド	Ubretid	Y	high	
+ウプトラビ	Uptravi	Y	high	
+ウラリット	Uralyt	Y	high	
+ウラリット-U	Uralyt-U	Y	high	
+ウリアデック	Uriadec	Y	high	
+ウリトス	Uritos	Y	high	
+ウルグート	Ulgut	Y	high	
+ウルティブロ	Ultibro	Y	high	
+ウルトラテクネカウ	Ultratechnekow	Y	high	
+ウレパール	Urepearl	Y	high	
+ウロカルン	Urocalun	Y	high	
+ウロナーゼ	Uronase	Y	high	
+ウロナーゼ冠動	Uronase	Y	high	stem fixed: ウロナーゼ
+ウロマチックS泌尿器科	Uromatic S	Y	medium	stem fixed: ウロマチックS
+ウロミテキサン	Uromitexan	Y	high	
+エアウィン	Airwin	Y	medium	
+エイゾプト懸濁性	Azopt	Y	high	stem fixed: エイゾプト
+エイフスチラ	Afstyla	Y	high	
+エイベリス	Eybelis	Y	high	
+エイベリスミニ	Eybelis Mini	Y	high	
+エカード	Ecard	Y	high	
+エキザルベ	Exalbe	Y	medium	
+エキシデンサー	Exdensur	Y	high	
+エキスコプリ	Xcopri	Y	high	
+エクア	Equa	Y	high	
+エクサシン	Exacin	Y	high	
+エクストラニール	Extraneal	Y	high	
+エクセグラン	Excegran	Y	high	
+エクセルダーム	Exelderm	Y	high	
+エクテリー	Ekterly	Y	high	
+エクフィナ	Equfina	Y	high	
+エクメット	Equmet	Y	high	
+エクラー	Eclar	Y	high	
+エクラープラスター	Eclar Plaster	Y	high	
+エクリラ	Eklira	Y	high	
+エクロック	Ecclock	Y	high	
+エコリシン	Ecolicin	Y	high	
+エコ消エタ	Eco Shoeta	Y	low	
+エザルミア	Ezharmia	Y	high	
+エジャイモ	Enjaymo	Y	high	
+エジュラント	Edurant	Y	high	
+エスエーワン	SA One	Y	low	
+エスカゾール	Eskazole	Y	high	
+エスポー	Espo	Y	high	
+エスポー皮下	Espo	Y	high	stem fixed: エスポー
+エスラックス	Eslax	Y	high	
+エスロンB	Eslon B	Y	low	
+エスワンタイホウ	S-1 Taiho	Y	medium	
+エチコール	Ethicol	Y	medium	
+エックスフォージ	Exforge	Y	high	
+エディロール	Edirol	Y	high	
+エトカマ	Etokama	Y	low	
+エトキシスクレロール	Aethoxysklerol	Y	high	
+エドスチラドリン膀胱内	Adstiladrin	Y	high	stem fixed: エドスチラドリン
+エドルミズ	Adlumiz	Y	high	
+エナジア	Enerzair	Y	high	
+エナルモンデポー	Enarmon Depot	Y	high	
+エナロイ	Enaroy	Y	high	
+エヌケーエスワン	NK S-1	Y	medium	
+エヌジェンラ	Ngenla	Y	high	
+エネフリード	Enefluid	Y	high	
+エネマスター	Enemaster	Y	medium	
+エネーボ	Enevo	Y	high	
+エバステル	Ebastel	Y	high	
+エバミール	Evamyl	Y	high	
+エパデール	Epadel	Y	high	
+エパデールEM	Epadel EM	Y	high	
+エパデールS	Epadel S	Y	high	
+エビスタ	Evista	Y	high	
+エビプロスタット	Eviprostat	Y	high	
+エビリファイ	Abilify	Y	high	
+エビリファイ持続性	Abilify	Y	high	stem fixed: エビリファイ
+エピ	EpiPen	Y	high	stem fixed: エピペン
+エピデュオ	Epiduo	Y	high	
+エピビル	Epivir	Y	high	
+エピリド	Epirid	Y	low	
+エピレオプチマル	Epileo Petit Mal	Y	high	
+エフィエント	Effient	Y	high	
+エフピー	FP	Y	high	
+エフメノ	Fmeno	Y	medium	
+エブトール	Ebutol	Y	high	
+エブランチル	Ebrantil	Y	high	
+エブリスディ	Evrysdi	Y	high	
+エプキンリ	Epkinly	Y	high	
+エプクルーサ	Epclusa	Y	high	
+エプジコム	Epzicom	Y	high	
+エベレンゾ	Evrenzo	Y	high	
+エホチール	Effortil	Y	high	
+エボザック	Evoxac	Y	high	
+エボルトラ	Evoltra	Y	high	
+エポジン	Epogin	Y	high	
+エポセリン	Epocelin	Y	high	
+エミレース	Emilace	Y	high	
+エムガルティ	Emgality	Y	high	
+エムパベリ	Empaveli	Y	high	
+エムプリシティ	Empliciti	Y	high	
+エムラ	Emla	Y	high	
+エラスチーム	Elastym	Y	medium	
+エラヒア	Elahere	Y	high	
+エラプレース	Elaprase	Y	high	
+エリキュース	Eliquis	Y	high	
+エリザス	Erizas	Y	high	
+エリザス点鼻粉	Erizas	Y	high	stem fixed: エリザス
+エリル	Eril	Y	high	
+エルカルチンFF	L-Cartin FF	Y	high	
+エルサメット	Elsamet	Y	medium	
+エルサメットS	Elsamet S	Y	medium	
+エルシトニン	Elcitonin	Y	high	
+エルゾンリス	Elzonris	Y	high	
+エルネオパNF	Elneopa NF	Y	high	
+エルプラット	Elplat	Y	high	
+エルレフィオ	Elrexfio	Y	high	
+エレジェクト	Elejec	Y	medium	
+エレビジス	Elevidys	Y	high	
+エレメンミック	Elemenmic	Y	high	
+エレンタール	Elental	Y	high	
+エレンタールP乳幼児	Elental P	Y	high	stem fixed: エレンタールP
+エンクラッセ	Encruse	Y	high	
+エンシュア・H	Ensure H	Y	high	
+エンシュア・リキッド	Ensure Liquid	Y	high	
+エンスプリング	Enspryng	Y	high	
+エンタイビオ	Entyvio	Y	high	
+エンドキサン	Endoxan	Y	high	
+エンハーツ	Enhertu	Y	high	
+エンブレル	Enbrel	Y	high	
+エンペシド	Empecid	Y	high	
+エンペラシン	Emperacin	Y	medium	
+エンレスト	Entresto	Y	high	
+エンレスト粒状	Entresto	Y	high	stem fixed: エンレスト
+エヴキーザ	Evkeeza	Y	high	
+エースコール	Acecol	Y	high	
+オイグルコン	Euglucon	Y	high	
+オイラゾン	Eurason	Y	medium	
+オイラックス	Eurax	Y	high	
+オイラックスH	Eurax H	Y	high	
+オウギダイコーM	Daiko	Y	medium	company crude-drug line; stem fixed: ダイコー
+オキサロール	Oxarol	Y	high	
+オキナゾール	Oxinazole	Y	high	
+オキノーム	Oxinorm	Y	high	
+オキファスト	Oxifast	Y	high	
+オクソラレン	Oxsoralen	Y	high	
+オクトレオスキャン	OctreoScan	Y	high	
+オジェンダ	Ojemda	Y	high	
+オスタバロ	Ostabalo	Y	medium	
+オスポロット	Ospolot	Y	high	
+オゼックス	Ozex	Y	high	
+オゼンピック	Ozempic	Y	high	
+オダイン	Odyne	Y	high	
+オテズラ	Otezla	Y	high	
+オデフシィ	Odefsey	Y	high	
+オドリック	Odric	Y	high	
+オニバイド	Onivyde	Y	high	
+オノアクト	Onoact	Y	high	
+オノン	Onon	Y	high	
+オパルモン	Opalmon	Y	high	
+オビザー	Obizur	Y	high	
+オビドレル	Ovidrel	Y	high	
+オファコル	Orphacol	Y	medium	
+オフェブ	Ofev	Y	high	
+オフサグリーン	Ophthagreen	Y	high	
+オフサロン	Ofsalon	Y	low	
+オフミック	Ofmic	Y	low	
+オプジーボ	Opdivo	Y	high	
+オプスミット	Opsumit	Y	high	
+オプスミット小児	Opsumit	Y	high	stem fixed: オプスミット
+オプソ	Opso	Y	high	
+オプチレイ	Optiray	Y	high	
+オプフォルダ	Opfolda	Y	high	
+オペガン	Opegan	Y	high	
+オペガードMA	Opeguard MA	Y	high	
+オペプリム	Opeprim	Y	high	
+オムジャラ	Omjjara	Y	high	
+オムニパーク	Omnipaque	Y	high	
+オメガシン	Omegacin	Y	high	
+オラスポア小児	Oraspor	Y	medium	stem fixed: オラスポア
+オラセフ	Oracef	Y	high	
+オラデオ	Orladeyo	Y	high	
+オラドール	Oradol	Y	high	
+オラドールS	Oradol S	Y	high	
+オラビ	Oravi	Y	high	
+オラペネム小児	Orapenem	Y	high	stem fixed: オラペネム
+オルガドロン	Orgadrone	Y	high	
+オルガドロン点眼・点耳	Orgadrone	Y	high	stem fixed: オルガドロン
+オルケディア	Orkedia	Y	high	
+オルセノン	Olcenon	Y	high	
+オルダミン	Oldamin	Y	high	
+オルツビーオ	Altuvoct	Y	medium	
+オルテクサー	Ortexer	Y	medium	
+オルドレブ	Ordrev	Y	low	
+オルプロリクス	Alprolix	Y	high	
+オルベスコ	Alvesco	Y	high	
+オルミエント	Olumiant	Y	high	
+オルミエント内	Olumiant	Y	high	stem fixed: オルミエント
+オルメテック	Olmetec	Y	high	
+オレンシア	Orencia	Y	high	
+オンキャスパー	Oncaspar	Y	high	
+オングリザ	Onglyza	Y	high	
+オンコビン	Oncovin	Y	high	
+オンジェンティス	Ongentys	Y	high	
+オンスイク	Onsuiq	Y	low	
+オンデキサ	Ondexxya	Y	high	
+オンブレス	Onbrez	Y	high	
+オンボー	Omvoh	Y	high	
+オーキシス	Oxis	Y	high	
+オークル	Orcl	Y	medium	
+オーグメンチン	Augmentin	Y	high	
+オースギよく苡仁湯エキスTG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ七物降下湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ三黄瀉心湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ乙字湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ五虎湯エキス	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ人参湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ人参養栄湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ八味地黄	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ六君子湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ加味帰脾湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ加味逍遙	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ加工ブシ	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ十全大補湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ十味敗毒湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ半夏厚朴湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ半夏厚朴湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ半夏瀉心湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ四君子湯エキス	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ四苓湯	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ大柴胡湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ大柴胡湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ大黄甘草湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ大黄甘草湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ安中	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小半夏加茯苓湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小建中湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小柴胡湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小柴胡湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小青竜湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ小青竜湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ川きゅう茶調	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ平胃	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ当帰四逆加呉茱萸生姜湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ当帰芍薬	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ抑肝	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ柴胡加竜骨牡蛎湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ柴胡桂枝湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桂枝加竜骨牡蛎湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桂枝加芍薬湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桂枝加苓朮附湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桂枝湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桂枝茯苓	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ桃核承気湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ消風	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ清上防風湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ温清飲エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ猪苓湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ甘麦大棗湯エキスTG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ疎経活血湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ神秘湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ苓桂朮甘湯エキスTG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ茵ちん蒿湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ荊芥連翹湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ葛根湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ葛根湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ葛根湯加川きゅう辛夷エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ補中益気湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ辛夷清肺湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ酸棗仁湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ防已黄耆湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ防風通聖	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ麻子仁	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ麻杏よく甘湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ麻杏甘石湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ黄連解毒湯エキスG	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オースギ黄連解毒湯エキスT	Ohsugi	Y	high	company Kampo line; stem fixed: オースギ
+オーゼイフル	Ozeiful	Y	low	
+オータイロ	Augtyro	Y	high	
+オーツカMV	Otsuka MV	Y	high	
+オーファディン	Orfadin	Y	high	
+オーラ	Ora	Y	low	
+オー消エタ	O Shoeta	Y	low	
+カイトリル	Kytril	Y	high	
+カイプロリス	Kyprolis	Y	high	
+カイロック	Kairock	Y	low	
+カシワドール	Kashiwadol	Y	medium	
+カソデックス	Casodex	Y	high	
+カタクロット	Cataclot	Y	high	
+カタプレス	Catapres	Y	high	
+カタリン	Catalin	Y	high	
+カタリンK	Catalin K	Y	high	
+カチーフN	Kachiful N	Y	low	
+カデックス	Cadex	Y	high	
+カデュエット	Caduet	Y	high	
+カトレップ	Catlep	Y	high	
+カドサイラ	Kadcyla	Y	high	
+カナグル	Canaglu	Y	high	
+カナリア	Canalia	Y	high	
+カヌマ	Kanuma	Y	high	
+カバサール	Cabaser	Y	high	
+カフコデN	Cafcode N	Y	medium	
+カブリビ	Cablivi	Y	high	
+カプトリル	Captoril	Y	high	
+カプレルサ	Caprelsa	Y	high	
+カボメティクス	Cabometyx	Y	high	
+カムザイオス	Camzyos	Y	high	
+カリエード	Kaliade	Y	low	
+カリメート	Kalimate	Y	high	
+カルグート	Kalgut	Y	high	
+カルケンス	Calquence	Y	high	
+カルコーパ	Carcopa	Y	medium	
+カルスロット	Calslot	Y	high	
+カルセド	Calsed	Y	high	
+カルタン	Caltan	Y	high	
+カルチコール	Calcicol	Y	high	
+カルディオダイン	Cardiodine	Y	medium	
+カルデナリン	Cardenalin	Y	high	
+カルナクリン	Kalnacrin	Y	medium	
+カルバン	Calvan	Y	high	
+カルブロック	Calblock	Y	high	
+カルベニン	Carbenin	Y	high	
+カレトラ	Kaletra	Y	high	
+カログラ	Carogra	Y	high	
+カロナール	Calonal	Y	high	
+カンサイダス	Cancidas	Y	high	
+カーディオライト	Cardiolite	Y	high	
+カーディオライト 第一	Cardiolite	Y	high	stem fixed: カーディオライト
+カーバグル	Carbaglu	Y	high	
+カーボスター透析剤	Carbostar	Y	medium	stem fixed: カーボスター
+カーボスター透析剤・L	Carbostar L	Y	medium	stem fixed: カーボスター・L
+カーボスター透析剤・M	Carbostar M	Y	medium	stem fixed: カーボスター・M
+カーボスター透析剤・P	Carbostar P	Y	medium	stem fixed: カーボスター・P
+ガザイバ	Gazyva	Y	high	
+ガスコン	Gascon	Y	high	
+ガスコンドロップ	Gascon Drop	Y	high	
+ガスサール	Gassal	Y	low	
+ガスター	Gaster	Y	high	
+ガスターD	Gaster D	Y	high	
+ガスチーム	Gaschim	Y	low	
+ガストログラフイン経口	Gastrografin	Y	high	stem fixed: ガストログラフイン
+ガスモチン	Gasmotin	Y	high	
+ガスロンN	Gaslon N	Y	high	
+ガドビスト	Gadovist	Y	high	
+ガナトン	Ganaton	Y	high	
+ガニレスト	Ganirest	Y	high	
+ガミファント	Gamifant	Y	high	
+ガラフォルド	Galafold	Y	high	
+ガランターゼ	Galantase	Y	high	
+ガリアファーム	GalliaPharm	Y	high	
+ガリアファーム溶出	GalliaPharm	Y	high	stem fixed: ガリアファーム
+ガンマガード	Gammagard	Y	high	
+キイジェクト	Keyject	Y	low	
+キイトルーダ	Keytruda	Y	high	
+キサラタン	Xalatan	Y	high	
+キシレステシンA	Xylestesin-A	Y	high	
+キシロカイン	Xylocaine	Y	high	
+キシロカインポンプ	Xylocaine	Y	high	stem fixed: キシロカイン
+キックリン	Kiklin	Y	high	
+キドニーシンチTc	Kidney Scinti Tc	Y	medium	
+キドパレン	Kidpalen	Y	medium	
+キドミン	Kidmin	Y	high	
+キネダック	Kinedak	Y	high	
+キネレット	Kineret	Y	high	
+キプレス	Kipres	Y	high	
+キムリア	Kymriah	Y	high	
+キャップバックス	Capvaxive	Y	high	
+キャブピリン	Cabpirin	Y	high	
+キャベジンUコーワ	Cabagin U Kowa	Y	high	
+キュバール	Qvar	Y	high	
+キュビシン	Cubicin	Y	high	
+キュービトル	Cuvitru	Y	high	
+キロサイド	Cylocide	Y	high	
+キロサイドN	Cylocide N	Y	high	
+キンダリー透析剤	Kindaly	Y	medium	stem fixed: キンダリー (透析剤 = dialysate)
+キンダリー透析剤AF	Kindaly AF	Y	medium	stem fixed: キンダリーAF (透析剤 = dialysate)
+ギブラーリ	Givlaari	Y	high	
+ギャバロン髄	Gabalon	Y	high	stem fixed: ギャバロン (髄注 = intrathecal)
+ギリアデル脳内留置	Gliadel	Y	high	stem fixed: ギリアデル (脳内留置用剤 = intracerebral implant)
+クアルソディ髄	Qalsody	Y	high	stem fixed: クアルソディ (髄注 = intrathecal)
+クエストラン粉	Questran	Y	high	stem fixed: クエストラン (粉末 = powder)
+クエンメット	Quenmet	Y	low	
+クライジェファ	Kryjefa	Y	low	
+クラシエよく苡仁湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ三黄瀉心湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ乙字湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ五苓	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ五虎湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ人参湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ人参養栄湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ八味地黄	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ六君子湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ六味	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ加味帰脾湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ加味逍遙	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ十全大補湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ十味敗毒湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ半夏厚朴湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ半夏瀉心湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ半夏白朮天麻湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ四物湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ大柴胡湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ安中	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ小半夏加茯苓湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ小柴胡湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ小青竜湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ当帰四逆加呉茱萸生姜湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ当帰芍薬	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ抑肝	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ柴朴湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ柴胡加竜骨牡蛎湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ柴胡桂枝湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ柴苓湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桂枝人参湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桂枝加竜骨牡蛎湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桂枝加芍薬湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桂枝加苓朮附湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桂枝茯苓	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ桃核承気湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ温清飲エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ猪苓湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ甘草湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ白虎加人参湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ神秘湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ芍薬甘草湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ苓桂朮甘湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ茵ちん蒿湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ葛根湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ葛根湯加川きゅう辛夷エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ補中益気湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ辛夷清肺湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ防已黄耆湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ防風通聖	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ麻杏よく甘湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ麻黄湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラシエ黄連解毒湯エキス	Kracie	Y	high	company Kampo line (Kampo extract)
+クラバモックス小児	Clavamox	Y	high	stem fixed: クラバモックス (小児用 = pediatric)
+クラビット	Cravit	Y	high	
+クラフォラン	Claforan	Y	high	
+クラリシッド	Klaricid	Y	high	
+クラリチン	Claritin	Y	high	
+クラリチンレディタブ	Claritin Reditabs	Y	high	
+クランポール	Crampol	Y	medium	
+クリアクター	Cleactor	Y	high	
+クリアナール	Cleanal	Y	high	
+クリアボーン	Clearbone	Y	medium	
+クリアミン	Clearmin	Y	medium	
+クリストファン	Cristophan	Y	low	
+クリニザルツ	Clinisalz	Y	medium	
+クリースビータ	Crysvita	Y	high	
+クレキサン	Clexane	Y	high	
+クレストール	Crestor	Y	high	
+クレセンバ	Cresemba	Y	high	
+クレナフィン爪	Clenafin	Y	high	stem fixed: クレナフィン (爪外用液 = nail solution)
+クレミン	Cremin	Y	medium	
+クレミール	Cremil	Y	low	
+クレメジン	Kremezin	Y	high	
+クレメジン速崩	Kremezin	Y	high	stem fixed: クレメジン (速崩錠 = rapidly disintegrating tablet)
+クロザリル	Clozaril	Y	high	
+クロバインA	Clobine A	Y	low	
+クロフェクトン	Clofekton	Y	medium	
+クロフェドリンS	Clofedrin S	Y	medium	
+クロヘキシン	Clohexin	Y	low	
+クロマイ	Chlomy	Y	medium	
+クロマイ-P	Chlomy-P	Y	medium	
+クロロマイセチン	Chloromycetin	Y	high	
+クロロマイセチンサクシネート	Chloromycetin Succinate	Y	high	
+クロロマイセチン局所	Chloromycetin	Y	high	stem fixed: クロロマイセチン (局所用液 = topical solution)
+クービビック	Quviviq	Y	high	
+グラアルファ	Glaalpha	Y	medium	
+グラクティブ	Glactiv	Y	high	
+グラケー	Glakay	Y	high	
+グラセプター	Graceptor	Y	high	
+グラナテック	Glanatec	Y	high	
+グラマリール	Gramalil	Y	high	
+グラン	Gran	Y	high	
+グランダキシン	Grandaxin	Y	high	
+グリコラン	Glycoran	Y	high	
+グリジール	Grizil	Y	low	
+グリジールスカルプ	Grizil Scalp	Y	low	
+グリセオール	Glyceol	Y	high	
+グリセレブ	Glycereb	Y	medium	
+グリチロン	Glycyron	Y	high	
+グリベック	Glivec	Y	high	
+グリミクロン	Glimicron	Y	high	
+グリミクロンHA	Glimicron HA	Y	high	
+グリメサゾン	Glymesason	Y	medium	
+グルアセト	Gluaceto	Y	medium	
+グルコジンR・エタノール	Glucodin R Ethanol	Y	low	
+グルコジンW・エタノール	Glucodin W Ethanol	Y	low	
+グルトパ	Grtpa	Y	high	
+グルファスト	Glufast	Y	high	
+グルベス	Glubes	Y	high	
+グレースビット	Gracevit	Y	high	
+グロウジェクト	Growject	Y	high	
+グロベニン-I	Globenin-I	Y	medium	
+グーフィス	Goofice	Y	high	
+ケアラム	Careram	Y	high	
+ケアロード	Careload	Y	medium	
+ケイキサレート	Kayexalate	Y	high	
+ケイセントラ	Kcentra	Y	high	
+ケイツー	Kaytwo	Y	high	
+ケイツーN	Kaytwo N	Y	high	
+ケイラーゼSA	Kaylase SA	Y	low	
+ケサンラ	Kisunla	Y	high	
+ケシンプタ	Kesimpta	Y	high	
+ケタス	Ketas	Y	high	
+ケタラール	Ketalar	Y	high	
+ケナコルト-A	Kenacort-A	Y	high	
+ケナコルト-A皮内	Kenacort-A	Y	high	stem fixed: ケナコルト-A (皮内用 = intradermal)
+ケフラール	Kefral	Y	high	
+ケフレックス	Keflex	Y	high	
+ケブザラ	Kevzara	Y	high	
+ケラチナミンコーワ	Keratinamin Kowa	Y	high	
+ケルロング	Kerlong	Y	high	
+ケレンディア	Kerendia	Y	high	
+ケンブラン	Kenbran	Y	low	
+ケーワン	Kaywan	Y	high	
+ゲンタシン	Gentacin	Y	high	
+ゲンボイヤ	Genvoya	Y	high	
+ゲーベン	Geben	Y	high	
+コアキシン	Coaxin	Y	medium	
+コアテック	Coretec	Y	high	
+コアベータ	Corebeta	Y	high	
+コスパノン	Cospanon	Y	high	
+コスメゲン	Cosmegen	Y	high	
+コセルゴ	Koselugo	Y	high	
+コセンティクス	Cosentyx	Y	high	
+コソプト	Cosopt	Y	high	
+コソプトミニ	Cosopt Mini	Y	high	
+コタローきゅう帰膠艾湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー三黄瀉心湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー乙字湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー九味檳榔湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー五積	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー五苓	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー人参湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー人参養栄湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー八味	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー六君子湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー加味逍遙	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー十全大補湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー十味敗毒湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー半夏厚朴湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー半夏瀉心湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー半夏白朮天麻湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー呉茱萸湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー四物湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー大建中湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー大承気湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー大柴胡湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー大柴胡湯去大黄エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー大黄牡丹皮湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー安中	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー小半夏加茯苓湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー小建中湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー小柴胡湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー小青竜湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー平胃	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー当帰四逆加呉茱萸生姜湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー当帰芍薬	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー抑肝	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー排膿	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー木防已湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー柴胡加竜骨牡蛎湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー柴胡桂枝乾姜湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー柴胡桂枝湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー柴胡清肝湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー柴陥湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桂枝加朮附湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桂枝加竜骨牡蛎湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桂枝加芍薬湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桂枝湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桂枝茯苓	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桃核承気湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー桔梗石膏エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー梔子柏皮湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー消風	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー温清飲エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー温経湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー炙甘草湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー猪苓湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー甘麦大棗湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー白虎加人参湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー真武湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー神秘湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー竜胆瀉肝湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー腸癰湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー芍薬甘草湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー苓姜朮甘湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー苓桂朮甘湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー苓甘姜味辛夏仁湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー茯苓飲エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー茵ちん蒿湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー葛根湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー葛根湯加辛夷川きゅうエキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー補中益気湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー越婢加朮湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー辛夷清肺湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー通導	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー防已黄耆湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー防風通聖	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー香蘇	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麦門冬湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麻子仁	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麻杏よく甘湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麻杏甘石湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麻黄湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー麻黄附子細辛湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー黄連湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コタロー黄連解毒湯エキス	Kotaro	Y	high	company Kampo line (Kampo extract)
+コディオ	Co-Dio	Y	high	
+コニール	Coniel	Y	high	
+コバールトリイ	Kovaltry	Y	high	
+コパキソン	Copaxone	Y	high	
+コムクロシャンプー	Comclo	Y	high	stem fixed: コムクロ (シャンプー = shampoo dosage form)
+コムタン	Comtan	Y	high	
+コムレクス	Comlex	Y	medium	
+コメリアンコーワ	Comelian Kowa	Y	high	
+コララン	Coralan	Y	high	
+コリナコール	Colinacol	Y	low	
+コリフメシン	Corifmecin	Y	low	
+コリマイシン	Colimycin	Y	medium	
+コルスバ	Korsuva	Y	high	
+コルドリン	Coldrin	Y	high	
+コレアジン	Choreazine	Y	medium	
+コレクチム	Corectim	Y	high	
+コレチメント	Cortiment	Y	high	
+コレバイン	Cholebine	Y	high	
+コレバインミニ	Cholebine Mini	Y	high	
+コロンフォート内	Colonfort	Y	medium	stem fixed: コロンフォート (内用懸濁液 = oral suspension)
+コンサータ	Concerta	Y	high	
+コンスタン	Constan	Y	high	
+コンバントリン	Combantrin	Y	high	
+コンビビル	Combivir	Y	high	
+コンプラビン	Complavin	Y	high	
+コンベック	Convec	Y	medium	
+コートリル	Cortril	Y	high	
+コートロシン	Cortrosyn	Y	high	
+コートロシンZ	Cortrosyn Z	Y	high	
+コートン	Cortone	Y	high	
+コールタイジン	Coldaizin	Y	low	
+ゴナックス	Gonax	Y	high	
+ゴナールエフ	Gonal-f	Y	high	
+サアミオン	Sermion	Y	high	
+サイコダイコーM	Daiko	Y	low	crude drug (Bupleurum root) with supplier name Daiko; line name rather than a true brand
+サイスタダン	Cystadane	Y	high	
+サイトテック	Cytotec	Y	high	
+サイバインコ	Cibinqo	Y	high	
+サイプレジン	Cyplegin	Y	medium	
+サイモグロブリン	Thymoglobulin	Y	high	
+サイラムザ	Cyramza	Y	high	
+サイレース	Silece	Y	high	
+サインバルタ	Cymbalta	Y	high	
+サクコルチン	Sakcortin	Y	low	
+サチュロ	Sirturo	Y	high	
+サテニジン	Satenidin	Y	low	
+サデルガ	Cerdelga	Y	high	
+サノレックス	Sanorex	Y	high	
+サビーン	Savene	Y	high	
+サフネロー	Saphnelo	Y	high	
+サブパック血	Subpack	Y	medium	stem fixed: サブパック (血液ろ過用補充液 = hemofiltration fluid)
+サブラッド血	Sublood	Y	medium	stem fixed: サブラッド (血液ろ過用補充液 = hemofiltration fluid)
+サブリル	Sabril	Y	high	
+サム	THAM	Y	medium	
+サムスカ	Samsca	Y	high	
+サムタス	Samtasu	Y	high	
+サムチレール内	Samtirel	Y	high	stem fixed: サムチレール (内用懸濁液 = oral suspension)
+サラザック	Salazac	Y	medium	
+サラジェン	Salagen	Y	high	
+サラゾピリン	Salazopyrin	Y	high	
+サラヤ消毒	Saraya (disinfectant ethanol)	N	high	company name Saraya + 消毒用エタノール (disinfectant ethanol); no brand
+サリグレン	Saligren	Y	high	
+サリパラ	Salipara	Y	low	
+サリベート	Saliveht	Y	high	
+サルグマリン	Sargmalin	Y	medium	
+サルコート	Salcoat	Y	high	
+サルタノールインヘラー	Sultanol Inhaler	Y	high	
+サルプレップ	Sulprep	Y	medium	
+サレックス	Salex	Y	medium	
+サレド	Thaled	Y	high	
+サワシリン	Sawacillin	Y	high	
+サンコバ	Sancoba	Y	high	
+サンテゾーン	Santezone	Y	high	
+サンディミュン	Sandimmun	Y	high	
+サンドスタチン	Sandostatin	Y	high	
+サンドスタチンLAR	Sandostatin LAR	Y	high	
+サンドールP	Sandol P	Y	medium	
+サンピロ	Sanpilo	Y	high	
+サンラビン	Sunrabin	Y	high	
+サンリズム	Sunrythm	Y	high	
+サヴィオゾール	Saviosol	Y	high	
+サークリサ	Sarclisa	Y	high	
+サージカルパック	Surgical Pack	Y	medium	
+サーティカン	Certican	Y	high	
+サーファクテン気管	Surfacten	Y	high	stem fixed: サーファクテン (気管注入用 = intratracheal)
+ザイアジェン	Ziagen	Y	high	
+ザイザル	Xyzal	Y	high	
+ザイティガ	Zytiga	Y	high	
+ザイボックス	Zyvox	Y	high	
+ザクラス	Zacras	Y	high	
+ザジテン	Zaditen	Y	high	
+ザズベイ	Zazvey	Y	low	
+ザノサー	Zanosar	Y	high	
+ザバクサ	Zerbaxa	Y	high	
+ザビセフタ	Zavicefta	Y	high	
+ザファテック	Zafatek	Y	high	
+ザラカム	Xalacom	Y	high	
+ザルコニンG	Zalkonin G	Y	low	
+ザルティア	Zalutia	Y	high	
+ザルトラップ	Zaltrap	Y	high	
+ザロンチン	Zarontin	Y	high	
+ザーコリ	Xalkori	Y	high	
+ザーネ	Zahne	Y	medium	
+シアノ	Cyanokit	Y	high	stem fixed: シアノキット
+シアリス	Cialis	Y	high	
+シェルガン	Shellgan	Y	medium	
+シオマリン	Shiomarin	Y	high	
+シクレスト	Sycrest	Y	high	
+シグニフォーLAR	Signifor LAR	Y	high	
+シグマート	Sigmart	Y	high	
+シスタドロップス	Cystadrops	Y	high	
+シダキュアスギ花粉	Cedarcure	Y	high	stem fixed: シダキュア (スギ花粉 = Japanese cedar pollen)
+シナジス	Synagis	Y	high	
+シナール	Cinal	Y	high	
+シプロキサン	Ciproxan	Y	high	
+シベクトロ	Sivextro	Y	high	
+シベノール	Cibenol	Y	high	
+シムジア	Cimzia	Y	high	
+シムツーザ	Symtuza	Y	high	
+シムビコートタービュヘイラー	Symbicort Turbuhaler	Y	high	
+シムレクト	Simulect	Y	high	
+シムレクト小児	Simulect	Y	high	stem fixed: シムレクト (小児用 = pediatric)
+シュンレンカ	Sunlenca	Y	high	
+シングレア	Singulair	Y	high	
+シンビット	Shinbit	Y	high	
+シンポニー	Simponi	Y	high	
+シンメトレル	Symmetrel	Y	high	
+シンレスタール	Sinlestal	Y	high	
+シーエルセントリ	Celsentri	Y	high	
+シーパラ	C-Para	Y	low	
+シービーパック持続的血	CB Pack	Y	low	stem fixed: シービーパック (持続的血液浄化液 = continuous blood purification fluid)
+シーピー	CP	Y	medium	
+シーブリ	Seebri	Y	high	
+ジアイナ	Diaina	Y	low	
+ジアグノグリーン	Diagnogreen	Y	high	
+ジェイゾロフト	J Zoloft	Y	high	
+ジェセリ	Jeselhy	Y	high	
+ジェニナック	Geninax	Y	high	
+ジェノトロピンTC	Genotropin TC	Y	high	
+ジェノトロピンゴークイック	Genotropin GoQuick	Y	high	
+ジェブタナ	Jevtana	Y	high	
+ジェミーナ	Jemina	Y	medium	
+ジオウダイコーM	Daiko	Y	low	crude drug (Rehmannia root) with supplier name Daiko; line name rather than a true brand
+ジオトリフ	Giotrif	Y	high	
+ジオン	Zione	Y	high	
+ジカディア	Zykadia	Y	high	
+ジクアス	Diquas	Y	high	
+ジクアスLX	Diquas LX	Y	high	
+ジクトル	Zictor	Y	medium	
+ジクロード	Diclod	Y	high	
+ジゴシン	Digosin	Y	high	
+ジスバル	Dysval	Y	high	
+ジスロマック	Zithromac	Y	high	
+ジセタミン	Disetamin	Y	low	
+ジセレカ	Jyseleca	Y	high	
+ジニイズ	Zynyz	Y	high	
+ジビイ	Jivi	Y	high	
+ジフォルタ	Difolta	Y	high	
+ジフルカン	Diflucan	Y	high	
+ジプレキサ	Zyprexa	Y	high	
+ジプレキサザイディス	Zyprexa Zydis	Y	high	
+ジムソ膀胱内	Zimso	Y	medium	stem fixed: ジムソ (膀胱内注入液 = intravesical solution)
+ジャイパーカ	Jaypirca	Y	high	
+ジャカビ	Jakavi	Y	high	
+ジャクスタピッド	Juxtapid	Y	high	
+ジャスケイド	Jascayd	Y	high	
+ジャディアンス	Jardiance	Y	high	
+ジャドニュ	Jadenu	Y	high	
+ジャヌビア	Januvia	Y	high	
+ジャルカ	Juluca	Y	high	
+ジュリナ	Julina	Y	high	
+ジュンコウ きゅう帰膠艾湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ よく苡仁湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 乙字湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 五苓	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 六味地黄	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 加味逍遙	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 十全大補湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 半夏厚朴湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 半夏瀉心湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 呉茱萸湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 四物湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 大柴胡湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 小柴胡湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 帰脾湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 当帰芍薬	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 柴胡加龍骨牡蠣湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 柴胡桂枝湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 桂枝加芍薬湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 桂枝茯苓	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 桃核承気湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 清心蓮子飲FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 温清飲FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 芍薬甘草湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 苓桂朮甘湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 葛根湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 補中益気湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 防已黄耆湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 麦門冬湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 麻杏甘石湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 麻黄湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 黄連解毒湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジュンコウ 龍胆瀉肝湯FCエキス	Junko	Y	medium	company Kampo line (Kampo extract)
+ジョイクル関節	Joyclu	Y	medium	stem fixed: ジョイクル (関節注 = intra-articular)
+ジョエンジャ	Joenja	Y	high	
+ジルダザック	Zildasac	Y	medium	
+ジルテック	Zyrtec	Y	high	
+ジルビスク	Zilbrysq	Y	high	
+ジレニア	Gilenya	Y	high	
+ジンジカイン	Gingicain	Y	medium	
+ジンタス	Zinthus	Y	low	
+ジーラスタ	G-Lasta	Y	high	
+スイニー	Suiny	Y	high	
+スインプロイク	Symproic	Y	high	
+スオード	Swordh	Y	low	
+スキャンドネスト	Scandonest	Y	high	
+スキリージ	Skyrizi	Y	high	
+スクロード	Sucrode	Y	low	
+スズコロイドTc	Tin colloid Tc-99m	N	high	descriptive radiopharmaceutical name (tin colloid technetium kit), not a brand
+スタデルム	Stadelm	Y	medium	
+スタラシド	Starasid	Y	high	
+スタレボ	Stalevo	Y	high	
+スチックゼノールA	Stick Zenol A	Y	medium	
+スチバーガ	Stivarga	Y	high	
+ステボロニン	Steboronine	Y	high	
+ステミラック	Stemirac	Y	high	
+ステラーラ	Stelara	Y	high	
+ステリクロン	Stericlon	Y	medium	
+ステリクロンBエタノール	Stericlon B Ethanol	Y	medium	
+ステリクロンR	Stericlon R	Y	medium	
+ステリクロンRエタノール	Stericlon R Ethanol	Y	medium	
+ステリクロンW	Stericlon W	Y	medium	
+ステリクロンWエタノール	Stericlon W Ethanol	Y	medium	
+ステルイズ水性懸濁	Stelize	Y	low	stem fixed: ステルイズ (水性懸濁筋注 = aqueous suspension IM)
+ステロネマ	Steronema	Y	high	
+ステーブラ	Staybla	Y	high	
+ストミンA	Stomin A	Y	medium	
+ストラテラ	Strattera	Y	high	
+ストレンジック	Strensiq	Y	high	
+ストロカイン	Strocain	Y	high	
+ストロメクトール	Stromectol	Y	high	
+スナイリン	Snilin	Y	low	
+スパカール	Spacal	Y	medium	
+スパニジン	Spanidin	Y	high	
+スピオルトレスピマット	Spiolto Respimat	Y	high	
+スピジア	Spydia	Y	low	
+スピラゾン	Spirazon	Y	medium	
+スピリーバ	Spiriva	Y	high	
+スピロ	Spiropent	Y	high	stem fixed: スピロペント
+スピロピタン	Spiropitan	Y	high	
+スピンラザ髄	Spinraza	Y	high	stem fixed: スピンラザ (髄注 = intrathecal)
+スプリセル	Sprycel	Y	high	
+スプレンジール	Splendil	Y	high	
+スペビゴ	Spevigo	Y	high	
+スペリア	Spelear	Y	medium	
+スマイラフ	Smyraf	Y	high	
+スミスリン	Sumithrin	Y	high	
+スミフェロン	Sumiferon	Y	high	
+スルバシリン	Sulbacillin	Y	medium	
+スルペラゾン	Sulperazon	Y	high	
+スルモンチール	Surmontil	Y	high	
+スロンノンHI	Slonnon HI	Y	high	
+スーグラ	Suglat	Y	high	
+スージャヌ	Sujanu	Y	high	
+スーテント	Sutent	Y	high	
+スープレン	Suprane	Y	high	
+ズファジラン	Duvadilan	Y	medium	
+セイブル	Seibule	Y	high	
+セキソビット	Sexovid	Y	high	
+セクター	Sector	Y	medium	
+セスデン	Sesden	Y	high	
+セタネオ	Setaneo	Y	medium	
+セタプリル	Cetapril	Y	high	
+セチロ	Sechiro	Y	low	
+セディール	Sediel	Y	high	
+セトロタイド	Cetrotide	Y	high	
+セパゾン	Sepazon	Y	high	
+セパミット	Sepamit	Y	high	
+セパミット-R	Sepamit-R	Y	high	
+セピエンス	Sephience	Y	high	
+セファドール	Cephadol	Y	high	
+セファメジンα	Cefamezin alpha	Y	high	
+セフォセフ	Cefocef	Y	low	
+セフスパン	Cefspan	Y	high	
+セフゾン	Cefzon	Y	high	
+セプトカイン	Septocaine	Y	high	
+セプーロチン	Ceprotin	Y	high	
+セボフレン	Sevofrane	Y	high	
+セムブリックス	Scemblix	Y	high	
+セラピナ	Serapina	Y	low	
+セララ	Selara	Y	high	
+セリンクロ	Selincro	Y	high	
+セルシン	Cercine	Y	high	
+セルセプト	CellCept	Y	high	
+セルタッチ	Seltouch	Y	high	
+セルニルトン	Cernilton	Y	high	
+セルベックス	Selbex	Y	high	
+セレクトール	Selectol	Y	high	
+セレコックス	Celecox	Y	high	
+セレザイム	Cerezyme	Y	high	
+セレジスト	Ceredist	Y	high	
+セレスタミン	Celestamine	Y	high	
+セレナール	Serenal	Y	high	
+セレニカ	Selenica	Y	high	
+セレニカR	Selenica-R	Y	high	
+セレネース	Serenace	Y	high	
+セレブロテック	Cerebrotec	Y	medium	
+セレベント	Serevent	Y	high	
+セロクエル	Seroquel	Y	high	
+セロクラール	Cerocral	Y	high	
+セロケン	Seloken	Y	high	
+セロシオン	Serocion	Y	medium	
+ゼオマイン	Xeomin	Y	high	
+ゼジューラ	Zejula	Y	high	
+ゼスタック	Zestak	Y	low	
+ゼスラン	Zesulan	Y	high	
+ゼスラン小児	Zesulan	Y	high	stem fixed: ゼスラン (小児用 = pediatric)
+ゼチーア	Zetia	Y	high	
+ゼップバウンド	Zepbound	Y	high	
+ゼノンコールド	Xenon Cold	Y	low	
+ゼビアックス	Zebiax	Y	high	
+ゼビアックス油性	Zebiax	Y	high	stem fixed: ゼビアックス (油性クリーム = oily cream)
+ゼフィックス	Zefix	Y	high	
+ゼフナート	Zefnart	Y	high	
+ゼプリオン	Xeplion	Y	high	
+ゼプリオンTRI	Xeplion TRI	Y	high	
+ゼペリン	Zepelin	Y	high	
+ゼポジア	Zeposia	Y	high	
+ゼポラス	Zepolas	Y	high	
+ゼル	Gelfilm	Y	medium	stem fixed: ゼルフィルム
+ゼルボラフ	Zelboraf	Y	high	
+ゼルヤンツ	Xeljanz	Y	high	
+ゼローダ	Xeloda	Y	high	
+ゼンタコート	Zentacort	Y	high	
+ゼンフォザイム	Xenpozyme	Y	high	
+ゼヴァリン イットリウム	Zevalin Yttrium	Y	high	
+ゼヴァリン インジウム	Zevalin Indium	Y	high	
+ソグルーヤ	Sogroya	Y	high	
+ソセゴン	Sosegon	Y	high	
+ソナゾイド	Sonazoid	Y	high	
+ソニアス	Sonias	Y	high	
+ソフラチュール	Sofratulle	Y	high	
+ソホノス	Sohonos	Y	high	
+ソマゾン	Somazon	Y	high	
+ソマチュリン	Somatuline	Y	high	
+ソマバート	Somavert	Y	high	
+ソラナックス	Solanax	Y	high	
+ソランタール	Solantal	Y	high	
+ソリクア	Soliqua	Y	high	
+ソリタ-T	Solita-T	Y	high	
+ソリタックス-H	Solitax-H	Y	medium	
+ソリューゲンF	Solugen F	Y	medium	
+ソリューゲンG	Solugen G	Y	medium	
+ソリリス	Soliris	Y	high	
+ソルアセトD	Solacet D	Y	medium	
+ソルアセトF	Solacet F	Y	medium	
+ソルダクトン	Soldactone	Y	high	
+ソルデム	Soldem	Y	high	
+ソルバノン	Solbanon	Y	low	
+ソルベース	Solbase	Y	medium	
+ソルマルト	Solmalt	Y	medium	
+ソルラクト	Sollacto	Y	medium	
+ソルラクトD	Sollacto D	Y	medium	
+ソルラクトS	Sollacto S	Y	medium	
+ソルラクトTMR	Sollacto TMR	Y	medium	
+ソル・コーテフ	Solu-Cortef	Y	high	
+ソル・メドロール	Solu-Medrol	Y	high	
+ソレトン	Soleton	Y	high	
+ソーティクツ	Sotyktu	Y	high	
+ゾキンヴィ	Zokinvy	Y	high	
+ゾコーバ	Xocova	Y	high	
+ゾシン	Zosyn	Y	high	
+ゾスパタ	Xospata	Y	high	
+ゾビラックス	Zovirax	Y	high	
+ゾフルーザ	Xofluza	Y	high	
+ゾメタ	Zometa	Y	high	
+ゾラデックス	Zoladex	Y	high	
+ゾラデックスLA	Zoladex LA	Y	high	
+ゾリンザ	Zolinza	Y	high	
+ゾルゲンスマ	Zolgensma	Y	high	
+ゾルゲンスマ髄	Zolgensma	Y	high	stem fixed: ゾルゲンスマ (髄注 = intrathecal)
+ゾルトファイ	Xultophy	Y	high	
+ゾレア	Xolair	Y	high	
+ゾーフィゴ	Xofigo	Y	high	
+ゾーミッグ	Zomig	Y	high	
+ゾーミッグRM	Zomig-RM	Y	high	
+タイガシル	Tygacil	Y	high	
+タイケルブ	Tykerb	Y	high	
+タイサブリ	Tysabri	Y	high	
+タイロゲン	Thyrogen	Y	high	
+タガメット	Tagamet	Y	high	
+タキソテール	Taxotere	Y	high	
+タキソール	Taxol	Y	high	
+タクザイロ	Takhzyro	Y	high	
+タグリッソ	Tagrisso	Y	high	
+タケキャブ	Takecab	Y	high	
+タケプロン	Takepron	Y	high	
+タケルダ	Takelda	Y	high	
+タコシール組織接着	TachoSil	Y	high	stem fixed: タコシール (組織接着用シート = tissue sealing sheet)
+タシグナ	Tasigna	Y	high	
+タスフィゴ	Tasfygo	Y	medium	
+タズベリク	Tazverik	Y	high	
+タチオン	Tathion	Y	high	
+タナトリル	Tanatril	Y	high	
+タナドーパ	Tanadopa	Y	high	
+タバリス	Tavalisse	Y	high	
+タフィンラー	Tafinlar	Y	high	
+タフィンラー小児	Tafinlar	Y	high	stem fixed: タフィンラー (小児用 = pediatric)
+タブネオス	Tavneos	Y	high	
+タブレクタ	Tabrecta	Y	high	
+タプコム	Tapcom	Y	high	
+タプロス	Tapros	Y	high	
+タプロスミニ	Tapros Mini	Y	high	
+タベジール	Tavegyl	Y	high	
+タミフル	Tamiflu	Y	high	
+タリオン	Talion	Y	high	
+タリビッド	Tarivid	Y	high	
+タリムス	Talymus	Y	high	
+タリージェ	Tarlige	Y	high	
+タルグレチン	Targretin	Y	high	
+タルセバ	Tarceva	Y	high	
+タンボコール	Tambocor	Y	high	
+ターゼナ	Talzenna	Y	high	
+タービー	Talvey	Y	high	
+ダイアコート	Diacort	Y	medium	
+ダイアップ	Diapp	Y	high	
+ダイアニール-N PD	Dianeal-N PD	Y	high	
+ダイアニールPD	Dianeal PD	Y	high	
+ダイアモックス	Diamox	Y	high	
+ダイアート	Diart	Y	high	
+ダイドロネル	Didronel	Y	high	
+ダイビタミックス	Daivitamix	Y	low	
+ダイフェン	Daiphen	Y	medium	
+ダイメジン・マルチ	Daimedin Multi	Y	low	
+ダウノマイシン	Daunomycin	Y	high	
+ダクチル	Dactil	Y	high	
+ダットスキャン	DaTSCAN	Y	high	
+ダトロウェイ	Datroway	Y	high	
+ダフクリア	Dafclear	Y	high	
+ダラキューロ	Darzquro	Y	high	
+ダラザレックス	Darzalex	Y	high	
+ダラシン	Dalacin	Y	high	
+ダラシンS	Dalacin S	Y	high	
+ダラシンT	Dalacin T	Y	high	
+ダルビアス	Darvias	Y	high	
+ダルメート	Dalmate	Y	high	
+ダントリウム	Dantrium	Y	high	
+ダーブロック	Duvroq	Y	high	
+チアトン	Tiatone	Y	high	
+チエクール	Tiecool	Y	low	
+チエナム	Tienam	Y	high	
+チオラ	Thiola	Y	high	
+チガソン	Tigason	Y	high	
+チスタニン糖衣	Cystanin	Y	medium	stem fixed: チスタニン (糖衣錠 = sugar-coated tablet)
+チノ	Chino	Y	medium	
+チモプトール	Timoptol	Y	high	
+チモプトールXE	Timoptol XE	Y	high	
+チャンピックス	Champix	Y	high	
+チョコラA	Chocola A	Y	high	
+チョコラA滴	Chocola A	Y	high	stem fixed: チョコラA (滴 = drops)
+チラーヂンS	Thyradin S	Y	high	
+ヂアミトール消毒	Diamitol	Y	medium	stem fixed: ヂアミトール (消毒用液 = disinfectant solution)
+ツイミーグ	Twymeeg	Y	high	
+ツインパル	Twinpal	Y	high	
+ツインラインNF	Twinline NF	Y	high	
+ツカイザ	Tukysa	Y	high	
+ツベルミン	Tubermin	Y	high	
+ツムラきゅう帰膠艾湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラの生薬オウギ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬オウゴン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬オウバク	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬オウレン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬カロコン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬カンキョウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬カンゾウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬キョウカツ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬キョウニン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬クジン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ケイヒ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬コウカ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬コウジン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬コウブシ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬コウボク	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ゴシツ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬サイコ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬サイシン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬サンシシ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬サンショウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬シャゼンシ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ショウキョウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬シンイ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ジオウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ソウジュツ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ソウハクヒ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ソヨウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬タクシャ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ダイオウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬チョウトウコウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬チンピ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬トウキ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ハッカ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ハンゲ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬バクモンドウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ビャクシ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ブクリョウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ボウフウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬マオウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬モクツウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬ヨクイニン	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬リュウコツ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラの生薬レンギョウ	Tsumura	Y	high	company Kampo line (crude drug)
+ツムラよく苡仁湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ七物降下湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ三物黄ごん湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ三黄瀉心湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ乙字湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ二朮湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ二陳湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ五淋	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ五積	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ五苓	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ五虎湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ人参湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ人参養栄湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ八味地黄	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ六君子湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ六味	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ加味帰脾湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ加味逍遙	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ十全大補湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ十味敗毒湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ升麻葛根湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ半夏厚朴湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ半夏瀉心湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ半夏白朮天麻湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ参蘇飲エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ呉茱萸湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ啓脾湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ四君子湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ四物湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ四逆	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大建中湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大承気湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大柴胡湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大防風湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大黄牡丹皮湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ大黄甘草湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ女神	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ安中	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ小半夏加茯苓湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ小建中湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ小柴胡湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ小柴胡湯加桔梗石膏エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ小青竜湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ川きゅう茶調	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ帰脾湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ平胃	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ当帰四逆加呉茱萸生姜湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ当帰建中湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ当帰湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ当帰芍薬	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ当帰飲子エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ抑肝	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ排膿	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ木防已湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴朴湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴胡加竜骨牡蛎湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴胡桂枝乾姜湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴胡桂枝湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴胡清肝湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴苓湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ柴陥湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝人参湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝加朮附湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝加竜骨牡蛎湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝加芍薬大黄湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝加芍薬湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桂枝茯苓	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桃核承気湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ桔梗湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ治打撲一方エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ治頭瘡一方エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ消風	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ清上防風湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ清心蓮子飲エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ清暑益気湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ清肺湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ温清飲エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ温経湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ滋陰至宝湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ滋陰降火湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ潤腸湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ炙甘草湯エキス	Tsumura	Y	high	company Kampo line (Kampo extract)
+ツムラ牛車腎気	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ猪苓湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ猪苓湯合四物湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ甘麦大棗湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ疎経活血湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ白虎加人参湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ真武湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ神秘湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ立効	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ竜胆瀉肝湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ竹じょ温胆湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ紫雲膏	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ胃苓湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ芍薬甘草湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ苓姜朮甘湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ苓桂朮甘湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ苓甘姜味辛夏仁湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ茯苓飲エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ茯苓飲合半夏厚朴湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ茵ちん五苓	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ茵ちん蒿湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ荊芥連翹湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ葛根湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ葛根湯加川きゅう辛夷エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ補中益気湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ調胃承気湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ越婢加朮湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ辛夷清肺湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ通導	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ酸棗仁湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ釣藤	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ防已黄耆湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ防風通聖	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ香蘇	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麦門冬湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麻子仁	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麻杏よく甘湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麻杏甘石湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麻黄湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ麻黄附子細辛湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ黄耆建中湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ黄連湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツムラ黄連解毒湯エキス	Tsumura	Y	high	Kampo company line (Tsumura)
+ツルイのカンゾウM	Tsurui	Y	medium	crude-drug company line (Tsurui = Toyo Kampo line)
+ツルイのサイコM	Tsurui	Y	medium	crude-drug company line
+ツルイのジオウM	Tsurui	Y	medium	crude-drug company line
+ツルイのソウジュツM	Tsurui	Y	medium	crude-drug company line
+ツルイのハンゲM	Tsurui	Y	medium	crude-drug company line
+ツルイのブクリョウM	Tsurui	Y	medium	crude-drug company line
+ツルドパミ	Tsurudopami	Y	low	
+ツルバダ	Truvada	Y	high	
+ツートラム	Twotram	Y	medium	
+ティブソボ	Tibsovo	Y	high	
+ティーエスワン	TS-1	Y	high	
+テオドール	Theo-Dur	Y	high	
+テオロング	Theolong	Y	high	
+テキサント	Texant	Y	low	
+テクスメテン	Texmeten	Y	medium	
+テクスメテン ユニバーサル	Texmeten Universal	Y	medium	
+テクネDTPA	Techne DTPA	Y	medium	
+テクネMAA	Techne MAA	Y	medium	
+テクネMAG	Techne MAG3	Y	medium	stem fixed: テクネMAG3
+テクネMDP	Techne MDP	Y	medium	
+テクネピロリン酸	Techne Pyrophosphate	Y	medium	Techne + generic descriptor (pyrophosphate)
+テクネフチン酸	Techne Phytate	Y	medium	Techne + generic descriptor (phytate)
+テクフィデラ	Tecfidera	Y	high	
+テクベイリ	Tecvayli	Y	high	
+テグレトール	Tegretol	Y	high	
+テシプール	Tecipul	Y	medium	
+テスチノンデポー	Testinon Depot	Y	medium	
+テセントリク	Tecentriq	Y	high	
+テゼスパイア	Tezspire	Y	high	
+テタガムP	Tetagam P	Y	high	
+テッペーザ	Tepezza	Y	high	
+テトラサイクリン・プレステロン歯科	Tetracycline-Presteron	Y	low	stem fixed: テトラサイクリン・プレステロン (歯科 = dental)
+テトラミド	Tetramide	Y	high	
+テネリア	Tenelia	Y	high	
+テノゼット	Tenozet	Y	high	
+テノーミン	Tenormin	Y	high	
+テビケイ	Tivicay	Y	high	
+テビムブラ	Tevimbra	Y	high	
+テブダック	Tivdak	Y	high	
+テプミトコ	Tepmetko	Y	high	
+テムセルHS	Temcell HS	Y	high	
+テモダール	Temodal	Y	high	
+テラマイシン	Terramycin	Y	high	
+テラルビシン	Therarubicin	Y	medium	
+テラ・コートリル	Terra-Cortril	Y	high	
+テリボン	Teribone	Y	high	
+テリルジー	Trelegy	Y	high	
+テルネリン	Ternelin	Y	high	
+テルフィス	Terufis	Y	low	
+テルモ生食	Terumo Saline	N	high	company prefix + generic (physiological saline)
+テルモ生食TK	Terumo Saline TK	N	high	company prefix + generic (physiological saline)
+テルモ糖	Terumo Glucose	N	high	company prefix + generic (glucose injection)
+テロメライシン	Telomelysin	Y	high	
+ディアコミット	Diacomit	Y	high	
+ディオバン	Diovan	Y	high	
+ディクアノン	Diquanon	Y	low	
+ディスコビスク	DisCoVisc	Y	high	
+ディナゲスト	Dinagest	Y	high	
+ディビ	Divigel	Y	high	stem fixed: ディビゲル
+ディフェリン	Differin	Y	high	
+ディレグラ	Dellegra	Y	high	
+デエビゴ	Dayvigo	Y	high	
+デカドロン	Decadron	Y	high	
+デキサンVG	Dexan VG	Y	medium	
+デキサート	Dexart	Y	medium	
+デザレックス	Desalex	Y	high	
+デシコビ	Descovy	Y	high	
+デスパコーワ	Despa Kowa	Y	medium	
+デスフェラール	Desferal	Y	high	
+デソパン	Desopan	Y	medium	
+デタントール	Detantol	Y	high	
+デノサリン	Denosaline	Y	low	
+デノシン	Denosine	Y	high	
+デノタスチュアブル	Denotas Chewable	Y	medium	stem fixed: デノタス (チュアブル = chewable)
+デパケン	Depakene	Y	high	
+デパス	Depas	Y	high	
+デファイテリオ	Defitelio	Y	high	
+デフィブラーゼ	Defibrase	Y	medium	
+デプロメール	Depromel	Y	high	
+デベルザ	Deberza	Y	high	
+デポスタット	Depostat	Y	high	
+デポ・メドロール	Depo-Medrol	Y	high	
+デムサー	Demser	Y	high	
+デュアック	Duac	Y	high	
+デュオトラバ	DuoTrav	Y	high	
+デュオドーパ	Duodopa	Y	high	
+デュピクセント	Dupixent	Y	high	
+デュファストン	Duphaston	Y	high	
+デュロテップMT	Durotep MT	Y	high	
+デリタクト	Delytact	Y	high	
+デルティバ	Deltyba	Y	high	
+デルマクリン	Dermaclin	Y	low	
+デルマクリンA	Dermaclin A	Y	low	
+デルモゾールDP	Dermosol DP	Y	medium	
+デルモゾールG	Dermosol G	Y	medium	
+デンターグル含嗽	Dentagel	Y	low	stem fixed: デンターグル (含嗽 = gargle)
+トウキダイコーM	Daiko	Y	medium	crude-drug company line (Daiko Shoyaku); トウキ = Angelica root
+トチモトのイレイセン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのインチンコウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのウヤク	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのオウギ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのオウゴン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのオウバク	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのオウヒ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのオウレン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのカッセキ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのカロコン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのカンゾウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのガジュツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのキジツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのキッピ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのキョウカツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのキョウニン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのクジン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのケイガイ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのケイヒ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのコウカ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのコウジン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのコウブシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのコウボク	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのゴシツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサイコ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサイシン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサフラン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサンシシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサンシュユ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサンショウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのサンヤク	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのシツリシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのシャゼンシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのシュクシャ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのショウキョウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのショウマ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのシンイ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのジオウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのジコッピ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのセンタイ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのソウジュツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのソウハクヒ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのソヨウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのタクシャ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのダイオウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのチクジョ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのチョウトウコウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのチンピ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのテンナンショウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのトウキ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのトチュウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのニンドウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのハッカ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのハンゲ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのバクモンドウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのビャクゴウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのビャクシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのビワヨウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのビンロウジ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのブクリョウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのホウブシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのボウフウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのボタンピ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのボレイ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのマオウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのマシニン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのマンケイシ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのモクツウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのモッコウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのヤクチ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのヨクイニン	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのリュウガンニク	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのリュウコツ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトのレンギョウ	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トチモトの乾姜	Tochimoto	Y	high	crude-drug company line (Tochimoto Tenkaido)
+トビエース	Toviaz	Y	high	
+トピナ	Topina	Y	high	
+トピロリック	Topiloric	Y	high	
+トブラシン	Tobracin	Y	high	
+トプシム	Topsym	Y	high	
+トプシムE	Topsym E	Y	high	
+トポテシン	Topotecin	Y	high	
+トミロン	Tomiron	Y	high	
+トライコア	Tricor	Y	high	
+トラクリア	Tracleer	Y	high	
+トラクリア小児	Tracleer Pediatric	Y	high	stem fixed: トラクリア (小児 = pediatric)
+トラゼンタ	Trazenta	Y	high	
+トラディアンス	Tradiance	Y	high	
+トラバタンズ	Travatan Z	Y	high	
+トラベルミン	Travelmin	Y	high	
+トラマール	Tramal	Y	high	
+トラムセット	Tramcet	Y	high	
+トラメラス	Tramelas	Y	medium	
+トラメラスPF	Tramelas PF	Y	medium	
+トランサミン	Transamin	Y	high	
+トランデート	Trandate	Y	high	
+トリセノックス	Trisenox	Y	high	
+トリフリード	Trifluid	Y	medium	
+トリラホン	Trilafon	Y	high	
+トリンテリックス	Trintellix	Y	high	
+トリーメク	Triumeq	Y	high	
+トルカプ	Truqap	Y	high	
+トルソプト	Trusopt	Y	high	
+トルツ	Taltz	Y	high	
+トルリシティ	Trulicity	Y	high	
+トレアキシン	Treakisym	Y	high	
+トレシーバ	Tresiba	Y	high	
+トレドミン	Toledomin	Y	high	
+トレムフィア	Tremfya	Y	high	
+トレリーフ	Trerief	Y	high	
+トレーランG	Trelan G	Y	medium	
+トロデルビ	Trodelvy	Y	high	
+トロビシン	Trobicin	Y	high	
+トービイ	TOBI	Y	high	
+トーリセル	Torisel	Y	high	
+トーワチーム	Towa Team	Y	low	
+ドウベイト	Dovato	Y	high	
+ドキシル	Doxil	Y	high	
+ドグマチール	Dogmatyl	Y	high	
+ドジョルビ	Dojolvi	Y	high	
+ドパコール	Dopacol	Y	medium	
+ドパストン	Dopaston	Y	high	
+ドブトレックス	Dobutrex	Y	high	
+ドプス	Dops	Y	high	
+ドプテレット	Doptelet	Y	high	
+ドプラム	Dopram	Y	high	
+ドボネックス	Dovonex	Y	high	
+ドボベット	Dovobet	Y	high	
+ドメナン	Domenan	Y	high	
+ドラール	Doral	Y	high	
+ドルナー	Dorner	Y	high	
+ドルミカム	Dormicum	Y	high	
+ドロレプタン	Droleptan	Y	high	
+ナイキサン	Naixan	Y	high	
+ナウゼリン	Nauzelin	Y	high	
+ナカジマ カンゾウ AM	Nakajima	Y	medium	crude-drug company line (Nakajima Shoyaku)
+ナカジマ サイコ	Nakajima	Y	medium	crude-drug company line
+ナカジマ ジオウ	Nakajima	Y	medium	crude-drug company line
+ナカジマ ソウジュツ	Nakajima	Y	medium	crude-drug company line
+ナカジマ ハンゲ	Nakajima	Y	medium	crude-drug company line
+ナカジマ ブクリョウ	Nakajima	Y	medium	crude-drug company line
+ナグラザイム	Naglazyme	Y	high	
+ナサニール	Nasanyl	Y	high	
+ナゼア	Nasea	Y	high	
+ナゾネックス	Nasonex	Y	high	
+ナディック	Nadic	Y	high	
+ナトリックス	Natrix	Y	high	
+ナノゾラ	Nanozora	Y	high	
+ナパ	Napageln	Y	high	stem fixed: ナパゲルン
+ナボール	Naboal	Y	high	
+ナルサス	Narusus	Y	high	
+ナルティーク	Nurtec	Y	high	
+ナルベイン	Narvein	Y	high	
+ナルラピド	Narurapid	Y	high	
+ニコチネルTTS	Nicotinell TTS	Y	high	
+ニコペリック	Nicoperic	Y	medium	
+ニコリン	Nicholin	Y	high	
+ニコリンH	Nicholin H	Y	high	
+ニシスタゴン	Nicystagon	Y	high	
+ニソリM	Nisoli M	Y	medium	
+ニソリ・S	Nisoli S	Y	medium	
+ニゾラール	Nizoral	Y	high	
+ニチファーゲン	Nichiphagen	Y	medium	
+ニトプロ持続	Nitopro	Y	medium	stem fixed: ニトプロ (持続 = continuous infusion)
+ニトロダームTTS	Nitroderm TTS	Y	high	
+ニトロール	Nitrol	Y	high	
+ニトロールR	Nitrol R	Y	high	
+ニトロール持続	Nitrol	Y	high	stem fixed: ニトロール (持続 = continuous infusion)
+ニドラン	Nidran	Y	high	
+ニバジール	Nivadil	Y	high	
+ニフラン	Niflan	Y	high	
+ニフレック	Niflec	Y	high	
+ニプラノール	Nipranol	Y	high	
+ニポラジン	Nipolazin	Y	high	
+ニポラジン小児	Nipolazin Pediatric	Y	high	stem fixed: ニポラジン (小児 = pediatric)
+ニュベクオ	Nubeqa	Y	high	
+ニュープロ	Neupro	Y	high	
+ニューモバックスNP	Pneumovax NP	Y	high	
+ニューレプチル	Neuleptil	Y	high	
+ニューロタン	Nu-Lotan	Y	high	
+ニューロライト	Neurolite	Y	high	
+ニューロライト第一	Neurolite Daiichi	Y	medium	第一 = Daiichi (company) suffix
+ニンラーロ	Ninlaro	Y	high	
+ヌーイック	Nuwiq	Y	high	
+ヌーカラ	Nucala	Y	high	
+ネイリン	Nailin	Y	high	
+ネオアミユー	Neoamiyu	Y	medium	
+ネオキシ	Neoxy	Y	high	stem fixed: ネオキシテープ (brand is Neoxy Tape)
+ネオザロカイン	Neozalocain	Y	low	
+ネオシネジンコーワ	Neosynesin Kowa	Y	medium	
+ネオステリングリーンうがい	Neosteline Green	Y	medium	stem fixed: ネオステリングリーン (うがい = gargle)
+ネオドパストン	Neodopaston	Y	high	
+ネオドパゾール	Neodopasol	Y	high	
+ネオバルギンEHD	Neobalgin EHD	Y	low	
+ネオパレン	Neoparen	Y	high	
+ネオビタカイン	Neovitacain	Y	high	
+ネオファーゲンC	Neophagen C	Y	medium	
+ネオフィリン	Neophyllin	Y	high	
+ネオベノール	Neobenol	Y	low	
+ネオメドロールEE	Neo-Medrol EE	Y	high	
+ネオラミン・スリービー	Neolamin 3B	Y	medium	
+ネオーラル	Neoral	Y	high	
+ネオ兼一消アルA	Neo Kaneichi Shoal A	Y	low	ethanol disinfectant; company name (Kaneichi) + 消アル (disinfectant alcohol)
+ネオ消アル	Neo Shoal	Y	low	ethanol disinfectant (消アル = disinfectant alcohol)
+ネキシウム	Nexium	Y	high	
+ネキソブリッド外	NexoBrid	Y	high	stem fixed: ネキソブリッド (外用 = topical)
+ネクサバール	Nexavar	Y	high	
+ネクスビアザイム	Nexviazyme	Y	high	
+ネクセトール	Nexletol	Y	high	
+ネシーナ	Nesina	Y	high	
+ネスプ	Nesp	Y	high	
+ネバナック懸濁性	Nevanac	Y	high	stem fixed: ネバナック (懸濁性 = suspension)
+ネフィー	Neffy	Y	high	
+ネリゾナ	Nerisona	Y	high	
+ネリゾナユニバーサル	Nerisona Universal	Y	high	
+ノアルテン	Norluten	Y	medium	
+ノイエル	Neuer	Y	high	
+ノイキノン	Neuquinon	Y	high	
+ノイキノン糖衣	Neuquinon	Y	high	stem fixed: ノイキノン (糖衣 = sugar-coated)
+ノイトロジン	Neutrogin	Y	high	
+ノイロトロピン	Neurotropin	Y	high	
+ノイロビタン	Neurovitan	Y	high	
+ノウリアスト	Nouriast	Y	high	
+ノクサフィル	Noxafil	Y	high	
+ノックビン	Nocbin	Y	high	
+ノバクトM	Novact M	Y	high	
+ノバスタンHI	Novastan HI	Y	high	
+ノバミン	Novamin	Y	high	
+ノバントロン	Novantrone	Y	high	
+ノフロ	Noflo	Y	high	
+ノベルジン	Nobelzin	Y	high	
+ノボエイト	NovoEight	Y	high	
+ノボサーティーン	NovoThirteen	Y	high	
+ノボセブンHI	NovoSeven HI	Y	high	
+ノボラピッド	NovoRapid	Y	high	
+ノボリン	Novolin	Y	high	
+ノボリンN	Novolin N	Y	high	
+ノボリンR	Novolin R	Y	high	
+ノリトレン	Noritren	Y	high	
+ノルスパン	Norspan	Y	high	
+ノルディトロピン フレックスプロ	Norditropin FlexPro	Y	high	
+ノルバスク	Norvasc	Y	high	
+ノルバデックス	Nolvadex	Y	high	
+ノービア	Norvir	Y	high	
+ノーベルバール	Nobelbar	Y	high	
+ノーモサング	Normosang	Y	high	
+ハイ	Hypen	Y	high	stem fixed: ハイペン
+ハイイータン	Haiyitan	Y	low	
+ハイカムチン	Hycamtin	Y	high	
+ハイカリック	Hicaliq	Y	high	
+ハイカリックRF	Hicaliq RF	Y	high	
+ハイキュービア	HyQvia	Y	high	
+ハイコバール	Hycobal	Y	high	
+ハイシー	Hi-C	Y	medium	
+ハイセチンP	Hicetin P	Y	medium	
+ハイゼット	Hi-Z	Y	medium	
+ハイゼントラ	Hizentra	Y	high	
+ハイチオール	Hythiol	Y	high	
+ハイツエキシン	Hitsuexin	Y	low	
+ハイデルマート	Hidermart	Y	low	
+ハイドレア	Hydrea	Y	high	
+ハイパジールコーワ	Hypadil Kowa	Y	high	
+ハイボン	Hibon	Y	high	
+ハイポライト	Hypolite	Y	medium	
+ハイヤスタ	Hiyasta	Y	high	
+ハイ・プレアミン	Hi-Preamin	Y	medium	
+ハイ・プレアミンS	Hi-Preamin S	Y	medium	
+ハップスターID	Hapstar ID	Y	low	
+ハベカシン	Habekacin	Y	high	
+ハラヴェン	Halaven	Y	high	
+ハリケイン	Hurricaine	Y	high	
+ハリケインリキッド歯科	Hurricaine Liquid	Y	high	stem fixed: ハリケインリキッド (歯科 = dental)
+ハルシオン	Halcion	Y	high	
+ハルトマン-G	Hartmann-G	Y	medium	
+ハルナールD	Harnal D	Y	high	
+ハルロピ	HaRuropi	Y	high	
+ハロマンス	Halomonth	Y	high	
+ハンゲダイコーM	Daiko	Y	medium	crude-drug company line (Daiko Shoyaku); ハンゲ = Pinellia tuber
+ハンプ	hANP	Y	high	
+ハーセプチン	Herceptin	Y	high	
+ハーボニー	Harvoni	Y	high	
+バイアグラ	Viagra	Y	high	
+バイオゲン	Biogen	Y	low	
+バイカロン	Baycaron	Y	high	
+バイクロット	Byclot	Y	high	
+バイジュベック	Vyjuvek	Y	high	
+バイフィル専	Bifil	Y	medium	stem fixed: バイフィル (専用炭酸水素ナトリウム補充液 = dedicated bicarbonate replenisher)
+バイフィル透析剤	Bifil	Y	medium	stem fixed: バイフィル (透析剤 = dialysate)
+バイロテンシン	Baylotensin	Y	high	
+バクシダール	Baccidal	Y	high	
+バクスミー点鼻粉	Baqsimi	Y	high	stem fixed: バクスミー (点鼻粉末剤 = nasal powder)
+バクタ	Bactar	Y	high	
+バクタミニ	Bactar Mini	Y	high	
+バクトラミン	Bactramin	Y	high	
+バクトロバン鼻腔	Bactroban	Y	high	stem fixed: バクトロバン (鼻腔用 = nasal)
+バクフォーゼ	Bakfoze	Y	low	
+バソメット	Vasomet	Y	high	
+バソレーター	Vasolator	Y	medium	
+バックス発泡	Bax	Y	low	stem fixed: バックス (発泡 = effervescent)
+バップフォー	Bup-4	Y	high	
+バナン	Banan	Y	high	
+バビースモ硝子体内	Vabysmo	Y	high	stem fixed: バビースモ (硝子体内 = intravitreal)
+バフセオ	Vafseo	Y	high	
+バベンチオ	Bavencio	Y	high	
+バラクルード	Baraclude	Y	high	
+バラマイシン	Baramycin	Y	medium	
+バリエース発泡	Bariace	Y	low	stem fixed: バリエース (発泡 = effervescent)
+バリキサ	Valixa	Y	high	
+バリコンクMX	Bariconc MX	Y	low	
+バリコンミール	Bariconmeal	Y	low	
+バリテスターA	Baritester A	Y	low	
+バリトゲン-デラックス	Baritogen-Deluxe	Y	medium	
+バリトゲンHD	Baritogen HD	Y	medium	
+バリトップHD	Baritop HD	Y	medium	
+バリブライトCL	Baribright CL	Y	low	
+バリブライトLV	Baribright LV	Y	low	
+バリブライトP	Baribright P	Y	low	
+バルギン発泡	Bulgin	Y	low	stem fixed: バルギン (発泡 = effervescent)
+バルトレックス	Valtrex	Y	high	
+バルネチール	Barnetil	Y	high	
+バルバーサ	Balversa	Y	high	
+バロス発泡	Baros	Y	low	stem fixed: バロス (発泡 = effervescent)
+パオスクレー内痔核内	Paoscle	Y	medium	stem fixed: パオスクレー (内痔核内 = intra-hemorrhoidal)
+パキシル	Paxil	Y	high	
+パキロビッドパック	Paxlovid Pack	Y	high	
+パシル	Pasil	Y	high	
+パスタロン	Pastaron	Y	high	
+パスタロンソフト	Pastaron Soft	Y	high	
+パズクロス	Pazucross	Y	high	
+パタノール	Patanol	Y	high	
+パドセブ	Padcev	Y	high	
+パナルジン	Panaldine	Y	high	
+パニマイシン	Panimycin	Y	high	
+パピロックミニ	Papilock Mini	Y	high	
+パム	PAM	Y	high	
+パラプラチン	Paraplatin	Y	high	
+パラミヂン	Paramidin	Y	high	
+パリエット	Pariet	Y	high	
+パリンジック	Palynziq	Y	high	
+パルクス	Palux	Y	high	
+パルタンM	Partan M	Y	medium	
+パルミコート	Pulmicort	Y	high	
+パルモディア	Parmodia	Y	high	
+パルモディアX	Parmodia XR	Y	high	stem fixed: パルモディアXR
+パレセーフ	Paresafe	Y	medium	
+パレプラス	Pareplus	Y	medium	
+パンスポリン	Pansporin	Y	high	
+パンデル	Pandel	Y	high	
+パントシン	Pantosin	Y	high	
+パントール	Pantol	Y	medium	
+パーサビブ	Parsabiv	Y	high	
+パージェタ	Perjeta	Y	high	
+パーヒューザミン	Perfusamine	Y	medium	
+パーロデル	Parlodel	Y	high	
+ヒアニュオ	Hyrnuo	Y	medium	
+ヒアレイン	Hyalein	Y	high	
+ヒアレインミニ	Hyalein Mini	Y	high	
+ヒシセオール	Hishiceol	Y	low	
+ヒシナルク	Hishinaruku	Y	low	
+ヒスタグロビン	Histaglobin	Y	high	
+ヒスロン	Hysron	Y	high	
+ヒスロンH	Hysron H	Y	high	
+ヒダントールD	Hydantol D	Y	high	
+ヒダントールE	Hydantol E	Y	high	
+ヒダントールF	Hydantol F	Y	high	
+ヒノポロン	Hinopolon	Y	low	
+ヒビテン・グルコネート	Hibitane Gluconate	Y	high	
+ヒフデュラ	Hyfdura	Y	low	efgartigimod alfa + hyaluronidase SC (Vyvgart Hytrulo elsewhere); spelling guessed
+ヒブサーゴ	Hibsago	Y	low	
+ヒベルナ	Hiberna	Y	high	
+ヒベルナ糖衣	Hiberna	Y	high	stem fixed: ヒベルナ (糖衣 = sugar-coated)
+ヒポカ	Hypoca	Y	high	
+ヒポクライン	Hypocrine	Y	medium	
+ヒムペブジ	Hympavzi	Y	high	
+ヒュミラ	Humira	Y	high	
+ヒュンタラーゼ脳室内	Hunterase	Y	high	stem fixed: ヒュンタラーゼ (脳室内 = intraventricular)
+ヒューマリン	Humulin	Y	high	
+ヒューマリンN	Humulin N	Y	high	
+ヒューマリンR	Humulin R	Y	high	
+ヒューマログ	Humalog	Y	high	
+ヒューマログミックス	Humalog Mix	Y	high	
+ヒルトニン	Hirtonin	Y	high	
+ヒルドイド	Hirudoid	Y	high	
+ヒルドイドソフト	Hirudoid Soft	Y	high	
+ヒルナミン	Hirnamin	Y	high	
+ヒーロン	Healon	Y	high	
+ヒーロンV	Healon V	Y	high	
+ビエプチ	Vyepti	Y	high	
+ビオスミン	Biosmin	Y	medium	
+ビオスリー	Bio-Three	Y	high	
+ビオフェルミン	Biofermin	Y	high	
+ビオフェルミンR	Biofermin R	Y	high	
+ビオプテン	Biopten	Y	high	
+ビカネイト	Bicanate	Y	medium	
+ビカーボン	Bicarbon	Y	medium	
+ビキセオス	Vyxeos	Y	high	
+ビクシリン	Viccillin	Y	high	
+ビクシリンS	Viccillin S	Y	high	
+ビクタルビ	Biktarvy	Y	high	
+ビクトーザ	Victoza	Y	high	
+ビザミル	Vizamyl	Y	high	
+ビジクリア	Visiclear	Y	medium	
+ビジパーク	Visipaque	Y	high	
+ビジュアリン眼科耳鼻科	Visualin	Y	medium	stem fixed: ビジュアリン (眼科耳鼻科 = ophthalmic/otorhinolaryngologic)
+ビスコート	Viscoat	Y	high	
+ビスダイン	Visudyne	Y	high	
+ビスダーム	Visderm	Y	high	
+ビソノ	Bisono	Y	high	
+ビタジェクト	Vitaject	Y	medium	
+ビタダン	Vitadan	Y	low	
+ビタメジン	Vitamedin	Y	high	
+ビダーザ	Vidaza	Y	high	
+ビバンセ	Vyvanse	Y	high	
+ビビアント	Viviant	Y	high	
+ビフィスゲン	Bifisgen	Y	low	
+ビフロキシン	Bifroxin	Y	low	
+ビブラマイシン	Vibramycin	Y	high	
+ビプリブ	VPRIV	Y	high	
+ビプレッソ	Bipresso	Y	high	
+ビベスピエアロスフィア	Bevespi Aerosphere	Y	high	
+ビミジム	Vimizim	Y	high	
+ビムパット	Vimpat	Y	high	
+ビヨントラ	Beyonttra	Y	high	
+ビラノア	Bilanoa	Y	high	
+ビラフトビ	Braftovi	Y	high	
+ビラミューン	Viramune	Y	high	
+ビリアード	Viread	Y	high	
+ビリスコピン	Biliscopin	Y	high	
+ビルタサ	Veltassa	Y	high	
+ビルテプソ	Viltepso	Y	high	
+ビルトリシド	Biltricide	Y	high	
+ビルベイ	Bylvay	Y	high	
+ビレーズトリ	Breztri	Y	high	
+ビレーズトリエアロスフィア	Breztri Aerosphere	Y	high	
+ビロイ	Vyloy	Y	high	
+ビンゼレックス	Bimzelx	Y	high	
+ビンダケル	Vyndaqel	Y	high	
+ビンマック	Vyndamax	Y	high	
+ビ・シフロール	BI-Sifrol	Y	high	
+ビーエスエスプラス	BSS Plus	Y	high	
+ビーゾカイン歯科	Bezocaine	Y	low	stem fixed: ビーゾカイン (歯科 = dental)
+ビーフリード	BFLUID	Y	medium	
+ビーリンサイト	Blincyto	Y	high	
+ピアスカイ	PiaSky	Y	high	
+ピコプレップ	PicoPrep	Y	high	
+ピシバニール	Picibanil	Y	high	
+ピシリバクタ	Picillibacta	Y	low	
+ピドキサール	Pydoxal	Y	high	
+ピノルビン	Pinorubin	Y	high	
+ピフェルトロ	Pifeltro	Y	high	
+ピムロ	Pimulo	Y	low	
+ピメノール	Pimenol	Y	high	
+ピリヴィジェン	Privigen	Y	high	
+ピレスパ	Pirespa	Y	high	
+ピレチア	Pyrethia	Y	high	
+ピロニック	Pylonic	Y	medium	
+ピヴラッツ	Pivlaz	Y	high	
+ピーエイ	PA	Y	medium	
+ピーエヌツイン	PN-Twin	Y	medium	
+ピーゼットシー	PZC	Y	high	
+ピートル	P-TOL	Y	high	
+ファイバ	FEIBA	Y	high	
+ファスティック	Fastic	Y	high	
+ファセンラ	Fasenra	Y	high	
+ファダプス	Firdapse	Y	medium	
+ファビハルタ	Fabhalta	Y	high	
+ファブラザイム	Fabrazyme	Y	high	
+ファムビル	Famvir	Y	high	
+ファロム	Farom	Y	high	
+ファンガード	Funguard	Y	high	
+ファンギゾン	Fungizone	Y	high	
+ファーストシン	Firstcin	Y	high	
+フィアスプ	Fiasp	Y	high	
+フィコンパ	Fycompa	Y	high	
+フィジオ	Physio	Y	high	
+フィジオゾール	Physiosol	Y	high	
+フィニバックス	Finibax	Y	high	
+フィブラスト	Fiblast	Y	high	
+フィブロガミンP	Fibrogammin P	Y	high	
+フィラジル	Firazyr	Y	high	
+フィンテプラ	Fintepla	Y	high	
+フェアストン	Fareston	Y	high	
+フェインジェクト	Ferinject	Y	high	
+フェジン	Fesin	Y	high	
+フェスゴ	Phesgo	Y	high	
+フェソロデックス	Faslodex	Y	high	
+フェトロージャ	Fetroja	Y	high	
+フェブリク	Feburic	Y	high	
+フェマーラ	Femara	Y	high	
+フェリセルツ	Fericelz	Y	medium	
+フェロベリン	Feroberin	Y	low	
+フェロミア	Ferromia	Y	high	
+フェロ・グラデュメット	Fero-Gradumet	Y	high	
+フェントス	Fentos	Y	high	
+フェンラーゼ	Fenlase	Y	low	
+フエナゾール	Fenazol	Y	high	
+フォサマック	Fosamac	Y	high	
+フォシーガ	Forxiga	Y	high	
+フォスブロック	Phosblock	Y	high	
+フォゼベル	Phozevel	Y	high	
+フォリアミン	Foliamin	Y	high	
+フォリスチム	Follistim	Y	high	
+フォリルモンP	Folyrmon P	Y	medium	
+フォルテオ	Forteo	Y	high	
+フオイパン	Foipan	Y	high	
+フジケノン粒状	Fujikenon	Y	medium	stem fixed: フジケノン (粒状 = granular)
+フスコデ	Huscode	Y	high	
+フスタゾール	Hustazol	Y	high	
+フスタゾール糖衣	Hustazol	Y	high	stem fixed: フスタゾール (糖衣 = sugar-coated)
+フラジール	Flagyl	Y	high	
+フラジール内服	Flagyl	Y	high	stem fixed: フラジール (内服 = oral)
+フランドル	Frandol	Y	high	
+フリバス	Flivas	Y	high	
+フリュザクラ	Fruzaqla	Y	high	
+フルイトラン	Fluitran	Y	high	
+フルカリック	Fulcaliq	Y	high	
+フルクトラクト	Fructlact	Y	medium	
+フルコート	Flucort	Y	high	
+フルコートF	Flucort F	Y	high	
+フルスタン	Fulstan	Y	high	
+フルタイド	Flutide	Y	high	
+フルツロン	Furtulon	Y	high	
+フルティ	Flutiform	Y	high	stem fixed: フルティフォーム
+フルデカシン	Fludecasin	Y	high	
+フルマリン	Flumarin	Y	high	
+フルメジン	Flumezin	Y	high	
+フルメジン糖衣	Flumezin	Y	high	stem fixed: フルメジン (糖衣 = sugar-coated)
+フルメタ	Fulmeta	Y	high	
+フルメトロン	Flumetholon	Y	high	
+フレスミンS	Fresmin S	Y	high	
+フロジン	Frozin	Y	medium	
+フロベン	Froben	Y	high	
+フロモックス	Flomox	Y	high	
+フロモックス小児	Flomox Pediatric	Y	high	stem fixed: フロモックス (小児 = pediatric)
+フロリネフ	Florinef	Y	high	
+フロリード	Florid	Y	high	
+フロリードD	Florid D	Y	high	
+フロリードF	Florid F	Y	high	
+フローレス眼検査	Fluores	Y	medium	stem fixed: フローレス (眼検査用試験紙 = ophthalmic test strip)
+ブイタマー	Vtama	Y	high	
+ブイフェンド	Vfend	Y	high	
+ブコラム	Buccolam	Y	high	
+ブスコパン	Buscopan	Y	high	
+ブフェニール	Buphenyl	Y	high	
+ブメリティ	Vumerity	Y	high	
+ブライアン	Bryan	Y	low	
+ブラダロン	Bladderon	Y	high	
+ブリィビアクト	Briviact	Y	high	
+ブリカニール	Bricanyl	Y	high	
+ブリディオン	Bridion	Y	high	
+ブリニューラ脳室内	Brineura	Y	high	stem fixed: ブリニューラ (脳室内 = intraventricular)
+ブリヌスプリ	Brinsupri	Y	high	
+ブリリンタ	Brilinta	Y	high	
+ブルキンザ	Brukinsa	Y	high	
+ブルフェン	Brufen	Y	high	
+ブレオS	Bleo S	Y	high	
+ブレディニン	Bredinin	Y	high	
+ブレビブロック	Brevibloc	Y	high	
+ブレヤンジ	Breyanzi	Y	high	
+ブレーザベス	Brazaves	Y	high	
+ブロナック	Bronuck	Y	high	
+ブロプレス	Blopress	Y	high	
+ブーレンレップ	Blenrep	Y	high	
+プラケニル	Plaquenil	Y	high	
+プラザキサ	Prazaxa	Y	high	
+プラスアミノ	Plasamino	Y	low	
+プラスチベース	Plastibase	Y	high	
+プラデスミン	Pladesmin	Y	low	
+プラノバール	Planovar	Y	high	
+プラビックス	Plavix	Y	high	
+プラリア	Pralia	Y	high	
+プラリアHI	Pralia HI	Y	high	
+プリジスタ	Prezista	Y	high	
+プリズバインド	Praxbind	Y	high	
+プリビナ	Privina	Y	high	
+プリビーシー	Privicy	Y	low	
+プリミーフォート	Primie Forte	Y	low	human-milk-based fortifier; spelling guessed
+プリモジアン・デポー	Primodian Depot	Y	medium	
+プリモボラン	Primobolan	Y	high	
+プリンペラン	Primperan	Y	high	
+プルゼニド	Pursennid	Y	high	
+プルモザイム	Pulmozyme	Y	high	
+プルヴィクト	Pluvicto	Y	high	
+プレアミン-P	Preamin-P	Y	medium	
+プレグランディン	Preglandin	Y	high	
+プレジコビックス	Prezcobix	Y	high	
+プレタール	Pletaal	Y	high	
+プレバイミス	Prevymis	Y	high	
+プレビタS	Previta S	Y	low	
+プレポダインスクラブ	Prepodyne Scrub	Y	medium	
+プレポダインソリューション	Prepodyne Solution	Y	medium	
+プレポダインフィールド	Prepodyne Field	Y	medium	
+プレマリン	Premarin	Y	high	
+プレミネント	Preminent	Y	high	
+プロギノン・デポー	Progynon Depot	Y	high	
+プロクトセディル	Proctosedyl	Y	high	
+プログラフ	Prograf	Y	high	
+プロゲデポー	Proge Depot	Y	medium	
+プロサイリン	Procylin	Y	high	
+プロジフ	Prodif	Y	high	
+プロスタルモン・F	Prostarmon F	Y	high	
+プロスタンディン	Prostandin	Y	high	
+プロスタール	Prostal	Y	high	
+プロタノールL	Proternol L	Y	high	
+プロタノールS	Proternol S	Y	high	
+プロテアミン	Proteamin	Y	medium	
+プロテカジン	Protecadin	Y	high	
+プロトピック	Protopic	Y	high	
+プロネス	Prones	Y	low	
+プロノン	Pronon	Y	high	
+プロハンス	ProHance	Y	high	
+プロピタン	Propitan	Y	high	
+プロベラ	Provera	Y	high	
+プロペト	Propeto	Y	high	
+プロボコリン	Provocholine	Y	high	
+プロマック	Promac	Y	high	
+プロマックD	Promac D	Y	high	
+プロ・バンサイン	Pro-Banthine	Y	high	
+プールシンチ	Poolscinti	Y	low	
+ヘキザック	Hexizac	Y	medium	
+ヘパティメージ	Hepatimage	Y	medium	
+ヘパフィルド	Hepafilled	Y	low	
+ヘパフラッシュ	Hepaflush	Y	high	
+ヘパンED	Hepan ED	Y	high	
+ヘプタバックス-II水性	Heptavax-II	Y	high	stem fixed: ヘプタバックス-II (水性 = aqueous)
+ヘマンジオル	Hemangiol	Y	high	
+ヘムライブラ	Hemlibra	Y	high	
+ヘモクロン	Hemoclon	Y	high	
+ヘモナーゼ	Hemonase	Y	medium	
+ヘモポリゾン	Hemoporison	Y	medium	
+ヘモリンガル	Hemolingual	Y	medium	
+ヘモレックス	Hemorex	Y	low	
+ヘルニコア椎間板	Hernicore	Y	high	stem fixed: ヘルニコア (椎間板 = intradiscal)
+ヘルネクシオス	Hernexeos	Y	high	
+ヘルベッサー	Herbesser	Y	high	
+ヘルベッサーR	Herbesser R	Y	high	
+ヘルミチンS	Helmitin S	Y	low	
+ベイスン	Basen	Y	high	
+ベイフォータス	Beyfortus	Y	high	
+ベオビュ硝子体内	Beovu	Y	high	stem fixed: ベオビュ (硝子体内 = intravitreal)
+ベオーバ	Beova	Y	high	
+ベガモックス	Vegamox	Y	high	
+ベクティビックス	Vectibix	Y	high	
+ベクルリー	Veklury	Y	high	
+ベサコリン	Besacolin	Y	high	
+ベサノイド	Vesanoid	Y	high	
+ベザトール	Bezatol	Y	high	
+ベシカム	Vesicum	Y	medium	
+ベシケア	Vesicare	Y	high	
+ベスタチン	Bestatin	Y	high	
+ベストロン	Bestron	Y	high	
+ベストロン耳鼻科	Bestron	Y	high	stem fixed: ベストロン (耳鼻科 = otorhinolaryngologic)
+ベストン糖衣	Beston	Y	medium	stem fixed: ベストン (糖衣 = sugar-coated)
+ベスポンサ	Besponsa	Y	high	
+ベスレミ	Besremi	Y	high	
+ベセルナ	Beselna	Y	high	
+ベタセレミン	Betaceremin	Y	low	
+ベタナミン	Betanamin	Y	high	
+ベタニス	Betanis	Y	high	
+ベタフェロン	Betaferon	Y	high	
+ベトネベート	Betnovate	Y	high	
+ベトネベートN	Betnovate N	Y	high	
+ベトノバールG	Betnoval G	Y	medium	
+ベナンバックス	Benambax	Y	high	
+ベネクレクスタ	Venclexta	Y	high	
+ベネット	Benet	Y	high	
+ベネトリン	Venetlin	Y	high	
+ベネフィクス	BeneFIX	Y	high	
+ベノキシール	Benoxil	Y	high	
+ベピオ	Bepio	Y	high	
+ベピオウォッシュ	Bepio Wash	Y	high	
+ベプシド	Vepesid	Y	high	
+ベプリコール	Bepricor	Y	high	
+ベムリディ	Vemlidy	Y	high	
+ベラサス	Berasus	Y	high	
+ベリキューボ	Verquvo	Y	high	
+ベリチーム	Berizym	Y	high	
+ベリナート	Berinert	Y	high	
+ベリナートP	Berinert P	Y	high	
+ベリプラストP コンビセット 組織接着	Beriplast P Combi-Set	Y	high	stem fixed: ベリプラストP コンビセット (組織接着用 = for tissue adhesion)
+ベルケイド	Velcade	Y	high	
+ベルスピティ	Velsipity	Y	high	
+ベルソムラ	Belsomra	Y	high	
+ベルベゾロンF点眼	Berbesolone F	Y	low	stem fixed: ベルベゾロンF (点眼 = eye drops)
+ベレキシブル	Velexbru	Y	high	
+ベロテックエロゾル	Berotec	Y	high	stem fixed: ベロテック (エロゾル = aerosol)
+ベンザリン	Benzalin	Y	high	
+ベンゾダイン	Benzodine	Y	medium	
+ベンリスタ	Benlysta	Y	high	
+ベージニオ	Verzenio	Y	high	
+ペオン	Peon	Y	high	
+ペガシス	Pegasys	Y	high	
+ペキロン	Pekiron	Y	high	
+ペチロルファン	Pethilorfan	Y	medium	
+ペマジール	Pemazyre	Y	high	
+ペミラストン	Pemilaston	Y	high	
+ペラゾリン	Perazolin	Y	high	
+ペラニンデポー	Pelanin Depot	Y	high	
+ペリアクチン	Periactin	Y	high	
+ペリオクリン歯科	Periocline	Y	high	stem fixed: ペリオクリン
+ペリセート	Perisate	Y	medium	
+ペルサンチン	Persantin	Y	high	
+ペルジピン	Perdipine	Y	high	
+ペルジピンLA	Perdipine LA	Y	high	
+ペルマックス	Permax	Y	high	
+ペレックス	Pelex	Y	high	
+ペロール	Perol	Y	low	
+ペングッド	Pengood	Y	medium	
+ペンタサ	Pentasa	Y	high	
+ペントシリン	Pentcillin	Y	high	
+ペンライブ	Penlive	Y	low	
+ペンレス	Penles	Y	high	
+ホクナリン	Hokunalin	Y	high	
+ホスコE	Hosco E	Y	medium	
+ホスコH	Hosco H	Y	medium	
+ホストイン	Fostoin	Y	high	
+ホスミシン	Fosmicin	Y	high	
+ホスミシンS	Fosmicin S	Y	high	
+ホスミシンS耳科	Fosmicin S	Y	high	stem fixed: ホスミシンS (耳科 = otic)
+ホスリボン	Phosribbon	Y	medium	
+ホスレノール	Fosrenol	Y	high	
+ホリエ オウゴンK	Horie	Y	medium	company crude-drug line; product Horie Ougon K
+ホリエ オウレンK	Horie	Y	medium	company crude-drug line; product Horie Ouren K
+ホリエ カロコンK	Horie	Y	medium	company crude-drug line; product Horie Karokon K
+ホリエ カンゾウK	Horie	Y	medium	company crude-drug line; product Horie Kanzou K
+ホリエ キョウニンK	Horie	Y	medium	company crude-drug line; product Horie Kyounin K
+ホリエ クジンK	Horie	Y	medium	company crude-drug line; product Horie Kujin K
+ホリエ ケイガイK	Horie	Y	medium	company crude-drug line; product Horie Keigai K
+ホリエ ケイヒK	Horie	Y	medium	company crude-drug line; product Horie Keihi K
+ホリエ コウカK	Horie	Y	medium	company crude-drug line; product Horie Kouka K
+ホリエ コウブシK	Horie	Y	medium	company crude-drug line; product Horie Koubushi K
+ホリエ コウボクK	Horie	Y	medium	company crude-drug line; product Horie Kouboku K
+ホリエ ゴシツK	Horie	Y	medium	company crude-drug line; product Horie Goshitsu K
+ホリエ サイコK	Horie	Y	medium	company crude-drug line; product Horie Saiko K
+ホリエ サイシンK	Horie	Y	medium	company crude-drug line; product Horie Saishin K
+ホリエ サンシシK	Horie	Y	medium	company crude-drug line; product Horie Sanshishi K
+ホリエ ショウキョウK	Horie	Y	medium	company crude-drug line; product Horie Shoukyou K
+ホリエ ショウマK	Horie	Y	medium	company crude-drug line; product Horie Shouma K
+ホリエ ジオウK	Horie	Y	medium	company crude-drug line; product Horie Jiou K
+ホリエ ソウジュツK	Horie	Y	medium	company crude-drug line; product Horie Soujutsu K
+ホリエ タクシャK	Horie	Y	medium	company crude-drug line; product Horie Takusha K
+ホリエ チンピK	Horie	Y	medium	company crude-drug line; product Horie Chinpi K
+ホリエ ハッカK	Horie	Y	medium	company crude-drug line; product Horie Hakka K
+ホリエ ハンゲK	Horie	Y	medium	company crude-drug line; product Horie Hange K
+ホリエ バクモンドウK	Horie	Y	medium	company crude-drug line; product Horie Bakumondou K
+ホリエ ビンロウジK	Horie	Y	medium	company crude-drug line; product Horie Binrouji K
+ホリエ ブクリョウK	Horie	Y	medium	company crude-drug line; product Horie Bukuryou K
+ホリエ マオウK	Horie	Y	medium	company crude-drug line; product Horie Maou K
+ホリエ モクツウK	Horie	Y	medium	company crude-drug line; product Horie Mokutsuu K
+ホリエ モッコウK	Horie	Y	medium	company crude-drug line; product Horie Mokkou K
+ホリエ ヨクイニンK	Horie	Y	medium	company crude-drug line; product Horie Yokuinin K
+ホリエ リュウコツK	Horie	Y	medium	company crude-drug line; product Horie Ryuukotsu K
+ホリエ レンギョウK	Horie	Y	medium	company crude-drug line; product Horie Rengyou K
+ホリゾン	Horizon	Y	high	
+ホンゾウコウジン	Honzo	Y	medium	company line (本草 written in katakana); product Honzo Koujin = red ginseng
+ホーネル	Hornel	Y	high	
+ホーリン	Holin	Y	high	
+ホーリンV腟	Holin V	Y	high	stem fixed: ホーリンV (腟 = vaginal)
+ボアラ	Voalla	Y	high	
+ボイデヤ	Voydeya	Y	high	
+ボカブリア	Vocabria	Y	high	
+ボシュリフ	Bosulif	Y	high	
+ボチシート	Bochi Sheet	Y	low	
+ボックスゾゴ	Voxzogo	Y	high	
+ボトックス	Botox	Y	high	
+ボナロン	Bonalon	Y	high	
+ボナロン経口	Bonalon	Y	high	stem fixed: ボナロン (経口 = oral)
+ボノサップパック	Vonosap Pack	Y	high	
+ボノテオ	Bonoteo	Y	high	
+ボノピオンパック	Vonopion Pack	Y	high	
+ボラザG	Borraza-G	Y	high	
+ボラニゴ	Voranigo	Y	high	
+ボルズィ	Vorzzy	Y	low	
+ボルタレン	Voltaren	Y	high	
+ボルタレンサポ	Voltaren Suppo	Y	high	
+ボルヒール組織接着	Bolheal	Y	high	stem fixed: ボルヒール (組織接着 = tissue adhesive)
+ボルベン	Voluven	Y	high	
+ボレー	Volley	Y	medium	
+ボンアルファ	Bonalfa	Y	high	
+ボンアルファハイ	Bonalfa High	Y	high	
+ボンゾール	Bonzol	Y	high	
+ボンビバ	Bonviva	Y	high	
+ボンベンディ	Vonvendi	Y	high	
+ボースデル	Bothdel	Y	medium	
+ポタコールR	Potacol R	Y	high	
+ポテリジオ	Poteligeo	Y	high	
+ポピヨドン	Popiyodon	Y	medium	
+ポピヨドンガーグル	Popiyodon Gargle	Y	medium	
+ポピヨドンスクラブ	Popiyodon Scrub	Y	medium	
+ポピヨドンフィールド	Popiyodon Field	Y	medium	
+ポピラール	Popiral	Y	low	
+ポピラールガーグル	Popiral Gargle	Y	low	
+ポプスカイン	Popscaine	Y	high	
+ポマリスト	Pomalyst	Y	high	
+ポムビリティ	Pombiliti	Y	high	
+ポライビー	Polivy	Y	high	
+ポラキス	Pollakis	Y	high	
+ポララミン	Polaramine	Y	high	
+ポリフル	Polyful	Y	high	
+ポルトラック	Portolac	Y	high	
+ポンタール	Ponstan	Y	high	
+ポートラーザ	Portrazza	Y	high	
+マイオザイム	Myozyme	Y	high	
+マイオビュー	Myoview	Y	high	
+マイコスポール	Mycospor	Y	high	
+マイザー	Myser	Y	high	
+マイスタン	Mystan	Y	high	
+マイスリー	Myslee	Y	high	
+マイテラーゼ	Mytelase	Y	high	
+マイピリン	Mypirin	Y	low	
+マイロターグ	Mylotarg	Y	high	
+マキュエイド眼	MaQaid	Y	high	stem fixed: マキュエイド (眼 = ophthalmic)
+マクサルト	Maxalt	Y	high	
+マクサルトRPD	Maxalt RPD	Y	high	
+マグコロール	Magcorol	Y	high	
+マグセント	Magsent	Y	medium	
+マグネスコープ	Magnescope	Y	high	
+マグミット	Magmitt	Y	high	
+マスキン	Maskin	Y	high	
+マスキンR・エタノール	Maskin R Ethanol	Y	medium	
+マスキンW・エタノール	Maskin W Ethanol	Y	medium	
+マスブロン	Masblon	Y	medium	
+マスーレッド	Musredo	Y	medium	
+マックターゼ	Mactase	Y	medium	
+マドパー	Madopar	Y	high	
+マナミンGA	Manamin GA	Y	medium	
+マブキャンパス	MabCampath	Y	high	
+マブリン	Mablin	Y	high	
+マラロン	Malarone	Y	high	
+マラロン小児	Malarone	Y	high	stem fixed: マラロン (小児 = pediatric)
+マリキナ	Marikina	Y	low	
+マリゼブ	Marizev	Y	high	
+マルシロン	Marvelon	Y	high	
+マルトス	Maltos	Y	medium	
+マルファ	Malfa	Y	medium	
+マルワ亜酸化窒素	Maruwa	N	low	company name prefix (Maruwa) + 亜酸化窒素 = nitrous oxide; not a brand
+マンジャロ	Mounjaro	Y	high	
+マンニットールS	Mannitol S	Y	medium	
+マヴィレット	Maviret	Y	high	
+マーカイン	Marcain	Y	high	
+マーズレン	Marzulene	Y	high	
+マーズレンS	Marzulene S	Y	high	
+マーデュオックス	Marduox	Y	high	
+マーレッジ	Marlage	Y	low	
+ミオMIBG-I	Myo MIBG-I	Y	medium	
+ミオカーム	Myocalm	Y	high	
+ミオコール	Myocor	Y	high	
+ミオテクター冠血管	Myotecter	Y	high	stem fixed: ミオテクター (冠血管 = coronary)
+ミオナール	Myonal	Y	high	
+ミオピン	Myopin	Y	low	
+ミカトリオ	Micatrio	Y	high	
+ミカムロ	Micamlo	Y	high	
+ミカルディス	Micardis	Y	high	
+ミキシッドH	Mixid H	Y	high	
+ミキシッドL	Mixid L	Y	high	
+ミグシス	Migsis	Y	high	
+ミグリステン	Migristene	Y	high	
+ミケラン	Mikelan	Y	high	
+ミケランLA	Mikelan LA	Y	high	
+ミケルナ	Mikeluna	Y	high	
+ミコブティン	Mycobutin	Y	high	
+ミコンビ	Micombi	Y	high	
+ミダフレッサ	Midafresa	Y	high	
+ミチーガ	Mitchga	Y	high	
+ミッドペリック	Midperiq	Y	medium	
+ミッドペリックL	Midperiq L	Y	medium	
+ミティキュアダニ	Miticure	Y	high	stem fixed: ミティキュア (ダニ = house dust mite)
+ミドリンM	Mydrin M	Y	high	
+ミドリンP	Mydrin P	Y	high	
+ミドレフリンP	Midrefrin P	Y	low	
+ミニトロ	Minitro	Y	high	
+ミニプレス	Minipress	Y	high	
+ミニリンメルト	Minirinmelt	Y	high	
+ミネブロ	Minnebro	Y	high	
+ミネラミック	Mineramic	Y	medium	
+ミノアレ	Minoale	Y	low	
+ミノマイシン	Minomycin	Y	high	
+ミヤBM	Miya-BM	Y	high	
+ミラクリッド	Miraclid	Y	high	
+ミラペックス	Mirapex	Y	high	
+ミリスロール	Millisrol	Y	high	
+ミリプラ	Miripla	Y	high	
+ミルセラ	Mircera	Y	high	
+ミルマグ	Milmag	Y	high	
+ミルマグ内	Milmag	Y	high	stem fixed: ミルマグ (内 = oral, from 内用懸濁液)
+ミルラクト	Millacto	Y	low	
+ミルリーラ	Milrila	Y	high	
+ミレーナ	Mirena	Y	high	
+ミンクリア内	Minclea	Y	high	stem fixed: ミンクリア (内 = from 内用散布液)
+ミンジュビ	Minjuvi	Y	high	
+ムコスタ	Mucosta	Y	high	
+ムコソルバン	Mucosolvan	Y	high	
+ムコダイン	Mucodyne	Y	high	
+ムコフィリン	Mucofilin	Y	high	
+ムコブロチン	Mucobrotin	Y	low	
+ムルプレタ	Mulpleta	Y	high	
+ムンデシン	Mundesine	Y	high	
+メイアクトMS	Meiact MS	Y	high	
+メイアクトMS小児	Meiact MS	Y	high	stem fixed: メイアクトMS (小児 = pediatric)
+メイセリン	Meicelin	Y	high	
+メイラックス	Meilax	Y	high	
+メイロン	Meylon	Y	high	
+メインテート	Maintate	Y	high	
+メキシチール	Mexitil	Y	high	
+メキニスト	Mekinist	Y	high	
+メキニスト小児	Mekinist	Y	high	stem fixed: メキニスト (小児 = pediatric)
+メクトビ	Mektovi	Y	high	
+メグルダーゼ	Megludase	Y	medium	
+メサデルム	Methaderm	Y	high	
+メサペイン	Methapain	Y	high	
+メジコン	Medicon	Y	high	
+メジテック	Meditec	Y	medium	
+メスチノン	Mestinon	Y	high	
+メソトレキセート	Methotrexate	Y	medium	brand spelled as the generic (Methotrexate, Pfizer)
+メタクト	Metact	Y	high	
+メタライト	Metalite	Y	high	
+メタルカプターゼ	Metalcaptase	Y	high	
+メタル消アル	Metal Shoalu	Y	low	
+メチエフ	Methy-F	Y	low	
+メチコバール	Methycobal	Y	high	
+メテバニール	Metebanyl	Y	high	
+メトアナ	Metoana	Y	high	
+メトグルコ	Metgluco	Y	high	
+メトジェクト	Metoject	Y	high	
+メトピロン	Metopirone	Y	high	
+メトリジン	Metligine	Y	high	
+メトリジンD	Metligine D	Y	high	
+メドロール	Medrol	Y	high	
+メネシット	Menesit	Y	high	
+メノエイドコンビ	Menoaid Combi	Y	high	
+メバレクト	Mevalect	Y	low	
+メバロチン	Mevalotin	Y	high	
+メプセヴィ	Mepsevii	Y	high	
+メプチン	Meptin	Y	high	
+メプチンエアー	Meptin Air	Y	high	
+メプチンキッドエアー	Meptin Kid Air	Y	high	
+メプチンスイングヘラー	Meptin Swinghaler	Y	high	
+メプチンミニ	Meptin Mini	Y	high	
+メマリー	Memary	Y	high	
+メラトベル	Melatobel	Y	high	
+メリスロン	Merislon	Y	high	
+メルカゾール	Mercazole	Y	high	
+メルスモン	Melsmon	Y	high	
+メンクアッドフィ	MenQuadfi	Y	high	
+メンタックス	Mentax	Y	high	
+メンドン	Mendon	Y	high	
+メーゼント	Mayzent	Y	high	
+モイゼルト	Moizerto	Y	high	
+モゾビル	Mozobil	Y	high	
+モディオダール	Modiodal	Y	high	
+モデーソ	Modeso	Y	low	
+モニラック	Monilac	Y	high	
+モノヴァー	Monover	Y	high	
+モビコール	Movicol	Y	high	
+モビプレップ	Moviprep	Y	high	
+モリアミンS	Moriamin S	Y	high	
+モリプロンF	Moripron F	Y	high	
+モリヘパミン	Morihepamin	Y	high	
+モーバー	Mover	Y	high	
+モービック	Mobic	Y	high	
+モーラス	Mohrus	Y	high	
+ヤクゾールE	Yakuzol E	Y	low	
+ヤクバン	Yakuban	Y	high	
+ヤクラックスD	Yakulax D	Y	low	
+ヤーズ	Yaz	Y	high	
+ヤーズフレックス	Yaz Flex	Y	high	
+ヤーボイ	Yervoy	Y	high	
+ユエキンキープ	Yuekin Keep	Y	low	
+ユナシン	Unasyn	Y	high	
+ユナシン-S	Unasyn-S	Y	high	
+ユニコン	Uniconn	Y	medium	
+ユニシア	Unisia	Y	high	
+ユニタルク胸膜腔内	Unitalc	Y	high	stem fixed: ユニタルク (胸膜腔内 = intrapleural)
+ユニツキシン	Unituxin	Y	high	
+ユバンシ	Yuvanci	Y	high	
+ユプリズナ	Uplizna	Y	high	
+ユベラ	Juvela	Y	high	
+ユベラN	Juvela N	Y	high	
+ユベラNソフト	Juvela N Soft	Y	high	
+ユリス	URECE	Y	high	
+ユリノーム	Urinorm	Y	high	
+ユリーフ	Urief	Y	high	
+ユルトミリスHI	Ultomiris HI	Y	high	
+ユー	U-Pasta	Y	high	stem fixed: ユーパスタ (automatic cut left only ユー)
+ユーエフティ	UFT	Y	high	
+ユーエフティE	UFT-E	Y	high	
+ユーゼル	Uzel	Y	high	
+ユービット	UBIT	Y	high	
+ユーロジン	Eurodin	Y	high	
+ヨウレチン	Jolethin	Y	medium	
+ヨビパス	Yorvipath	Y	high	
+ヨンデリス	Yondelis	Y	high	
+ヨーデルS糖衣	Yodel-S	Y	medium	stem fixed: ヨーデルS (糖衣 = sugar-coated)
+ヨード	Iodine (123I) capsule	N	medium	ヨード = iodine; generic radiopharmaceutical name, not a brand
+ヨードコート	Iodocoat	Y	medium	
+ライアットMIBG-I	Raiatt MIBG-I	Y	low	
+ライザケア	Lysacare	Y	medium	
+ライゾデグ	Ryzodeg	Y	high	
+ライトゲン	Lightgen	Y	low	
+ライブリバント	Rybrevant	Y	high	
+ラエンネック	Laennec	Y	high	
+ラキソベロン	Laxoberon	Y	high	
+ラクティオン	Lacthion	Y	low	
+ラクテック	Lactec	Y	high	
+ラクテックD	Lactec D	Y	high	
+ラクテックG	Lactec G	Y	high	
+ラクトリン	Lactated Ringer (Fuso)	N	medium	ラクトリンゲル = lactated Ringer's (generic name, Fuso product); cut is a fragment
+ラクリミン	Lacrimin	Y	medium	
+ラクール冷シップ	Rakool	Y	low	stem fixed: ラクール (冷シップ = cold poultice)
+ラクール温シップ	Rakool	Y	low	stem fixed: ラクール (温シップ = warm poultice)
+ラグノスNF経口	Lagnos NF	Y	high	stem fixed: ラグノスNF (経口 = oral)
+ラゲブリオ	Lagevrio	Y	high	
+ラコールNF	Racol-NF	Y	high	
+ラシックス	Lasix	Y	high	
+ラジカット	Radicut	Y	high	
+ラジカット内	Radicut	Y	high	stem fixed: ラジカット (内 = from 内用懸濁液)
+ラジレス	Rasilez	Y	high	
+ラステット	Lastet	Y	high	
+ラステットS	Lastet S	Y	high	
+ラスビック	Lasvic	Y	high	
+ラスリテック	Rasuritek	Y	high	
+ラズクルーズ	Lazcluze	Y	high	
+ラックビー	Lac-B	Y	high	
+ラックビーR	Lac-B R	Y	high	
+ラックビー微粒N	Lac-B N	Y	medium	微粒 = fine granules (dosage form) inside stem; brand Lac-B N
+ラツーダ	Latuda	Y	high	
+ラニラピッド	Lanirapid	Y	high	
+ラパリムス	Rapalimus	Y	high	
+ラビピュール	Rabipur	Y	high	
+ラピアクタ	Rapiacta	Y	high	
+ラピフォートワイプ	Rapifort Wipe	Y	high	
+ラプシド	Rhapsido	Y	medium	
+ラボナ	Ravona	Y	medium	
+ラポテック	Rapotec	Y	low	
+ラミクタール	Lamictal	Y	high	
+ラミシール	Lamisil	Y	high	
+ラリキシン	Larixin	Y	high	
+ランタス	Lantus	Y	high	
+ランタスXR	Lantus XR	Y	high	
+ランダ	Randa	Y	high	
+ランツジールコーワ	Rantudil Kowa	Y	high	
+ランデル	Landel	Y	high	
+ランドセン	Landsen	Y	high	
+ランプレン	Lamprene	Y	high	
+ランマーク	Ranmark	Y	high	
+ランマークHI	Ranmark HI	Y	high	
+ラヴィクティ	Ravicti	Y	high	
+リアメット	Riamet	Y	high	
+リアルダ	Lialda	Y	high	
+リウマトレックス	Rheumatrex	Y	high	
+リオナ	Riona	Y	high	
+リオベル	Liovel	Y	high	
+リカムビス	Rekambys	Y	high	
+リカルボン	Recalbon	Y	high	
+リクシアナ	Lixiana	Y	high	
+リクラスト	Reclast	Y	high	
+リグロス歯科	Regroth	Y	high	stem fixed: リグロス (歯科 = dental)
+リコモジュリン	Recomodulin	Y	high	
+リサイオ	Rethio	Y	medium	
+リザベン	Rizaben	Y	high	
+リスティーゴ	Rystiggo	Y	high	
+リスパダール	Risperdal	Y	high	
+リスパダール コンスタ	Risperdal Consta	Y	high	
+リスミー	Rhythmy	Y	high	
+リスモダン	Rythmodan	Y	high	
+リズミック	Rismic	Y	high	
+リズモンTG	Rysmon TG	Y	high	
+リゾビスト	Resovist	Y	high	
+リタリン	Ritalin	Y	high	
+リタロクス	Ritalox	Y	low	
+リットフーロ	Litfulo	Y	high	
+リツキサン	Rituxan	Y	high	
+リティンパ耳科	Ritympa	Y	medium	stem fixed: リティンパ (耳科 = otic)
+リトゴビ	Lytgobi	Y	high	
+リドメックスコーワ	Lidomex Kowa	Y	high	
+リナセートD	Linasate D	Y	medium	
+リナセートF	Linasate F	Y	medium	
+リノロサール	Rinlosal	Y	low	
+リノロサール眼科耳鼻科	Rinlosal	Y	low	stem fixed: リノロサール (眼科耳鼻科 = ophthalmic/otorhinologic)
+リハビックス-K	Rehabix-K	Y	medium	
+リバスタッチ	Rivastach	Y	high	
+リバゼブ	Livazebe	Y	high	
+リバルエンLA	Rivaluen LA	Y	low	
+リバロ	Livalo	Y	high	
+リパクレオン	LipaCreon	Y	high	
+リピオドール	Lipiodol	Y	high	
+リピディル	Lipidil	Y	high	
+リピトール	Lipitor	Y	high	
+リファジン	Rifadin	Y	high	
+リフキシマ	Rifxima	Y	high	
+リフヌア	Lyfnua	Y	high	
+リフレックス	Reflex	Y	high	
+リブタヨ	Libtayo	Y	high	
+リブテンシティ	Livtencity	Y	high	
+リブマーリ	Livmarli	Y	high	
+リブロファズ	Rybrofaz	Y	low	
+リプラス	Liplas	Y	low	
+リプラスG	Liplas G	Y	low	
+リプル	Liple	Y	high	
+リプレガル	Replagal	Y	high	
+リベルサス	Rybelsus	Y	high	
+リボスチン	Livostin	Y	high	
+リボトリール	Rivotril	Y	high	
+リポバス	Lipovas	Y	high	
+リマチル	Rimatil	Y	high	
+リムパーザ	Lynparza	Y	high	
+リメタゾン	Limethason	Y	high	
+リュウアト	Ryuato	Y	medium	
+リリカ	Lyrica	Y	high	
+リルテック	Rilutek	Y	high	
+リレンザ	Relenza	Y	high	
+リンコシン	Lincocin	Y	high	
+リンスパッド	Lynspad	Y	medium	
+リンゼス	Linzess	Y	high	
+リンデロン	Rinderon	Y	high	
+リンデロン-DP	Rinderon-DP	Y	high	
+リンデロン-DPゾル	Rinderon-DP Sol	Y	high	
+リンデロン-V	Rinderon-V	Y	high	
+リンデロン-VG	Rinderon-VG	Y	high	
+リンデロン点眼・点耳	Rinderon	Y	high	stem fixed: リンデロン (点眼・点耳 = eye/ear drops)
+リンパック透析剤TA	Linpack TA	Y	low	stem fixed: リンパックTA (透析剤 = dialysis agent)
+リンラキサー	Rinlaxer	Y	high	
+リンヴォック	Rinvoq	Y	high	
+リン酸Na補正	Sodium phosphate correction solution	N	high	リン酸Na補正 = generic descriptive name, not a brand
+リーゼ	Rize	Y	high	
+リーダイ	Lidai	Y	low	
+リーバクト	Livact	Y	high	
+リーマス	Limas	Y	high	
+ルクスターナ	Luxturna	Y	high	
+ルコナック爪	Luconac	Y	high	stem fixed: ルコナック (爪 = nail)
+ルジオミール	Ludiomil	Y	high	
+ルセフィ	Lusefi	Y	high	
+ルセンティス硝子体内	Lucentis	Y	high	stem fixed: ルセンティス (硝子体内 = intravitreal)
+ルタテラ	Lutathera	Y	high	
+ルティナス	Lutinus	Y	high	
+ルテウム腟	Luteum	Y	high	stem fixed: ルテウム (腟 = vaginal)
+ルテスデポー	Lutes Depot	Y	medium	
+ルトラール	Lutoral	Y	high	
+ルナベル	Lunabell	Y	high	
+ルネスタ	Lunesta	Y	high	
+ルパフィン	Rupafin	Y	high	
+ルピアール	Lupiar	Y	medium	
+ルプキネス	Lupkynis	Y	high	
+ルプラック	Luprac	Y	high	
+ルボックス	Luvox	Y	high	
+ルマケラス	Lumakras	Y	high	
+ルミガン	Lumigan	Y	high	
+ルミセフ	Lumicef	Y	high	
+ルムジェブ	Lyumjev	Y	high	
+ルリクールVG	Lulicool VG	Y	low	
+ルリコン	Lulicon	Y	high	
+ルリッド	Rulid	Y	high	
+ルンスミオ	Lunsumio	Y	high	
+ル・エストロジェル	L'estrogel	Y	high	
+ルーラン	Lullan	Y	high	
+レイボー	Reyvow	Y	high	
+レカルブリオ	Recarbrio	Y	high	
+レキサルティ	Rexulti	Y	high	
+レキソタン	Lexotan	Y	high	
+レキップ	ReQuip	Y	high	
+レギチーン	Regitine	Y	high	
+レギュニール HCa	Reguneal HCa	Y	high	
+レギュニール LCa	Reguneal LCa	Y	high	
+レクサプロ	Lexapro	Y	high	
+レクタブル	Rectabul	Y	high	
+レクチゾール	Lectisol	Y	high	
+レクビオ	Leqvio	Y	high	
+レグテクト	Regtect	Y	high	
+レグナイト	Regnite	Y	high	
+レグパラ	Regpara	Y	high	
+レケンビ	Leqembi	Y	high	
+レコベル	Rekovelle	Y	high	
+レザルタス	Rezaltas	Y	high	
+レスカルミン	Rescalmin	Y	low	
+レスキュラ	Rescula	Y	high	
+レスタミンコーワ	Restamin Kowa	Y	high	
+レスピア	Respia	Y	high	
+レスプレン	Resplen	Y	high	
+レスポリックス	Respolix	Y	low	
+レスミット	Resmit	Y	high	
+レスリン	Reslin	Y	high	
+レズロック	Rezurock	Y	high	
+レダコート	Ledercort	Y	high	
+レダマイシン	Ledermycin	Y	high	
+レットヴィモ	Retevmo	Y	high	
+レトロビル	Retrovir	Y	high	
+レナジェル	Renagel	Y	high	
+レナデックス	Lenadex	Y	high	
+レニベース	Renivace	Y	high	
+レバチオ	Revatio	Y	high	
+レパーサ	Repatha	Y	high	
+レフィキシア	Refixia	Y	high	
+レブコビ	Revcovi	Y	high	
+レブラミド	Revlimid	Y	high	
+レブロジル	Reblozyl	Y	high	
+レベスティブ	Revestive	Y	high	
+レベトール	Rebetol	Y	high	
+レベニン	Lebenin	Y	high	
+レベニンS	Lebenin S	Y	high	
+レベミル	Levemir	Y	high	
+レペタン	Lepetan	Y	high	
+レボトミン	Levotomin	Y	high	
+レボレード	Revolade	Y	high	
+レミカット	Remicut	Y	high	
+レミケード	Remicade	Y	high	
+レミッチ	Remitch	Y	high	
+レミトロ	Remitoro	Y	medium	
+レミニール	Reminyl	Y	high	
+レメロン	Remeron	Y	high	
+レリフェン	Relifen	Y	high	
+レルパックス	Relpax	Y	high	
+レルベア	Relvar	Y	high	
+レルミナ	Relumina	Y	high	
+レンドルミン	Lendormin	Y	high	
+レンドルミンD	Lendormin D	Y	high	
+レンビマ	Lenvima	Y	high	
+ロイケリン	Leukerin	Y	high	
+ロイコボリン	Leucovorin	Y	high	
+ロイコン	Leucon	Y	medium	
+ロイスタチン	Leustatin	Y	high	
+ロイナーゼ	Leunase	Y	high	
+ロカメッツ	Locametz	Y	high	
+ロカルトロール	Rocaltrol	Y	high	
+ロキシーン	Loxeen	Y	medium	
+ロキソニン	Loxonin	Y	high	
+ロケルマ	Lokelma	Y	high	
+ロコア	Loqoa	Y	high	
+ロコイド	Locoid	Y	high	
+ロコルナール	Rocornal	Y	high	
+ロスーゼット	Rosuzet	Y	high	
+ロズリートレク	Rozlytrek	Y	high	
+ロセフィン	Rocephin	Y	high	
+ロゼウス	Rozeus	Y	high	
+ロゼックス	Rozex	Y	high	
+ロゼバラミン	Rozebalamin	Y	medium	
+ロゼレム	Rozerem	Y	high	
+ロトリガ粒状	Lotriga	Y	high	stem fixed: ロトリガ (粒状 = granular)
+ロドピン	Rodopin	Y	high	
+ロナセン	Lonasen	Y	high	
+ロバキシン	Robaxin	Y	high	
+ロピオン	Ropion	Y	high	
+ロプレソール	Lopresor	Y	high	
+ロペミン	Lopemin	Y	high	
+ロペミン小児	Lopemin	Y	high	stem fixed: ロペミン (小児 = pediatric)
+ロミプレート	Romiplate	Y	high	
+ロメフロン	Lomeflon	Y	high	
+ロメフロンミニムス眼科	Lomeflon Minims	Y	medium	stem fixed: ロメフロンミニムス (眼科 = ophthalmic)
+ロラピタ	Lorapita	Y	high	
+ロラメット	Loramet	Y	high	
+ロルカム	Lorcam	Y	high	
+ロルファン	Lorfan	Y	high	
+ロレルコ	Lorelco	Y	high	
+ロンゲス	Longes	Y	high	
+ロンサーフ	Lonsurf	Y	high	
+ローガン	Lowgan	Y	high	
+ローコール	Locol	Y	high	
+ローブレナ	Lorbrena	Y	high	
+ロープレッサ	Rhopressa	Y	medium	
+ローヘパ	Lowhepa	Y	medium	
+ワイキャンス	Ycanth	Y	high	
+ワイスタール	Wystal	Y	high	
+ワイテンス	Wytens	Y	high	
+ワイドシリン	Widecillin	Y	high	
+ワイパックス	Wypax	Y	high	
+ワコビタール	Wakobital	Y	high	
+ワゴスチグミン	Vagostigmin	Y	high	
+ワソラン	Vasolan	Y	high	
+ワンアルファ	Onealfa	Y	high	
+ワンクリノン腟	OneCrinone	Y	medium	stem fixed: ワンクリノン (腟 = vaginal)
+ワンタキソテール	One Taxotere	Y	high	
+ワンデュロ	OneDuro	Y	high	
+ワントラム	OneTram	Y	high	
+ワンパル	Onepal	Y	medium	
+ワーファリン	Warfarin	Y	high	Eisai brand spelled like the generic
+ヴァイトラックビ	Vitrakvi	Y	high	
+ヴァンフリタ	Vanflyta	Y	high	
+ヴィアレブ	Vyalev	Y	high	
+ヴィーン	Veen	Y	high	
+ヴィーンD	Veen D	Y	high	
+ヴィーンF	Veen F	Y	high	
+ヴォトリエント	Votrient	Y	high	
+ヴォリブリス	Volibris	Y	high	
+三	Sanmaru iodine tincture	N	low	fragment: product 三丸ヨーチン = company-prefixed iodine tincture (ヨーチン), no brand
+三和ダイオウ	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和乙字湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和五苓	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和八味地黄	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和六君子湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和十全大補湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和十味敗毒湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和半夏厚朴湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和半夏瀉心湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和半夏白朮天麻湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和大柴胡去大黄湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和大柴胡湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和大防風湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和小柴胡湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和小青竜湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和当帰芍薬	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和木防已湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和柴胡桂枝湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和桂枝加朮附湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和桂枝茯苓	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和桂芍知母湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和猪苓湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和真武湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和竜胆瀉肝湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和芍薬甘草附子湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和苓姜朮甘湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和苓桂朮甘湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和葛根加朮附湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和葛根湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和補中益気湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和防風通聖	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和附子理中湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和麻杏よく甘湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和麻黄附子細辛湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和黄ごん湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+三和黄連解毒湯エキス	Sanwa	Y	medium	company line; Sanwa Kampo/crude-drug line
+乳酸Na補正	Sodium lactate correction solution	N	high	generic descriptive name
+亜鉛華単	Zinc oxide simple ointment	N	high	亜鉛華単軟膏 = generic name (Shiwe product)
+人工涙	Mytear	Y	high	stem fixed: マイティア (人工涙液 = artificial tears)
+低分子デキストランL	Low molecular weight dextran L	N	medium	descriptive generic name (低分子デキストラン)
+低分子デキストラン糖	Low molecular weight dextran with glucose	N	medium	descriptive generic name
+光	Hikari glucose solution	N	medium	company name prefix (Hikari) + 糖液 = glucose solution; not a brand
+動	IA-call	Y	high	stem fixed: アイエーコール (動注用 = for intra-arterial injection)
+含嗽	Hachiazule	Y	high	stem fixed: ハチアズレ (含嗽用 = for gargle)
+塩化Na補正	Sodium chloride correction solution	N	high	generic descriptive name
+塩酸バンコマイシン	Vancomycin hydrochloride	N	high	generic name
+大塚	Otsuka	N	medium	company name prefix only (大塚生食注 = Otsuka normal saline)
+大塚蒸留水	Otsuka distilled water	N	high	company name + 蒸留水 = distilled water
+大塚食塩	Otsuka saline	N	high	company name + 食塩 = sodium chloride
+太虎堂のきゅう帰調血飲エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の三黄瀉心湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の乙字湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の五苓	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の人参湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の加味帰脾湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の加味逍遙	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の十味敗毒湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の半夏厚朴湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の半夏瀉心湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の参蘇飲エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の呉茱萸湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の四物湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の大柴胡湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の小柴胡湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の小青竜湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の当帰芍薬	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の柴胡加竜骨牡蛎湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の柴胡桂枝乾姜湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の柴胡桂枝湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の柴陥湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の桂枝茯苓	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の潤腸湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の猪苓湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の疎経活血湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の竜胆瀉肝湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の苓桂朮甘湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の荊芥連翹湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の葛根湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の補中益気湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の通導	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の防已黄耆湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の防風通聖	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の黄連湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+太虎堂の黄連解毒湯エキス	Taikodo	Y	medium	company line; Taikodo Kampo line
+安息香チンキ	Benzoin tincture	N	high	generic name
+小児	Pediatric	N	high	小児用 = pediatric-use prefix shared by several brands (Nucala, Baccidal, Pelex)
+小太郎漢方の炮附子	Kotaro	Y	medium	company line; Kotaro Kampo line
+小島か楼根M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島山薬M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島当帰M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島杏仁M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島沢瀉M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島牛膝M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島細辛M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島荊芥M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島車前子M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島連翹M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島麦門冬M	Kojima	Y	medium	company line; Kojima crude-drug line
+小島黄ごんM	Kojima	Y	medium	company line; Kojima crude-drug line
+小島龍骨M	Kojima	Y	medium	company line; Kojima crude-drug line
+小池笑気	Koike nitrous oxide	N	medium	company name (Koike) + 笑気 = laughing gas; not a brand
+山善消アル	Yamazen disinfectant alcohol	N	medium	company name (Yamazen) + 消アル = disinfectant ethanol
+山善稀ヨーチン	Yamazen dilute iodine tincture	N	medium	company name (Yamazen) + 稀ヨーチン = dilute iodine tincture
+幼児	PL	Y	high	stem fixed: PL (幼児用 = for infants; product 幼児用PL配合顆粒)
+強力ネオミノファーゲンシー	Stronger Neo-Minophagen C	Y	high	
+強力ネオミノファーゲンシーP	Stronger Neo-Minophagen C P	Y	high	
+強力ポステリザン	Strong Posterisan	Y	high	
+強力レスタミンコーチゾンコーワ	Kyoryoku Restamin Kortison Kowa	Y	medium	
+新レシカルボン	Shin Lecicarbon	Y	high	
+日点アトロピン	Nitten Atropine	Y	medium	company prefix (Nitten) + generic atropine
+本草よく苡仁湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草三黄瀉心湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草乙字湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草五苓	Honzo	Y	medium	company line; Honzo Kampo line
+本草人参湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草八味	Honzo	Y	medium	company line; Honzo Kampo line
+本草六君子湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草加味逍遙	Honzo	Y	medium	company line; Honzo Kampo line
+本草加工ブシ	Honzo	Y	medium	company line; Honzo Kampo line
+本草十全大補湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草十味敗毒湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草半夏厚朴湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草半夏瀉心湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草四物湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草大柴胡湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草安中	Honzo	Y	medium	company line; Honzo Kampo line
+本草小半夏加茯苓湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草小柴胡湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草小青龍湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草平胃	Honzo	Y	medium	company line; Honzo Kampo line
+本草当帰芍薬	Honzo	Y	medium	company line; Honzo Kampo line
+本草柴胡加竜骨牡蛎湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草柴胡桂枝乾姜湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草桂枝加芍薬湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草桂枝湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草桂枝茯苓	Honzo	Y	medium	company line; Honzo Kampo line
+本草桃核承気湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草温清飲エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草猪苓湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草神秘湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草芍薬甘草湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草苓姜朮甘湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草苓桂朮甘湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草葛根湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草葛根湯加川きゅう辛夷エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草補中益気湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草防已黄耆湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草防風通聖	Honzo	Y	medium	company line; Honzo Kampo line
+本草麻杏甘石湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草麻黄湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+本草黄連解毒湯エキス	Honzo	Y	medium	company line; Honzo Kampo line
+東豊消アル	Toho disinfectant alcohol	N	low	company name (東豊) + 消アル = disinfectant ethanol
+正官庄コウジン	Seikansho red ginseng	Y	low	正官庄 = Korean red ginseng brand (Cheong Kwan Jang) + コウジン
+歯科	Dental	N	high	歯科用 = dental-use prefix shared by several products
+水溶性ハイドロコートン	Water-soluble Hydrocortone	Y	high	brand Hydrocortone; 水溶性 = water-soluble
+注射	For injection	N	high	"注射用 = ""for injection"" prefix shared by many products"
+消エタ コア	Shoeta Core	Y	low	
+消毒	For disinfection	N	high	消毒用 = disinfectant-use prefix (消毒用エタノール etc.)
+液化亜酸化窒素	Liquefied nitrous oxide	N	high	generic name (Air Liquide product)
+点滴	Foscavir	Y	high	stem fixed: ホスカビル (点滴静注用 = for IV infusion)
+点眼	Rinderon A	Y	high	stem fixed: リンデロンA (点眼・点鼻用 = eye/nasal use)
+献血グロベニン-I	Kenketsu Glovenin-I	Y	high	献血 = from donated blood
+献血ベニロン-I	Kenketsu Venilon-I	Y	high	献血 = from donated blood
+献血ヴェノグロブリンIH	Kenketsu Venoglobulin IH	Y	high	献血 = from donated blood
+生食	Normal saline	N	high	生食 = physiological saline, generic
+生食溶解	Normal saline for dissolution	N	high	generic diluent name
+産婦人科	Isodine	Y	high	stem fixed: イソジン (産婦人科用 = obstetric/gynecologic use)
+眼・耳科	Rinderon A	Y	high	stem fixed: リンデロンA (眼・耳科用 = eye/ear use)
+眼科	Gelfilm	Y	high	stem fixed: ゼルフィルム (眼科用 = ophthalmic)
+石灰水	Lime water	N	high	generic name (Shiseido-do product)
+経口	Oral	N	high	"経口用 = ""for oral use"" prefix shared by several products (Endoxan, Thrombin)"
+膵外分泌機能検査	PFD	Y	medium	stem fixed: PFD (膵外分泌機能検査用 = for pancreatic exocrine function test)
+花扇オウギK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇カンゾウK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇コウジン	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇サイコK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇サフランK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇ジオウK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇ソウジュツK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇トウキK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇ハンゲK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇ビャクジュツK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇ブクリョウK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇リュウコツK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇加工ブシ	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+花扇加工ブシK	Hanaogi	Y	medium	company line; Hanaogi crude-drug line
+芳香	Houkousan	N	medium	芳香散 = aromatic powder, generic preparation name
+複合アレビアチン	Fukugo Aleviatin	Y	medium	複合 = compound; brand Aleviatin
+調剤	Panvitan	Y	high	stem fixed: パンビタン (調剤用 = for dispensing)
+赤十字アルブミン	Sekijuji Albumin	Y	medium	赤十字 = Red Cross; Japanese Red Cross albumin
+重質酸化マグネシウム シオエ	Heavy magnesium oxide (Shiwe)	N	high	generic name + company name
+静	Intravenous	N	high	"静注用 = ""for IV injection"" prefix shared by several products (Xylocaine, Flolan)"
+高砂オウゴンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂オウバクM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂オウレンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂カッセキM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂カロコンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂カンキョウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂カンゾウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ガジュツM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂キョウカツM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂キョウニンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂クジンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ケイガイM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ケイヒM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウカM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウジン	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウブシ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウブシM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウボク	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂コウボクM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ゴシツM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂サイコM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂サイシンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂サンシシ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂サンシシM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂サンショウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂シャゼンシM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ショウキョウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ショウマM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂シンイM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ジオウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ジコッピM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂センタイM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ソウジュツ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ソウジュツM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ソウハクヒM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ソヨウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂タクシャ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂タクシャM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ダイオウ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ダイオウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂チョウトウコウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂チンピM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ハッカM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ハンゲM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂バクモンドウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ビャクシM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ビンロウジM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ブクリョウ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ブクリョウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ボウフウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ボタンピ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ボレイ	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂マオウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂モクツウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂モッコウM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ヤクチM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂ヨクイニンM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂リュウコツM	Takasago	Y	medium	company line; Takasago crude-drug line
+高砂レンギョウM	Takasago	Y	medium	company line; Takasago crude-drug line
+ボノサップ	Vonosap	Y	high	
+ボノピオン	Vonopion	Y	high	
+パキロビッド	Paxlovid	Y	high	
+アラベル	Alabel	Y	high	
+ラピフォート	Rapifort	Y	medium	
+ビジュアリン眼科	Visualin	Y	medium	stem fixed: ビジュアリン
+リノロサール眼科	Rinolosal	Y	medium	stem fixed: リノロサール
+眼	Rinderon A	Y	medium	stem fixed: リンデロンA (眼・耳科用リンデロンA軟膏)
+リティンパ	Retympa	Y	medium	
+ニトロダーム	Nitroderm	Y	high	
+サーファクテン	Surfacten	Y	high	
+ベロテック	Berotec	Y	high	
+サルタノール	Sultanol	Y	high	
+アトロベント	Atrovent	Y	high	
+ル・エストロ	L'estrogel	Y	medium	stem fixed: ル・エストロジェル
+プレポダイン	Prepodyne	Y	medium	
+サラヤ	Saraya	N	high	company name + disinfectant ethanol
+ヂアミトール	Diamitol	Y	medium	
+東豊	Toho	N	medium	company name + disinfectant alcohol
+山善	Yamazen	N	high	company name + disinfectant alcohol
+メタル	Metal	N	low	label + disinfectant alcohol
+ネオ兼一	Neo Kaneichi	N	low	disinfectant alcohol
+ネオ	Neo	N	low	disinfectant alcohol
+コムクロ	Comclo	Y	medium	
+ボチ	Bochi	Y	low	
+ギリアデル	Gliadel	Y	high	
+アロステム	Allostem	Y	low	
+ベリプラストP コンビセット	Beriplast P Combi-Set	Y	high	
+ボルヒール	Bolheal	Y	high	
+タコシール	TachoSil	Y	high	
+アンソッコウ	benzoin tincture	N	high	JP preparation
+ニコチネル	Nicotinell	Y	high	
+デンターグル	Dentagle	Y	low	
+リグロス	Regroth	Y	medium	
