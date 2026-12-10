@@ -1,0 +1,227 @@
+label_ja	label_en	is_maker	confidence	note
+0.5%	0.5%	N	high	strength
+1%	1%	N	high	strength
+100	100	N	high	number
+2%	2%	N	high	strength
+250	250	N	high	number
+4%	4%	N	high	strength
+500	500	N	high	number
+AA	AA	Y	medium	ASKA Actavis (ASKA Pharmaceutical)
+AFP	AFP	Y	high	Alfresa Pharma
+AY	AY	Y	low	Yoshindo group; expansion unclear
+BMD	BMD	Y	high	Biomedix
+BMSH	BMSH	Y	medium	Bristol-Myers Squibb Sales
+BYL	BYL	Y	high	Bayer
+CEO	CEO	Y	medium	Theoria Pharma
+CH	CH	Y	high	Choseido Pharmaceutical
+CHM	CHM	Y	high	Chemix
+CHOS	CHOS	Y	medium	C.H.O. Shinyaku
+CMX	CMX	Y	high	Chemix
+CT	CT	Y	high	Celltrion
+CTNK	CTNK	Y	medium	Celltrion / Nippon Kayaku
+DK	DK	Y	medium	Daiko Pharmaceutical
+DSEP	DSEP	Y	high	Daiichi Sankyo Espha
+DSP	DSP	Y	high	Sumitomo Pharma (formerly Dainippon Sumitomo Pharma)
+DSPB	DSPB	Y	medium	Sumitomo Pharma Promo (formerly DSP group)
+EE	EE	Y	medium	Elmed Eisai (now Nichi-Iko)
+EMEC	EMEC	Y	low	expansion unclear (Nichi-Iko / Alfresa products)
+EP	EP	Y	medium	Daiichi Sankyo Espha
+F	F	Y	high	Fuji Pharma
+FCI	FCI	Y	high	Fuji Chemical Industries
+FFP	FFP	Y	high	Fujifilm Pharma (now Kyosomirai Pharma)
+FK	FK	Y	high	Fresenius Kabi
+FKB	FKB	Y	high	Fujifilm Kyowa Kirin Biologics
+FNK	FNK	Y	low	Fujimoto Pharmaceutical; expansion unclear
+FRI	FRI	Y	high	Fujifilm RI Pharma (now PDRadiopharma)
+FSK	FSK	Y	high	Fushimi Pharmaceutical
+GE	GE	Y	high	GE HealthCare
+GFP	GFP	Y	low	Miyarisan Pharmaceutical; expansion unclear
+GO	GO	Y	low	Daiko Pharmaceutical; expansion unclear
+GRP	GRP	Y	high	Global Regulatory Partners
+HK	HK	Y	high	Hikari Pharmaceutical
+HMT	HMT	Y	high	Hisamitsu Pharmaceutical
+ILS	ILS	Y	high	ILS
+IP	IP	Y	medium	Irom Pharmaceutical (Neo Criticare)
+JB	JB	Y	high	Japan Blood Products Organization
+JCR	JCR	Y	high	JCR Pharmaceuticals
+JG	JG	Y	high	Japan Generic (Nihon Generic)
+KCC	KCC	Y	low	Neo Criticare / Kyorin; expansion unclear
+KHK	KHK	Y	medium	Kyowa Hakko Kirin
+KKF	KKF	Y	high	Kyowa Kirin Frontier
+KM	KM	Y	medium	Kyorin Rimedio
+KMB	KMB	Y	high	KM Biologics
+KMP	KMP	Y	high	Kyosomirai Pharma
+KO	KO	Y	high	Kotobuki Pharmaceutical
+KOG	KOG	Y	medium	Kowa (generics)
+KYO	KYO	Y	high	Kyoto Pharmaceutical Industries
+KYS	KYS	Y	low	GC Showa Yakuhin; expansion unclear
+MA	MA	Y	medium	Mochida Pharmaceutical
+MJT	MJT	Y	high	Morishita Jintan
+MNP	MNP	Y	low	Nissin Pharmaceutical (Yamagata); expansion unclear
+MYK	MYK	Y	low	possibly Maeda Yakuhin Kogyo (MAE)
+MYL	MYL	Y	high	Mylan (now Viatris)
+Me	Me	Y	high	Me Pharma (Meiji Seika group)
+NIG	NIG	Y	high	Nichi-Iko Gifu Plant
+NIT	NIT	Y	low	Toa Yakuhin / Fuji Pharma; expansion unclear
+NK	NK	Y	high	Nippon Kayaku
+NP	NP	Y	high	Nipro
+NPI	NPI	Y	high	Nihon Pharmaceutical Industry
+NR	NR	Y	low	Toko Pharmaceutical Industries; expansion unclear
+NS	NS	Y	high	Nissin Pharmaceutical (Yamagata)
+NikP	NikP	Y	medium	Nichi-Iko Pharma
+OJI	OJI	Y	high	Oji Pharma
+OK	OK	Y	medium	Okura Pharmaceutical
+OME	OME	Y	low	Ohara Pharmaceutical; expansion unclear
+OP	OP	Y	high	Orphan Pacific
+PH	PH	Y	low	Kyorin Rimedio; expansion unclear
+PP	PP	Y	medium	Pola Pharma (now Sun Pharma)
+QQ	QQ	Y	high	Kyukyu Pharmaceutical
+SANIK	SANIK	Y	high	Nichi-Iko Sanofi
+SCD	SCD	Y	low	Daiichi Sankyo Espha; expansion unclear
+SEC	SEC	Y	medium	Santen Eyecare
+SMPP	SMPP	Y	high	Sumitomo Pharma Promo
+SN	SN	Y	high	Shiono Chemical
+SPKK	SPKK	Y	high	Sandoz Pharma K.K.
+SUN	SUN	Y	high	Sun Pharma
+SW	SW	Y	high	Sawai Pharmaceutical
+St	St	Y	medium	Sato Pharmaceutical Industries
+TBP	TBP	Y	high	Tobishi Pharmaceutical
+TC	TC	Y	high	Toyo Capsule
+TCK	TCK	Y	high	Tatsumi Kagaku
+TE	TE	Y	high	Toa Eiyo
+TOA	TOA	Y	high	Toa Pharmaceutical
+TS	TS	Y	high	Teika Pharmaceutical
+TSP	TSP	Y	medium	T's Pharma
+TSU	TSU	Y	high	Tsuruhara Pharmaceutical
+TW	TW	Y	high	Towa Pharmaceutical
+TY	TY	Y	low	Yoshindo group; expansion unclear
+TYP	TYP	Y	high	Taiyo Pharma
+VTRS	VTRS	Y	high	Viatris
+YD	YD	Y	high	Yoshindo
+YP	YP	Y	high	Yutoku Pharmaceutical Industries
+ZE	ZE	Y	high	Zensei Pharmaceutical Industries
+あすか	ASKA	Y	high	ASKA Pharmaceutical
+あゆみ	Ayumi	Y	high	Ayumi Pharmaceutical
+わかもと	Wakamoto	Y	high	Wakamoto Pharmaceutical
+アイロム	Irom	Y	medium	Irom group (Neo Criticare)
+アメル	Amel	Y	high	Kyowa Pharmaceutical Industry
+アルコン	Alcon	Y	high	Alcon
+イセイ	Isei	Y	high	Kohaisei
+イマヅ	Imazu	Y	medium	Imazu Pharmaceutical Industries
+イワキ	Iwaki	Y	high	Iwaki Seiyaku
+エーザイ	Eisai	Y	high	Eisai
+オオサキ	Osaki	Y	high	Osaki Medical
+オヲタ	Ohta	Y	low	historic Ohta brand; now Teikoku Seiyaku
+オーツカ	Otsuka	Y	high	Otsuka Pharmaceutical Factory
+オーハラ	Ohara	Y	high	Ohara Pharmaceutical
+カネイチ	Kaneichi	Y	high	Kaneichi Pharmaceutical Industries
+キエジ	Chiesi	Y	high	Chiesi
+キッセイ	Kissei	Y	high	Kissei Pharmaceutical
+クニヒロ	Kunihiro	Y	medium	Kokando Pharmaceutical brand
+クラシエ	Kracie	Y	high	Kracie
+ケミファ	Chemiphar	Y	high	Nippon Chemiphar
+ケンエー	Kenei	Y	high	Kenei Pharmaceutical
+コザカイ	Kozakai	Y	high	Kozakai Pharmaceutical
+コザカイ・M	Kozakai-M	Y	medium	Kozakai Pharmaceutical
+コタロー	Kotaro	Y	high	Kotaro Pharmaceutical
+コバヤシ	Kobayashi	Y	medium	Kobayashi Kako (now Neo Criticare)
+コーワ	Kowa	Y	high	Kowa
+サトウ	Sato	Y	high	Sato Pharmaceutical
+サノフィ	Sanofi	Y	high	Sanofi
+サワイ	Sawai	Y	high	Sawai Pharmaceutical
+サンド	Sandoz	Y	high	Sandoz
+シオエ	Shioe	Y	high	Shioe Pharmaceutical
+シオノギ	Shionogi	Y	high	Shionogi
+スズ	Suzu	Y	medium	Suzu Funmatsu Yakuhin
+センジュ	Senju	Y	high	Senju Pharmaceutical
+ゼリア	Zeria	Y	high	Zeria Pharmaceutical
+ゾンネ	Sonne	Y	low	NISSHA Sonneboard Pharmaceutical
+タイセイ	Taisei	Y	high	Taisei Pharmaceutical Industries
+タイホウ	Taiho	Y	high	Okayama Taiho Pharmaceutical
+タイヨー	Taiyo	Y	high	Taiyo Yakuhin (now Teva / T's Pharma)
+タカスギ	Takasugi	Y	medium	Takasugi Pharmaceutical
+タカタ	Takata	Y	high	Takata Pharmaceutical
+タカミツ	Takamitsu	Y	medium	Takamitsu
+タケダ	Takeda	Y	high	Takeda Pharmaceutical
+タナベ	Tanabe	Y	high	Tanabe Pharma
+ダイト	Daito	Y	high	Daito Pharmaceutical
+チョーセイ	Choseido	Y	high	Choseido Pharmaceutical
+ツムラ	Tsumura	Y	high	Tsumura
+ツルハラ	Tsuruhara	Y	high	Tsuruhara Pharmaceutical
+テイコク	Teikoku	Y	high	Teikoku Seiyaku
+テバ	Teva	Y	high	Teva (now T's Pharma)
+テルモ	Terumo	Y	high	Terumo
+トリイ	Torii	Y	high	Torii Pharmaceutical
+トーワ	Towa	Y	high	Towa Pharmaceutical
+ニチヤク	Nichiyaku	Y	medium	Nihon Pharmaceutical (Takeda group)
+ニッコー	Nikko	Y	high	Nikko Pharmaceutical
+ニッシン	Nissin	Y	high	Nissin Pharmaceutical (Yamagata)
+ニッテン	Nitten	Y	high	Rohto-Nitten
+ニットー	Nitto	Y	high	Nitto Medic / Toa Pharmaceutical
+ニプロ	Nipro	Y	high	Nipro
+ノーベル	Nobel	Y	medium	Nobelpharma
+ハラサワ	Harasawa	Y	high	Harasawa Pharmaceutical
+バイエル	Bayer	Y	high	Bayer
+バクスター	Baxter	Y	high	Baxter
+ヒカリ	Hikari	Y	high	Hikari Pharmaceutical
+ヒサミツ	Hisamitsu	Y	high	Hisamitsu Pharmaceutical
+ファイザー	Pfizer	Y	high	Pfizer
+フェリング	Ferring	Y	high	Ferring Pharmaceuticals
+フェルゼン	Felsen	Y	medium	Felsen Pharma
+フジナガ	Fujinaga	Y	high	Fujinaga Pharmaceutical
+フジモト	Fujimoto	Y	high	Fujimoto Pharmaceutical
+フソー	Fuso	Y	high	Fuso Pharmaceutical Industries
+ベネシス	Benesis	Y	high	Benesis (now Japan Blood Products Organization)
+ホエイ	Hoei	Y	medium	Hoei Pharmaceutical (Mylan group, now Viatris)
+ホスピーラ	Hospira	Y	high	Hospira (Pfizer)
+ホリイ	Horii	Y	high	Horii Pharmaceutical Industries
+マイラン	Mylan	Y	high	Mylan (now Viatris)
+マルイシ	Maruishi	Y	high	Maruishi Pharmaceutical
+マルコ	Maruko	Y	high	Maruko Pharmaceutical (Nichi-Iko)
+マルホ	Maruho	Y	high	Maruho
+ムネ	Mune	Y	medium	Mune Pharmaceutical
+メタル	Metal	Y	low	Nakakita Yakuhin brand
+モチダ	Mochida	Y	high	Mochida Pharmaceutical
+ヤクハン	Yakuhan	Y	high	Yakuhan Pharmaceutical
+ヤクルト	Yakult	Y	high	Yakult Honsha
+ヤマゼン	Yamazen	Y	medium	Yamazen Pharmaceutical
+ヤンセン	Janssen	Y	high	Janssen Pharmaceutical
+ユートク	Yutoku	Y	high	Yutoku Pharmaceutical Industries
+ヨシダ	Yoshida	Y	high	Yoshida Pharmaceutical
+ヨシトミ	Yoshitomi	Y	high	Yoshitomi Pharmaceutical (Mitsubishi Tanabe lineage)
+ラクール	Lacool	Y	low	Lacool brand (Toko / Sanyu)
+リリー	Lilly	Y	high	Eli Lilly
+三友	Sanyu	Y	low	Sanyu Pharmaceutical
+三和	Sanwa	Y	high	Sanwa Kagaku Kenkyusho
+三和生薬	Sanwa Shoyaku	Y	high	Sanwa Shoyaku
+三笠	Mikasa	Y	high	Mikasa Seiyaku
+久光	Hisamitsu	Y	high	Hisamitsu Pharmaceutical
+共成	Kyosei	Y	medium	Kyosei Pharmaceutical (now Kaigen Pharma)
+参天	Santen	Y	high	Santen Pharmaceutical
+司生堂	Shiseido	Y	low	Shiseido Pharmaceutical (司生堂)
+大正	Taisho	Y	high	Taisho Pharmaceutical
+日医工	Nichi-Iko	Y	high	Nichi-Iko Pharmaceutical
+日医工G	Nichi-Iko G	Y	high	Nichi-Iko Gifu Plant
+日医工P	Nichi-Iko P	Y	high	Nichi-Iko Pharma / Gifu Plant
+日新	Nissin	Y	high	Nissin Pharmaceutical (Yamagata)
+日本臓器	Nippon Zoki	Y	high	Nippon Zoki Pharmaceutical
+日東	Nitto	Y	medium	Nitto Medic
+日点	Nitten	Y	high	Rohto-Nitten
+日赤	Nisseki	Y	medium	Japanese Red Cross Society
+旭化成	Asahi Kasei	Y	high	Asahi Kasei
+明治	Meiji	Y	high	Meiji Seika Pharma
+昭和	Showa	Y	medium	Showa Pharmaceutical
+杏林	Kyorin	Y	high	Kyorin Pharmaceutical / Kyorin Rimedio
+東光	Toko	Y	high	Toko Pharmaceutical Industries
+東海	Tokai	Y	medium	Tokai Pharmaceutical
+東豊	Toho	Y	low	Toho Yakuhin (東豊薬品)
+武田テバ	Takeda Teva	Y	high	Takeda Teva (now T's Pharma)
+注射用	for injection	N	high	"for injection"
+生化学	Seikagaku	Y	high	Seikagaku
+科研	Kaken	Y	high	Kaken Pharmaceutical
+第一	Daiichi	Y	medium	Daiichi Radioisotope Laboratories (now PDRadiopharma)
+第一三共	Daiichi Sankyo	Y	high	Daiichi Sankyo
+純生	Junsei	Y	low	Kozakai Pharmaceutical product; expansion unclear
+調剤用	for dispensing	N	high	"for dispensing"
+陽進	Yoshin	Y	medium	Yoshindo
+雪印	Snow Brand	Y	medium	Megmilk Snow Brand

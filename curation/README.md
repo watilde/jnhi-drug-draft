@@ -29,7 +29,8 @@ Vocabulary Team's LLM-supported pilot (OHDSI/Vocabulary-v5.0#1320).
 |---|---|---|
 | `dose_forms.tsv` | Japanese dose-form keyword → English dose form (RxNorm dose form names where one fits) | draft |
 | `ingredients.tsv` | 成分名 (as listed, 2,727 strings) → English ingredient name, with confidence and note | draft: needs review of `low` (154) and `medium` (413) |
-| `manufacturers.tsv` | Company name → English company name | to do |
+| `manufacturers.tsv` | メーカー名 (315) → English company name (company's own English name, no legal suffix) | draft: review `low` (37) and `medium` (55) |
+| `maker_labels.tsv` | Maker label in 「」 of generic product names (226) → English label, `is_maker` flag | draft: review `low` (23) and `medium` (42) |
 | `brands.tsv` | Brand name stem → romanized brand name | to do |
 
 Coverage on the 2026-12-04 list (12,588 rows): dose form found for 99%, strength parsed for 99%.
