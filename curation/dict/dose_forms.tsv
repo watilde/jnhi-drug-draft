@@ -1,0 +1,128 @@
+keyword	category	dose_form_en	note
+口腔内崩壊錠	*	Disintegrating Oral Tablet
+OD錠	*	Disintegrating Oral Tablet
+口腔内崩壊フィルム	*	Oral Film
+ODフィルム	*	Oral Film
+フィルム	内用薬	Oral Film
+チュアブル錠	*	Chewable Tablet
+舌下錠	*	Sublingual Tablet
+バッカル錠	*	Buccal Tablet
+付着錠	*	Mucoadhesive Buccal Tablet
+徐放錠	*	Extended Release Oral Tablet
+SR錠	*	Extended Release Oral Tablet
+L錠	*	Extended Release Oral Tablet
+LA錠	*	Extended Release Oral Tablet
+CR錠	*	Extended Release Oral Tablet
+R錠	*	Extended Release Oral Tablet
+腸溶錠	*	Delayed Release Oral Tablet
+発泡錠	*	Effervescent Oral Tablet
+分散錠	*	Tablet for Oral Suspension
+膣錠	*	Vaginal Tablet
+腟錠	*	Vaginal Tablet
+錠	内用薬	Oral Tablet
+錠	外用薬	Tablet
+錠	歯科用薬剤	Tablet
+徐放カプセル	*	Extended Release Oral Capsule
+SRカプセル	*	Extended Release Oral Capsule
+Lカプセル	*	Extended Release Oral Capsule
+-Rカプセル	*	Extended Release Oral Capsule
+腸溶カプセル	*	Delayed Release Oral Capsule
+吸入用カプセル	*	Inhalation Powder
+カプセル	内用薬	Oral Capsule
+カプセル	外用薬	Capsule
+カプセル	歯科用薬剤	Capsule
+ドライシロップ	*	Powder for Oral Suspension
+DS	内用薬	Powder for Oral Suspension
+シロップ用	*	Powder for Oral Suspension
+シロップ	*	Oral Syrup
+エリキシル	*	Oral Elixir
+内用液	*	Oral Solution
+内服液	*	Oral Solution
+経口液	*	Oral Solution
+懸濁用	内用薬	Oral Suspension
+経腸用半固形剤	*	Enteral Semi-solid
+経腸用液	*	Enteral Solution
+ゼリー	内用薬	Oral Gel
+徐放顆粒	*	Extended Release Oral Granules
+腸溶顆粒	*	Delayed Release Oral Granules
+細粒	*	Oral Granules
+顆粒	*	Oral Granules
+散	内用薬	Oral Powder
+原末	*	Powder
+末	*	Powder
+丸	*	Oral Pill
+トローチ	*	Oral Lozenge
+自己注射用	*	Injection
+オートインジェクター	*	Auto-Injector
+注ペン	*	Pen Injector
+ペン	注射薬	Pen Injector
+シリンジ	注射薬	Prefilled Syringe
+カートリッジ	注射薬	Cartridge
+注カート	*	Cartridge
+キット	注射薬	Injection
+腹膜透析液	*	Solution for Peritoneal Dialysis
+透析用	注射薬	Solution for Dialysis
+輸液	*	Injectable Solution
+注射液	*	Injectable Solution
+静注液	*	Injectable Solution
+点滴静注液	*	Injectable Solution
+筋注液	*	Injectable Solution
+皮下注液	*	Injectable Solution
+水懸注	*	Injectable Suspension
+懸濁注	*	Injectable Suspension
+水懸筋注	*	Injectable Suspension
+注射用	*	Injection
+静注用	*	Injection
+点滴静注用	*	Injection
+筋注用	*	Injection
+皮下注用	*	Injection
+注用	*	Injection
+静注	*	Injection
+筋注	*	Injection
+皮下注	*	Injection
+点滴静注	*	Injection
+注	注射薬	Injection
+生理食塩液	注射薬	Injectable Solution
+生食注	*	Injectable Solution
+糖液	注射薬	Injectable Solution
+注射用水	*	Injectable Solution
+点眼液	*	Ophthalmic Solution
+点眼用	*	Ophthalmic Solution
+点眼剤	*	Ophthalmic Solution
+眼軟膏	*	Ophthalmic Ointment
+眼粘弾剤	*	Ophthalmic Viscoelastic
+眼灌流	*	Irrigation Solution
+点耳液	*	Otic Solution
+耳科用液	*	Otic Solution
+点鼻液	*	Nasal Solution
+点鼻用	*	Nasal Spray
+噴霧用	*	Nasal Spray
+吸入液	*	Inhalation Solution
+吸入用	*	Inhalation
+吸入	*	Inhalation
+エアゾール	*	Inhalation Aerosol
+貼付剤	*	Transdermal System
+テープ	*	Medicated Tape
+パップ	*	Medicated Patch
+パッチ	*	Transdermal System
+軟膏	*	Topical Ointment
+クリーム	*	Topical Cream
+ゲル	外用薬	Topical Gel
+ローション	*	Topical Lotion
+スプレー	*	Topical Spray
+フォーム	*	Topical Foam
+外用液	*	Topical Solution
+外用散	*	Topical Powder
+消毒液	*	Topical Solution
+坐剤	*	Rectal Suppository
+坐薬	*	Rectal Suppository
+注腸	*	Enema
+浣腸液	*	Enema
+膣坐剤	*	Vaginal Suppository
+腟坐剤	*	Vaginal Suppository
+膣用	*	Vaginal Product
+口腔用	*	Oral Paste
+パスタ	*	Paste
+液	外用薬	Topical Solution
+液	内用薬	Oral Solution
+ビスカス	*	Oral Gel	viscous solution
